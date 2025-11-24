@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6837371983752378,Dakshina_Kannada,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.701556583872226,Dakshina_Kannada,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5793181512093329,Dakshina_Kannada,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.6641739407681619,Dakshina_Kannada,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5436405323882632,Dakshina_Kannada,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Dakshina_Kannada,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Dakshina_Kannada,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Dakshina_Kannada,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5219688256404006,Dakshina_Kannada,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6102802310091119,Dakshina_Kannada,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7485427632621349,Dakshina_Kannada,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6953843097657537,Dakshina_Kannada,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

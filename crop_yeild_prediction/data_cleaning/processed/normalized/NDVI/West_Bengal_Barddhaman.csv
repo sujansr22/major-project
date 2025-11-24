@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2618026474567272,Barddhaman,1,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3977650681888333,Barddhaman,2,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.511502282308165,Barddhaman,3,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4662989562898816,Barddhaman,4,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3623198611908252,Barddhaman,5,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4371775045521812,Barddhaman,6,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Barddhaman,7,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Barddhaman,8,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6121160800518318,Barddhaman,9,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5103555454365527,Barddhaman,10,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4917858013779527,Barddhaman,11,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3234230322240705,Barddhaman,12,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

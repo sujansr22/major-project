@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kendrapara,1,Odisha,26.443560134163885,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kendrapara,2,Odisha,30.198658361284153,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kendrapara,3,Odisha,33.42993052228078,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kendrapara,4,Odisha,37.18867273598467,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kendrapara,5,Odisha,36.02965021562049,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kendrapara,6,Odisha,35.43026114039291,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kendrapara,7,Odisha,32.394360325826554,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kendrapara,8,Odisha,32.115567800670824,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kendrapara,9,Odisha,32.88026593195975,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kendrapara,10,Odisha,32.33035457594634,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kendrapara,11,Odisha,29.554190225203644,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kendrapara,12,Odisha,28.087311931001437,"{""type"":""MultiPoint"",""coordinates"":[]}"

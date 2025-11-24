@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3568732678421524,Puruliya,1,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.34226970319677735,Puruliya,2,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.41377877167533067,Puruliya,3,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3713698288650791,Puruliya,4,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.34722468617382585,Puruliya,5,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.46234906317077473,Puruliya,6,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Puruliya,7,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Puruliya,8,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5968215323005384,Puruliya,9,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6106661175264642,Puruliya,10,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.49462774279590804,Puruliya,11,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4254353124229406,Puruliya,12,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

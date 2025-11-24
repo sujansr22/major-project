@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dhamtari,1,Chhattisgarh,28.58333501288456,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dhamtari,2,Chhattisgarh,31.24863596447029,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dhamtari,3,Chhattisgarh,34.8446381526856,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dhamtari,4,Chhattisgarh,37.371419316758576,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dhamtari,5,Chhattisgarh,39.452157263579146,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dhamtari,6,Chhattisgarh,36.82781912672936,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dhamtari,7,Chhattisgarh,29.915329024084762,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dhamtari,8,Chhattisgarh,30.046033139945013,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dhamtari,9,Chhattisgarh,30.954852223485876,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dhamtari,10,Chhattisgarh,32.42845255747665,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dhamtari,11,Chhattisgarh,28.943041619279324,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dhamtari,12,Chhattisgarh,29.216123691749583,"{""type"":""MultiPoint"",""coordinates"":[]}"

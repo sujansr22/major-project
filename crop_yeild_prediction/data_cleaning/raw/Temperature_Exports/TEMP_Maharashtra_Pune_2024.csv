@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Pune,1,Maharashtra,30.558069716279817,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pune,2,Maharashtra,33.11743058716431,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pune,3,Maharashtra,35.466301775147954,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pune,4,Maharashtra,38.45531671976942,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pune,5,Maharashtra,37.48931611288124,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pune,6,Maharashtra,31.685021241086343,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pune,7,Maharashtra,27.905357305416494,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pune,8,Maharashtra,28.419362767410128,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pune,9,Maharashtra,28.786024123805202,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pune,10,Maharashtra,31.065097102108943,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pune,11,Maharashtra,29.612256486117452,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pune,12,Maharashtra,30.473748672432123,"{""type"":""MultiPoint"",""coordinates"":[]}"

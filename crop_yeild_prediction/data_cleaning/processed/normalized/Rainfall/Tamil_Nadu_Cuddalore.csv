@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Cuddalore,1,73.37711787238135,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Cuddalore,2,0.4307825607047661,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Cuddalore,3,0.0013478296615063,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Cuddalore,4,2.6561224197513806,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Cuddalore,5,115.75299656426492,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Cuddalore,6,80.75060391384324,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Cuddalore,7,71.32566745659936,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Cuddalore,8,110.1933547851168,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Cuddalore,9,73.74543870899062,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Cuddalore,10,304.848350767371,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Cuddalore,11,420.0591365576374,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Cuddalore,12,260.7944128018312,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

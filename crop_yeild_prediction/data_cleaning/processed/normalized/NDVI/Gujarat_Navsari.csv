@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4692689418743477,Navsari,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.392312374757165,Navsari,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3631317167933919,Navsari,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3726531647940619,Navsari,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3906662285072565,Navsari,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Navsari,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Navsari,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Navsari,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4508563291146155,Navsari,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6451185215629625,Navsari,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5770715289960366,Navsari,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4968091509836004,Navsari,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

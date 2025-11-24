@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3085633527606535,Bijapur,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2398097516981241,Bijapur,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2119150316765702,Bijapur,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.1960763340406492,Bijapur,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1989370770651594,Bijapur,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1728380800945027,Bijapur,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bijapur,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.3205436641129216,Bijapur,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Bijapur,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.586944735664164,Bijapur,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5409399537056029,Bijapur,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4286189138273327,Bijapur,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

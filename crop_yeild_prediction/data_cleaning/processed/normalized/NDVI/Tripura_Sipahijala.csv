@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5159100334753834,Sipahijala,1,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4658594264285269,Sipahijala,2,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6127254274153655,Sipahijala,3,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.6651876778615278,Sipahijala,4,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6813518965703683,Sipahijala,5,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Sipahijala,6,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Sipahijala,7,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Sipahijala,8,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Sipahijala,9,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6299858678653746,Sipahijala,10,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6790681871783304,Sipahijala,11,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6476400642856499,Sipahijala,12,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"

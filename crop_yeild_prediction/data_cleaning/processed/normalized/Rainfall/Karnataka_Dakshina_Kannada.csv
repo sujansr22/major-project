@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Dakshina_Kannada,1,10.45170848758814,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dakshina_Kannada,2,1.2380553616909162,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dakshina_Kannada,3,2.3638771933852967,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dakshina_Kannada,4,42.3483910843632,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dakshina_Kannada,5,300.4786908183046,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dakshina_Kannada,6,1001.6639005163722,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dakshina_Kannada,7,1591.3275980927442,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dakshina_Kannada,8,1198.8270887765168,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dakshina_Kannada,9,211.9637946153673,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dakshina_Kannada,10,287.108431766873,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dakshina_Kannada,11,60.786791647404335,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dakshina_Kannada,12,73.62535779928001,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

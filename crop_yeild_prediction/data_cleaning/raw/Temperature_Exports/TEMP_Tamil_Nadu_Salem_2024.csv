@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Salem,1,Tamil_Nadu,31.927509668346413,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Salem,2,Tamil_Nadu,34.6284284542365,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Salem,3,Tamil_Nadu,36.951655924059516,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Salem,4,Tamil_Nadu,37.983263799367144,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Salem,5,Tamil_Nadu,36.292236024844705,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Salem,6,Tamil_Nadu,34.106617836634236,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Salem,7,Tamil_Nadu,32.58110629321456,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Salem,8,Tamil_Nadu,33.022607523731395,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Salem,9,Tamil_Nadu,33.989389429274574,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Salem,10,Tamil_Nadu,31.811527012773958,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Salem,11,Tamil_Nadu,30.406009609750363,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Salem,12,Tamil_Nadu,30.76478964022031,"{""type"":""MultiPoint"",""coordinates"":[]}"

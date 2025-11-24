@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ratnagiri,1,Maharashtra,30.956857169067064,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ratnagiri,2,Maharashtra,31.32792686627196,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ratnagiri,3,Maharashtra,32.278065526804184,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ratnagiri,4,Maharashtra,34.16038048732298,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ratnagiri,5,Maharashtra,33.762358428655105,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ratnagiri,6,Maharashtra,30.50649411133772,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ratnagiri,7,Maharashtra,28.355963108536287,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ratnagiri,8,Maharashtra,28.7988921270455,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ratnagiri,9,Maharashtra,28.882370001340757,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ratnagiri,10,Maharashtra,30.758702447905268,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ratnagiri,11,Maharashtra,31.048534714528643,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ratnagiri,12,Maharashtra,31.228772942496448,"{""type"":""MultiPoint"",""coordinates"":[]}"

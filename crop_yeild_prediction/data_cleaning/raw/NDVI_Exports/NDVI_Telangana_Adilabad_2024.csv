@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4007383583080269,Adilabad,1,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.36463493427839505,Adilabad,2,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3181236928900745,Adilabad,3,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2791885514313137,Adilabad,4,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.24400678522592054,Adilabad,5,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.28973800141988354,Adilabad,6,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Adilabad,7,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Adilabad,8,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5609797448517515,Adilabad,9,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5590841137918607,Adilabad,10,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5775463105141867,Adilabad,11,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4796498169490847,Adilabad,12,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"

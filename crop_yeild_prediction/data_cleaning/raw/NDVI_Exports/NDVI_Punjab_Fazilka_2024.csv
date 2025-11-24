@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6460045159809538,Fazilka,1,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6817574209670643,Fazilka,2,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.7104209174766374,Fazilka,3,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2866738795687756,Fazilka,4,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1822953736599434,Fazilka,5,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.18996157476831155,Fazilka,6,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3250482213928295,Fazilka,7,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.46606689331714496,Fazilka,8,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.691152367631143,Fazilka,9,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5529573283678615,Fazilka,10,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.24144475953768654,Fazilka,11,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.286678587928104,Fazilka,12,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

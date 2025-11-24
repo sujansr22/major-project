@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.8363474747970404,South_Andaman,1,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7751011181963149,South_Andaman,2,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.7341614322007701,South_Andaman,3,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.6569329579132472,South_Andaman,4,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.7539524933967289,South_Andaman,5,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,South_Andaman,6,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,South_Andaman,7,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,South_Andaman,8,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6522666957885472,South_Andaman,9,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5876630477964793,South_Andaman,10,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7107672015931017,South_Andaman,11,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.38784116363986054,South_Andaman,12,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"

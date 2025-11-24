@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,,Cuddalore,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4110308957750216,Cuddalore,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.36896230201377994,Cuddalore,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.34660657793178495,Cuddalore,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.34236001230559715,Cuddalore,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.46610002279869767,Cuddalore,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.43494088537237297,Cuddalore,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.4882572710012073,Cuddalore,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4602272459397125,Cuddalore,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5300431640348321,Cuddalore,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.534198895039764,Cuddalore,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6115938517286308,Cuddalore,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

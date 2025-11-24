@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Pakur,1,Jharkhand,23.862696376040557,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pakur,2,Jharkhand,28.159166301558493,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pakur,3,Jharkhand,32.78969456093133,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pakur,4,Jharkhand,40.40509169431056,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pakur,5,Jharkhand,37.60061338173624,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pakur,6,Jharkhand,37.03887463228391,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pakur,7,Jharkhand,33.65260687237905,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pakur,8,Jharkhand,32.5567409401014,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pakur,9,Jharkhand,33.26315641234275,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pakur,10,Jharkhand,32.84964010765476,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pakur,11,Jharkhand,30.319418539150043,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pakur,12,Jharkhand,26.599546222695125,"{""type"":""MultiPoint"",""coordinates"":[]}"

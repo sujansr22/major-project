@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Bundi,1,4.524365568809145,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bundi,2,3.037140507008574,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bundi,3,0.04974838943083962,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bundi,4,0.9361134281496465,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bundi,5,2.5594648499033403,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bundi,6,114.47153185962448,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bundi,7,339.30434998266713,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bundi,8,455.8527097231563,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bundi,9,199.1198599167593,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bundi,10,11.411373154818909,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bundi,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bundi,12,0.05070307478243836,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

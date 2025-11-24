@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4767613758745236,Wardha,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3751930554419123,Wardha,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.26175125774167274,Wardha,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2345117410507035,Wardha,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.227335564621653,Wardha,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.16367983124971247,Wardha,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Wardha,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Wardha,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.47377922636204783,Wardha,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6105796994234597,Wardha,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5489809562256152,Wardha,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5051500297993771,Wardha,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

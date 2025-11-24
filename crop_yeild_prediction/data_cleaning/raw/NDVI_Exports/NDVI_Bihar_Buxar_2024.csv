@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4725765524058665,Buxar,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6805863418648669,Buxar,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6136778076746685,Buxar,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.21248601023187194,Buxar,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.18793564781048472,Buxar,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1891855778178315,Buxar,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Buxar,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Buxar,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Buxar,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6582758576894283,Buxar,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3728880391076457,Buxar,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.26544887493900343,Buxar,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

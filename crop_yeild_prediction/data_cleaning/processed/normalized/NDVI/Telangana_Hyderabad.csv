@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.1930624881068526,Hyderabad,1,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.1969517426986055,Hyderabad,2,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2062364364264971,Hyderabad,3,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2177371977441811,Hyderabad,4,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2264596581660001,Hyderabad,5,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2653683105737727,Hyderabad,6,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Hyderabad,7,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Hyderabad,8,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Hyderabad,9,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.2172187566533054,Hyderabad,10,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2537623883740992,Hyderabad,11,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2344135608781164,Hyderabad,12,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"

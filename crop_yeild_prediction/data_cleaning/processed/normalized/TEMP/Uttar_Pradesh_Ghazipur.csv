@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ghazipur,1,Uttar_Pradesh,21.32515769326788,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ghazipur,2,Uttar_Pradesh,26.744876425064497,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ghazipur,3,Uttar_Pradesh,32.67838229175336,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ghazipur,4,Uttar_Pradesh,40.51468586169594,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ghazipur,5,Uttar_Pradesh,41.53821752517267,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ghazipur,6,Uttar_Pradesh,40.570989431638544,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ghazipur,7,Uttar_Pradesh,34.69253890322046,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ghazipur,8,Uttar_Pradesh,33.20789048847466,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ghazipur,9,Uttar_Pradesh,33.3723158858284,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ghazipur,10,Uttar_Pradesh,34.51696929350087,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ghazipur,11,Uttar_Pradesh,30.87034534409589,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ghazipur,12,Uttar_Pradesh,25.64960639094617,"{""type"":""MultiPoint"",""coordinates"":[]}"

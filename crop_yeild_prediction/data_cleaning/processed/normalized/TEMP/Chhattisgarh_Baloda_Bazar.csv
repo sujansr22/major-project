@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Baloda_Bazar,1,Chhattisgarh,27.854505107606865,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Baloda_Bazar,2,Chhattisgarh,31.40584523455321,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Baloda_Bazar,3,Chhattisgarh,35.02697857780424,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Baloda_Bazar,4,Chhattisgarh,38.31808241594762,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Baloda_Bazar,5,Chhattisgarh,41.63962362392145,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Baloda_Bazar,6,Chhattisgarh,39.33881533273825,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Baloda_Bazar,7,Chhattisgarh,31.71179212535952,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Baloda_Bazar,8,Chhattisgarh,30.823854507587026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Baloda_Bazar,9,Chhattisgarh,31.841516661707814,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Baloda_Bazar,10,Chhattisgarh,33.310632996132085,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Baloda_Bazar,11,Chhattisgarh,29.403344738669063,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Baloda_Bazar,12,Chhattisgarh,28.90219428741445,"{""type"":""MultiPoint"",""coordinates"":[]}"

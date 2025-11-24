@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4213029418104426,Damoh,1,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.487785466038727,Damoh,2,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3017810491515713,Damoh,3,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2106883912055436,Damoh,4,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2294265133596247,Damoh,5,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1902801768183973,Damoh,6,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3865909894853237,Damoh,7,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Damoh,8,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Damoh,9,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4919939540017559,Damoh,10,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3833882936693701,Damoh,11,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4290809231433897,Damoh,12,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

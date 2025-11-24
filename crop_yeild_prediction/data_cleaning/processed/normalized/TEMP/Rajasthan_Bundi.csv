@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bundi,1,Rajasthan,22.7620313765182,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bundi,2,Rajasthan,27.490376518218632,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bundi,3,Rajasthan,33.26297672064778,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bundi,4,Rajasthan,38.2204777327935,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bundi,5,Rajasthan,42.95864372469633,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bundi,6,Rajasthan,40.12078846153847,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bundi,7,Rajasthan,33.899978744939254,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bundi,8,Rajasthan,31.257396761133595,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bundi,9,Rajasthan,32.92998380566801,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bundi,10,Rajasthan,35.39168117408908,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bundi,11,Rajasthan,31.36535425101216,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bundi,12,Rajasthan,25.25811639676114,"{""type"":""MultiPoint"",""coordinates"":[]}"

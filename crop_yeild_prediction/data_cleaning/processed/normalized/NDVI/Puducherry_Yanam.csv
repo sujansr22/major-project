@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2846574487371299,Yanam,1,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3111074408394527,Yanam,2,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2991271683355777,Yanam,3,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.335356723761129,Yanam,4,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2699693786787885,Yanam,5,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Yanam,6,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Yanam,7,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Yanam,8,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.3082565644968462,Yanam,9,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.352059910208688,Yanam,10,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3410923725216895,Yanam,11,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2996841127091109,Yanam,12,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"

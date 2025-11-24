@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.362609362115726,Kolar,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3133519101832596,Kolar,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2855280479022741,Kolar,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2674852978433101,Kolar,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2299120040463085,Kolar,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4273017482697095,Kolar,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kolar,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kolar,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4244646540648411,Kolar,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5651610105736483,Kolar,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5470745709481852,Kolar,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5511713878588774,Kolar,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

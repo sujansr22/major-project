@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6644809154483242,Uttara_Kannada,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6157150626012162,Uttara_Kannada,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.576740523970019,Uttara_Kannada,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5528677406523217,Uttara_Kannada,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6295188575195116,Uttara_Kannada,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4871915632428904,Uttara_Kannada,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Uttara_Kannada,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Uttara_Kannada,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Uttara_Kannada,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5511086164500846,Uttara_Kannada,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7088612600550435,Uttara_Kannada,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6330838655880648,Uttara_Kannada,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

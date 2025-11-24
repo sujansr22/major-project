@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7883712170384861,Aizawl,1,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7684593197947058,Aizawl,2,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.7711324406494766,Aizawl,3,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.7112579276693349,Aizawl,4,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.7631819426710732,Aizawl,5,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1963204953844916,Aizawl,6,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Aizawl,7,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Aizawl,8,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.8611096553618656,Aizawl,9,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7333558113975105,Aizawl,10,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.8561181847095717,Aizawl,11,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.8695983174967935,Aizawl,12,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"

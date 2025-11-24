@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4656832277074443,Srikakulam,1,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4688687516560307,Srikakulam,2,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4099661746208278,Srikakulam,3,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3693442801692341,Srikakulam,4,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3322926799250401,Srikakulam,5,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4093883985164679,Srikakulam,6,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Srikakulam,7,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Srikakulam,8,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6428586356192765,Srikakulam,9,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6068962121345255,Srikakulam,10,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5868721814178905,Srikakulam,11,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5590943928211439,Srikakulam,12,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

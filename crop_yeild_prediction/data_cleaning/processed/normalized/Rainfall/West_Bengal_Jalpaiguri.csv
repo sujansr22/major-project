@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Jalpaiguri,1,5.058187454160847,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jalpaiguri,2,8.620688990694905,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jalpaiguri,3,103.16986702135776,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jalpaiguri,4,66.89914443737464,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jalpaiguri,5,240.55493374808975,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jalpaiguri,6,648.006655828095,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jalpaiguri,7,567.3171936387604,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jalpaiguri,8,404.6944083422184,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jalpaiguri,9,425.4385252530013,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jalpaiguri,10,92.97261444927366,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jalpaiguri,11,0.0,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jalpaiguri,12,0.0,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

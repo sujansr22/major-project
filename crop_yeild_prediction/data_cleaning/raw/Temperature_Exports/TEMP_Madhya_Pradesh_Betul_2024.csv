@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Betul,1,Madhya_Pradesh,27.23980556818641,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Betul,2,Madhya_Pradesh,30.87647651335064,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Betul,3,Madhya_Pradesh,34.400529536022844,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Betul,4,Madhya_Pradesh,36.48690491950478,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Betul,5,Madhya_Pradesh,39.60729666104515,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Betul,6,Madhya_Pradesh,35.9032399546441,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Betul,7,Madhya_Pradesh,28.736571944951287,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Betul,8,Madhya_Pradesh,28.329485371567387,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Betul,9,Madhya_Pradesh,29.084210041614632,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Betul,10,Madhya_Pradesh,31.275169365189914,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Betul,11,Madhya_Pradesh,28.194729389824886,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Betul,12,Madhya_Pradesh,28.127084040820346,"{""type"":""MultiPoint"",""coordinates"":[]}"

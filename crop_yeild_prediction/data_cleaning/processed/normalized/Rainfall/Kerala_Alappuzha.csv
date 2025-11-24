@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Alappuzha,1,30.83252515143089,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Alappuzha,2,6.628015863749948,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Alappuzha,3,40.52404205027376,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Alappuzha,4,70.44595190835128,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Alappuzha,5,700.3342996762975,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Alappuzha,6,723.6598139614222,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Alappuzha,7,703.0725025480921,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Alappuzha,8,459.7479380558926,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Alappuzha,9,149.2109547111011,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Alappuzha,10,333.6640620550539,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Alappuzha,11,224.0404969864852,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Alappuzha,12,57.215860823549335,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

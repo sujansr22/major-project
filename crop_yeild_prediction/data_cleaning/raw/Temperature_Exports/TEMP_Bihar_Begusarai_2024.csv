@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Begusarai,1,Bihar,22.14242591677087,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Begusarai,2,Bihar,26.30193968650942,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Begusarai,3,Bihar,31.332616977346078,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Begusarai,4,Bihar,38.10243115130716,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Begusarai,5,Bihar,37.37204466804314,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Begusarai,6,Bihar,37.20178555849591,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Begusarai,7,Bihar,34.01948119929041,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Begusarai,8,Bihar,32.922717887573796,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Begusarai,9,Bihar,33.274807339983155,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Begusarai,10,Bihar,33.4028760868933,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Begusarai,11,Bihar,30.697938174310064,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Begusarai,12,Bihar,26.13173873847674,"{""type"":""MultiPoint"",""coordinates"":[]}"

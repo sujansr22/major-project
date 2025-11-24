@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Chikballapura,1,0.5826974696814369,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chikballapura,2,0.08568644328672734,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chikballapura,3,0.0,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chikballapura,4,12.677232135966022,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chikballapura,5,90.30060920099345,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chikballapura,6,106.13039912330245,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chikballapura,7,51.30459488771658,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chikballapura,8,136.01687954744588,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chikballapura,9,69.68413789413322,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chikballapura,10,313.2528913057025,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chikballapura,11,20.836387853114342,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chikballapura,12,42.733246850785555,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

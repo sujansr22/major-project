@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Rajkot,1,Gujarat,29.087437675555133,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Rajkot,2,Gujarat,31.97559089282861,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Rajkot,3,Gujarat,35.414974613493314,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Rajkot,4,Gujarat,38.69298616873083,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Rajkot,5,Gujarat,40.18351589796681,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Rajkot,6,Gujarat,37.769221049105965,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Rajkot,7,Gujarat,32.69675189732738,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Rajkot,8,Gujarat,31.726363145034234,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Rajkot,9,Gujarat,32.551238876751746,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Rajkot,10,Gujarat,34.849274943099246,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Rajkot,11,Gujarat,32.52322922455069,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Rajkot,12,Gujarat,28.100382129726192,"{""type"":""MultiPoint"",""coordinates"":[]}"

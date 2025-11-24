@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dhanbad,1,Jharkhand,24.235571224758555,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dhanbad,2,Jharkhand,28.48740122914838,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dhanbad,3,Jharkhand,33.27971630816507,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dhanbad,4,Jharkhand,40.93357934591748,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dhanbad,5,Jharkhand,39.778895961369635,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dhanbad,6,Jharkhand,39.08818590869184,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dhanbad,7,Jharkhand,33.04938542581213,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dhanbad,8,Jharkhand,32.14268821334506,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dhanbad,9,Jharkhand,32.644092954345915,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dhanbad,10,Jharkhand,32.86424495171203,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dhanbad,11,Jharkhand,29.640057067603163,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dhanbad,12,Jharkhand,26.62484361281826,"{""type"":""MultiPoint"",""coordinates"":[]}"

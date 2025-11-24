@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Panch_Mahals,1,Gujarat,29.180894256436765,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Panch_Mahals,2,Gujarat,33.00142082149318,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Panch_Mahals,3,Gujarat,36.14414449324035,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Panch_Mahals,4,Gujarat,39.68253250667358,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Panch_Mahals,5,Gujarat,41.581212864892805,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Panch_Mahals,6,Gujarat,37.87862094204771,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Panch_Mahals,7,Gujarat,32.07661241711876,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Panch_Mahals,8,Gujarat,30.84649961250323,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Panch_Mahals,9,Gujarat,31.745937742185497,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Panch_Mahals,10,Gujarat,35.117497631964184,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Panch_Mahals,11,Gujarat,33.32738095238098,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Panch_Mahals,12,Gujarat,30.334114785154576,"{""type"":""MultiPoint"",""coordinates"":[]}"

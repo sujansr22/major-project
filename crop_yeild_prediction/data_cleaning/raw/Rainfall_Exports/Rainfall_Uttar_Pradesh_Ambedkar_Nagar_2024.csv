@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Ambedkar_Nagar,1,10.021393768539815,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ambedkar_Nagar,2,16.80064836011245,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ambedkar_Nagar,3,30.180899114013172,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ambedkar_Nagar,4,6.095534345755729,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ambedkar_Nagar,5,12.274808945789871,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ambedkar_Nagar,6,126.40252283978315,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ambedkar_Nagar,7,393.07289170347013,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ambedkar_Nagar,8,254.5003189051951,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ambedkar_Nagar,9,218.40374935745217,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ambedkar_Nagar,10,31.69563778071344,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ambedkar_Nagar,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ambedkar_Nagar,12,1.9215189899063543,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.44397864388695174,Kannauj,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5362295227853601,Kannauj,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.44085706247092143,Kannauj,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3484259789518371,Kannauj,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.39476883643140104,Kannauj,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3673993964655359,Kannauj,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kannauj,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kannauj,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Kannauj,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4026254924744307,Kannauj,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2883123785518458,Kannauj,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.49831661398460636,Kannauj,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

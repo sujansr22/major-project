@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Amethi,1,Uttar_Pradesh,20.907765344184472,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Amethi,2,Uttar_Pradesh,26.0916514072567,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Amethi,3,Uttar_Pradesh,32.31645473041708,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Amethi,4,Uttar_Pradesh,39.798228212953525,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Amethi,5,Uttar_Pradesh,41.1860902000678,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Amethi,6,Uttar_Pradesh,40.54005086469989,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Amethi,7,Uttar_Pradesh,34.480788402848425,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Amethi,8,Uttar_Pradesh,32.63112241437775,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Amethi,9,Uttar_Pradesh,33.06028992878941,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Amethi,10,Uttar_Pradesh,34.512377076975234,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Amethi,11,Uttar_Pradesh,30.414423533401163,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Amethi,12,Uttar_Pradesh,24.979294676161416,"{""type"":""MultiPoint"",""coordinates"":[]}"

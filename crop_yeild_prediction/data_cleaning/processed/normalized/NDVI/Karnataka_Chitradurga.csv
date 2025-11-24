@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3423517759168976,Chitradurga,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2856224968400363,Chitradurga,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2353890719787972,Chitradurga,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2355177842835035,Chitradurga,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.267620310788008,Chitradurga,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Chitradurga,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Chitradurga,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.452300055037268,Chitradurga,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Chitradurga,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4301198971703387,Chitradurga,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.482589152643702,Chitradurga,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3698872694494928,Chitradurga,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Ashoknagar,1,11.896174100660877,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ashoknagar,2,7.022326571842151,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ashoknagar,3,7.946453721658897,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ashoknagar,4,1.352567660224316,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ashoknagar,5,4.730110505600354,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ashoknagar,6,178.35606380171996,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ashoknagar,7,405.29226355376284,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ashoknagar,8,411.4790046505148,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ashoknagar,9,303.4993566111821,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ashoknagar,10,12.770583583422427,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ashoknagar,11,0.0,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ashoknagar,12,9.214176597171784,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.18854942833822727,Pulwama,1,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2650536471344344,Pulwama,2,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.34224471561083936,Pulwama,3,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.40658991676539213,Pulwama,4,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5526667304865278,Pulwama,5,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5183710057161449,Pulwama,6,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.5541522870584066,Pulwama,7,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6046668211905056,Pulwama,8,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5860736924249231,Pulwama,9,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.43951641192818663,Pulwama,10,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.21284081108827205,Pulwama,11,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.16337654584478808,Pulwama,12,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Rajkot,1,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Rajkot,2,0.6701793006797103,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Rajkot,3,0.10664492688968447,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Rajkot,4,0.3715823045208759,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Rajkot,5,0.01446760277973417,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Rajkot,6,102.5532083249577,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Rajkot,7,331.90636514323677,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Rajkot,8,338.3920272004986,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Rajkot,9,77.00589738018509,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Rajkot,10,71.47614806370625,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Rajkot,11,0.11018369651726102,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Rajkot,12,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

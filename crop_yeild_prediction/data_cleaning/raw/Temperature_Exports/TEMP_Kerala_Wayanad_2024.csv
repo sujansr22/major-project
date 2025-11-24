@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Wayanad,1,Kerala,27.61464229163667,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Wayanad,2,Kerala,29.327280840650637,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Wayanad,3,Kerala,30.80164675399454,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Wayanad,4,Kerala,31.26008061033541,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Wayanad,5,Kerala,29.316145098603698,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Wayanad,6,Kerala,25.82323592917806,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Wayanad,7,Kerala,24.087537066359566,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Wayanad,8,Kerala,25.591127105225276,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Wayanad,9,Kerala,26.166434432128966,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Wayanad,10,Kerala,26.530988916078883,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Wayanad,11,Kerala,26.59263854901395,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Wayanad,12,Kerala,26.50506693536778,"{""type"":""MultiPoint"",""coordinates"":[]}"

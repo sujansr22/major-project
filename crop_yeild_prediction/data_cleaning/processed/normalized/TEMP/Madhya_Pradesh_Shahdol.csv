@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Shahdol,1,Madhya_Pradesh,24.354082841867385,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Shahdol,2,Madhya_Pradesh,27.945970208895982,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Shahdol,3,Madhya_Pradesh,32.50220332910766,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Shahdol,4,Madhya_Pradesh,37.45897729151739,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Shahdol,5,Madhya_Pradesh,40.751222923441546,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Shahdol,6,Madhya_Pradesh,38.06640853221625,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Shahdol,7,Madhya_Pradesh,31.4130539326462,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Shahdol,8,Madhya_Pradesh,29.83134059968032,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Shahdol,9,Madhya_Pradesh,31.013922725017927,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Shahdol,10,Madhya_Pradesh,32.4324401973213,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Shahdol,11,Madhya_Pradesh,28.75400567712063,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Shahdol,12,Madhya_Pradesh,26.672786336328063,"{""type"":""MultiPoint"",""coordinates"":[]}"

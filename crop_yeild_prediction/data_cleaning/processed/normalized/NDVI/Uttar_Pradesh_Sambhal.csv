@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,,Sambhal,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5891178284322749,Sambhal,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5066403657472891,Sambhal,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3064733958984325,Sambhal,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3325170966081172,Sambhal,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3554398240025601,Sambhal,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Sambhal,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.7210891932967004,Sambhal,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.607966726904315,Sambhal,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4305536879289962,Sambhal,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3190353946864275,Sambhal,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4118154196199925,Sambhal,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

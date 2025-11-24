@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Firozabad,1,15.445775925297522,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Firozabad,2,8.273659327551586,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Firozabad,3,16.978089565260785,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Firozabad,4,3.992946087983776,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Firozabad,5,3.8365769371666025,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Firozabad,6,96.32710745897016,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Firozabad,7,283.68920591446283,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Firozabad,8,272.6481872430209,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Firozabad,9,342.9264601175712,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Firozabad,10,14.007009661270674,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Firozabad,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Firozabad,12,7.725503893224799,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

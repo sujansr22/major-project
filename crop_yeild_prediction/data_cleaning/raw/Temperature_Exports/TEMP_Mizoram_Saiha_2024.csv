@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Saiha,1,Mizoram,19.533564266713437,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Saiha,2,Mizoram,23.03439445759888,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Saiha,3,Mizoram,26.925227279370915,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Saiha,4,Mizoram,31.601549299891836,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Saiha,5,Mizoram,29.458586921570355,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Saiha,6,Mizoram,27.736119149931312,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Saiha,7,Mizoram,27.507825426057487,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Saiha,8,Mizoram,26.20147037329358,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Saiha,9,Mizoram,27.27052237715221,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Saiha,10,Mizoram,26.70372124294776,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Saiha,11,Mizoram,24.61349060188839,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Saiha,12,Mizoram,22.518006957233478,"{""type"":""MultiPoint"",""coordinates"":[]}"

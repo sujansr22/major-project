@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Vellore,1,Tamil_Nadu,30.580104292017655,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Vellore,2,Tamil_Nadu,33.38654833533895,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Vellore,3,Tamil_Nadu,36.39412254312073,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Vellore,4,Tamil_Nadu,37.867575210589656,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Vellore,5,Tamil_Nadu,37.80172482952266,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Vellore,6,Tamil_Nadu,34.87307260328921,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Vellore,7,Tamil_Nadu,33.310123345367046,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Vellore,8,Tamil_Nadu,33.53221821099076,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Vellore,9,Tamil_Nadu,34.416495186522255,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Vellore,10,Tamil_Nadu,32.21790613718411,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Vellore,11,Tamil_Nadu,30.081657641395925,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Vellore,12,Tamil_Nadu,29.972865022061796,"{""type"":""MultiPoint"",""coordinates"":[]}"

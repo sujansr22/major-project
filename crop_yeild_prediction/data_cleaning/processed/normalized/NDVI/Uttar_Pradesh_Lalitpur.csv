@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6108709991254496,Lalitpur,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5539940765541262,Lalitpur,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4019523938656263,Lalitpur,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.218994563634409,Lalitpur,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2309013855071658,Lalitpur,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1951877924269281,Lalitpur,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Lalitpur,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Lalitpur,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Lalitpur,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3979866075704303,Lalitpur,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2898768855727491,Lalitpur,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3785673070418491,Lalitpur,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

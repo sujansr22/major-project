@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Hugli,1,West_Bengal,25.070964385462112,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hugli,2,West_Bengal,29.41369818002591,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hugli,3,West_Bengal,32.53521841514394,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hugli,4,West_Bengal,38.53793103448274,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hugli,5,West_Bengal,35.50969496723316,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hugli,6,West_Bengal,36.104229568646076,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hugli,7,West_Bengal,33.01518227122541,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hugli,8,West_Bengal,32.551788028696095,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hugli,9,West_Bengal,33.347726401489574,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hugli,10,West_Bengal,32.847795768605906,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hugli,11,West_Bengal,30.376736459721446,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hugli,12,West_Bengal,27.470924225552665,"{""type"":""MultiPoint"",""coordinates"":[]}"

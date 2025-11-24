@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Pithoragarh,1,12.23512282010568,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pithoragarh,2,23.222716160682236,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pithoragarh,3,55.68700277795476,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pithoragarh,4,11.793369318296843,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pithoragarh,5,22.734676050833063,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pithoragarh,6,126.31593700595671,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pithoragarh,7,308.7944242977742,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pithoragarh,8,218.47667407532555,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pithoragarh,9,278.927658485542,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pithoragarh,10,21.36225932573878,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pithoragarh,11,0.4846478208426908,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pithoragarh,12,17.187815132147623,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

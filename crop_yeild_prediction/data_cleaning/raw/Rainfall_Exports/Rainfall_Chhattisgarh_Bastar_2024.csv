@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Bastar,1,6.139077269591299,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bastar,2,5.877420815147572,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bastar,3,18.342437686433552,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bastar,4,24.807144679148646,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bastar,5,120.25650567652791,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bastar,6,211.06439528932106,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bastar,7,311.51178088763237,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bastar,8,417.70918369716725,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bastar,9,238.75226698287472,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bastar,10,55.75207551746933,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bastar,11,9.93523373995256,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bastar,12,19.03560712020774,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

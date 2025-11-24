@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.44960233651124104,Rewa,1,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5240606068542236,Rewa,2,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4335154137132809,Rewa,3,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2723946936615644,Rewa,4,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.21289094004130332,Rewa,5,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.18258449685318168,Rewa,6,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Rewa,7,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Rewa,8,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6126559474190302,Rewa,9,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4309563785585018,Rewa,10,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3707349704269451,Rewa,11,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3226037404325311,Rewa,12,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5249783699215556,Bundi,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5195257115412516,Bundi,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.39671720598374155,Bundi,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.20154189133887485,Bundi,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.18066076429431652,Bundi,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.13829766295260998,Bundi,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bundi,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bundi,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5029442342031839,Bundi,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.38894209245782674,Bundi,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3002034589357605,Bundi,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.36949925794375543,Bundi,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

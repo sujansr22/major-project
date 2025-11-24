@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Gandhinagar,1,0.011971162411333244,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Gandhinagar,2,0.5642933159524236,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Gandhinagar,3,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Gandhinagar,4,0.9026795493759046,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Gandhinagar,5,5.5576902785174696,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Gandhinagar,6,46.254302237844335,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Gandhinagar,7,352.80775938035555,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Gandhinagar,8,556.7258986977945,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Gandhinagar,9,189.76142116296631,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Gandhinagar,10,17.835611820647024,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Gandhinagar,11,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Gandhinagar,12,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

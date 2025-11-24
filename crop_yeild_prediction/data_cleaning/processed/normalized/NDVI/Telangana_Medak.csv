@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3083865438685679,Medak,1,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3157311941730591,Medak,2,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.353270483281644,Medak,3,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3132877614245554,Medak,4,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2594820379986438,Medak,5,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3205133804342971,Medak,6,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Medak,7,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5293882665801759,Medak,8,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4186753525844226,Medak,9,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5504345862607699,Medak,10,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4565933642205485,Medak,11,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3698921943228748,Medak,12,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"

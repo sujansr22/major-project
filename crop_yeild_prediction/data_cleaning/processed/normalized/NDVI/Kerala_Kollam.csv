@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6321828228479331,Kollam,1,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5943520086300587,Kollam,2,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5547474706538222,Kollam,3,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4674471706205719,Kollam,4,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6561970927267052,Kollam,5,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Kollam,6,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3629658533282242,Kollam,7,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kollam,8,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.3504914706609771,Kollam,9,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Kollam,10,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6152312668711301,Kollam,11,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6759170486498457,Kollam,12,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

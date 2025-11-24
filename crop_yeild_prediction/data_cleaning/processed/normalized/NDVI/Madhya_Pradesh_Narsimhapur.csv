@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5336839787378774,Narsimhapur,1,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5389239732234621,Narsimhapur,2,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3805209547358262,Narsimhapur,3,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3344327494928007,Narsimhapur,4,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.44271834448581,Narsimhapur,5,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.309831025333768,Narsimhapur,6,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Narsimhapur,7,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Narsimhapur,8,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Narsimhapur,9,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5608362043032875,Narsimhapur,10,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4457299010064463,Narsimhapur,11,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4571105024881294,Narsimhapur,12,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Moradabad,1,Uttar_Pradesh,18.28447925883517,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Moradabad,2,Uttar_Pradesh,23.75546765211056,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Moradabad,3,Uttar_Pradesh,30.206175506167718,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Moradabad,4,Uttar_Pradesh,36.335892364544854,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Moradabad,5,Uttar_Pradesh,39.71825586842244,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Moradabad,6,Uttar_Pradesh,39.099825638890344,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Moradabad,7,Uttar_Pradesh,33.835096028730575,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Moradabad,8,Uttar_Pradesh,32.83753968667051,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Moradabad,9,Uttar_Pradesh,32.28753187945664,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Moradabad,10,Uttar_Pradesh,33.51919273408633,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Moradabad,11,Uttar_Pradesh,28.462991203872395,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Moradabad,12,Uttar_Pradesh,22.387693228543178,"{""type"":""MultiPoint"",""coordinates"":[]}"

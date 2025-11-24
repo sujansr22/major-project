@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4956862374448857,Buldana,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4058733476642639,Buldana,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2944389499571108,Buldana,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2262856013342927,Buldana,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1792995717694907,Buldana,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1564343515033576,Buldana,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Buldana,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Buldana,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6034933413845536,Buldana,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5704860093240973,Buldana,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5367188027861944,Buldana,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5047415839234904,Buldana,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

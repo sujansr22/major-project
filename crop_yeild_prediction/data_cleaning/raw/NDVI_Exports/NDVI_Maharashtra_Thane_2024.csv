@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.39008525152208806,Thane,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3214468698126099,Thane,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.266507070869757,Thane,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.24391519766160255,Thane,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.26883799705333244,Thane,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2979909191112906,Thane,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Thane,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Thane,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4419245806507214,Thane,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5992819137972731,Thane,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5309639719539203,Thane,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4446525438385921,Thane,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

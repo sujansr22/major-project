@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5434676700820528,Pratapgarh,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3986068086301369,Pratapgarh,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2607707798969815,Pratapgarh,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2064295241584516,Pratapgarh,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2030399662676505,Pratapgarh,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1928444709289294,Pratapgarh,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Pratapgarh,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Pratapgarh,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6082355884738472,Pratapgarh,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4675174123652625,Pratapgarh,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4198930328093141,Pratapgarh,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4759722563386263,Pratapgarh,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

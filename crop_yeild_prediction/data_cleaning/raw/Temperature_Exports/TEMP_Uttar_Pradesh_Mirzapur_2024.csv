@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Mirzapur,1,Uttar_Pradesh,21.900216908860664,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mirzapur,2,Uttar_Pradesh,26.890025953834765,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mirzapur,3,Uttar_Pradesh,32.6027232719385,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mirzapur,4,Uttar_Pradesh,40.35398146871121,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mirzapur,5,Uttar_Pradesh,42.01236505886628,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mirzapur,6,Uttar_Pradesh,41.074955176348155,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mirzapur,7,Uttar_Pradesh,34.68605012726155,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mirzapur,8,Uttar_Pradesh,32.57098561881717,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mirzapur,9,Uttar_Pradesh,33.27262434645235,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mirzapur,10,Uttar_Pradesh,34.66457113482203,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mirzapur,11,Uttar_Pradesh,30.96406208859409,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mirzapur,12,Uttar_Pradesh,26.05858294569753,"{""type"":""MultiPoint"",""coordinates"":[]}"

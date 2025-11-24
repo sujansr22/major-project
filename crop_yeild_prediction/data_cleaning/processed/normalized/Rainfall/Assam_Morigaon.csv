@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Morigaon,1,4.43649098485671,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Morigaon,2,12.43880789379088,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Morigaon,3,97.26880957962594,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Morigaon,4,72.69257066044425,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Morigaon,5,364.55553248013786,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Morigaon,6,433.4715998598247,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Morigaon,7,332.666829330924,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Morigaon,8,263.85163478773114,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Morigaon,9,103.20165076476668,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Morigaon,10,129.25603228449398,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Morigaon,11,5.8276049611561165,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Morigaon,12,0.0,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.0836710819006033,Mainpuri,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6382658335179232,Mainpuri,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.488918013327092,Mainpuri,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2721463235478018,Mainpuri,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3147168125108794,Mainpuri,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3230717793499318,Mainpuri,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Mainpuri,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Mainpuri,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Mainpuri,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4988094450336317,Mainpuri,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2807162559035123,Mainpuri,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4031907701937772,Mainpuri,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

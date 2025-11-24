@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bargarh,1,Odisha,28.228911939969112,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bargarh,2,Odisha,31.513943339820617,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bargarh,3,Odisha,34.85868562027247,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bargarh,4,Odisha,37.95929756626073,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bargarh,5,Odisha,41.38313035452742,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bargarh,6,Odisha,39.11257097570276,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bargarh,7,Odisha,31.6943801288096,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bargarh,8,Odisha,31.059814209185213,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bargarh,9,Odisha,32.069727734194736,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bargarh,10,Odisha,33.502060552557126,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bargarh,11,Odisha,29.80946409582473,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bargarh,12,Odisha,29.179265062900004,"{""type"":""MultiPoint"",""coordinates"":[]}"

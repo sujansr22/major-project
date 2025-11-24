@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Dhaulpur,1,13.053733283079112,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dhaulpur,2,4.418073264536779,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dhaulpur,3,9.771203698653588,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dhaulpur,4,2.116782676842494,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dhaulpur,5,4.961063305937056,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dhaulpur,6,90.5360110091379,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dhaulpur,7,310.1098179203545,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dhaulpur,8,356.8253538346637,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dhaulpur,9,290.1857114250151,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dhaulpur,10,13.346546383977218,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dhaulpur,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dhaulpur,12,3.6599816969449033,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

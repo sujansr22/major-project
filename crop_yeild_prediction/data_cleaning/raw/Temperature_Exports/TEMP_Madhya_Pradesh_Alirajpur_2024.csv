@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Alirajpur,1,Madhya_Pradesh,29.23191382331002,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Alirajpur,2,Madhya_Pradesh,32.88432756856145,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Alirajpur,3,Madhya_Pradesh,35.83223126160037,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Alirajpur,4,Madhya_Pradesh,39.41826918073167,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Alirajpur,5,Madhya_Pradesh,41.14919773109678,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Alirajpur,6,Madhya_Pradesh,36.8100851706014,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Alirajpur,7,Madhya_Pradesh,30.94060087772553,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Alirajpur,8,Madhya_Pradesh,29.95890301653107,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Alirajpur,9,Madhya_Pradesh,30.493810820656023,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Alirajpur,10,Madhya_Pradesh,34.55403736404794,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Alirajpur,11,Madhya_Pradesh,31.694896702457964,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Alirajpur,12,Madhya_Pradesh,30.04785685788132,"{""type"":""MultiPoint"",""coordinates"":[]}"

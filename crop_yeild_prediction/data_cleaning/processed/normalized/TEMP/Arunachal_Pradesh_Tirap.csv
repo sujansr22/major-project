@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Tirap,1,Arunachal_Pradesh,20.097321975107118,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tirap,2,Arunachal_Pradesh,19.547031218118747,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tirap,3,Arunachal_Pradesh,24.004810242807576,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tirap,4,Arunachal_Pradesh,25.757794327688224,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tirap,5,Arunachal_Pradesh,27.55690675372372,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tirap,6,Arunachal_Pradesh,28.28784941848601,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tirap,7,Arunachal_Pradesh,28.81810344827584,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tirap,8,Arunachal_Pradesh,28.93236074270557,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tirap,9,Arunachal_Pradesh,29.770082636196683,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tirap,10,Arunachal_Pradesh,26.43543664558253,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tirap,11,Arunachal_Pradesh,24.89786778208528,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tirap,12,Arunachal_Pradesh,21.828514588859413,"{""type"":""MultiPoint"",""coordinates"":[]}"

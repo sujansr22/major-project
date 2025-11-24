@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Dhalai,1,10.880579766353506,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dhalai,2,40.46943443518786,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dhalai,3,220.92927893806203,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dhalai,4,105.85377626641362,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dhalai,5,715.7058719498215,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dhalai,6,772.1655257226365,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dhalai,7,533.2562160798461,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dhalai,8,1008.1544233179072,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dhalai,9,358.341145850396,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dhalai,10,179.1016251143729,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dhalai,11,26.58243849541626,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dhalai,12,8.707760333169777,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"

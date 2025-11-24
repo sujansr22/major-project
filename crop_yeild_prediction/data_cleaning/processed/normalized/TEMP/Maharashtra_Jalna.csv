@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jalna,1,Maharashtra,29.71353104166825,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jalna,2,Maharashtra,33.50541558765127,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jalna,3,Maharashtra,37.56295460207928,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jalna,4,Maharashtra,39.046217091603694,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jalna,5,Maharashtra,40.7275777457324,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jalna,6,Maharashtra,35.34379657382729,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jalna,7,Maharashtra,30.05099244248817,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jalna,8,Maharashtra,30.190414568406432,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jalna,9,Maharashtra,30.119641980807994,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jalna,10,Maharashtra,32.68354108311753,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jalna,11,Maharashtra,30.91374546058542,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jalna,12,Maharashtra,31.00594031000143,"{""type"":""MultiPoint"",""coordinates"":[]}"

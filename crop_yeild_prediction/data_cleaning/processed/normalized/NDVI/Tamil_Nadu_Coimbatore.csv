@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6041232950577684,Coimbatore,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5464477857974204,Coimbatore,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4576272099349474,Coimbatore,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4212528703536962,Coimbatore,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4147669474349971,Coimbatore,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5384938342294886,Coimbatore,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Coimbatore,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Coimbatore,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5070186095134893,Coimbatore,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Coimbatore,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,,Coimbatore,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5844214871740375,Coimbatore,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5268380136642673,Chhindwara,1,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4652848954098968,Chhindwara,2,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3255741144891714,Chhindwara,3,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2843650641646332,Chhindwara,4,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3407431228212946,Chhindwara,5,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2825255466497446,Chhindwara,6,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Chhindwara,7,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Chhindwara,8,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Chhindwara,9,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6026008786625756,Chhindwara,10,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5022788507545325,Chhindwara,11,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4766912370021032,Chhindwara,12,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Rampur,1,Uttar_Pradesh,18.494093573483955,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Rampur,2,Uttar_Pradesh,23.83245657039326,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Rampur,3,Uttar_Pradesh,30.24115101779813,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Rampur,4,Uttar_Pradesh,36.46290312266866,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Rampur,5,Uttar_Pradesh,39.30559522540765,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Rampur,6,Uttar_Pradesh,38.73521901310881,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Rampur,7,Uttar_Pradesh,33.72002557817329,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Rampur,8,Uttar_Pradesh,32.7877651071086,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Rampur,9,Uttar_Pradesh,32.23278269210273,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Rampur,10,Uttar_Pradesh,33.444243845252046,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Rampur,11,Uttar_Pradesh,28.519096237877005,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Rampur,12,Uttar_Pradesh,22.40477246083342,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Azamgarh,1,Uttar_Pradesh,21.320413250529548,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Azamgarh,2,Uttar_Pradesh,26.660453019408937,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Azamgarh,3,Uttar_Pradesh,32.56147317761992,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Azamgarh,4,Uttar_Pradesh,40.49273641590179,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Azamgarh,5,Uttar_Pradesh,41.22200976931165,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Azamgarh,6,Uttar_Pradesh,40.0513090589473,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Azamgarh,7,Uttar_Pradesh,34.48381147245716,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Azamgarh,8,Uttar_Pradesh,33.05737957666315,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Azamgarh,9,Uttar_Pradesh,33.19104912032968,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Azamgarh,10,Uttar_Pradesh,34.719701445224146,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Azamgarh,11,Uttar_Pradesh,30.89437616172679,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Azamgarh,12,Uttar_Pradesh,25.54734658002046,"{""type"":""MultiPoint"",""coordinates"":[]}"

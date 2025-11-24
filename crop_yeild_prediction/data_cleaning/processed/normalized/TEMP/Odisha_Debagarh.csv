@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Debagarh,1,Odisha,27.34748605659987,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Debagarh,2,Odisha,30.738863871100985,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Debagarh,3,Odisha,35.28409832679198,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Debagarh,4,Odisha,39.34223300970871,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Debagarh,5,Odisha,40.745333608758486,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Debagarh,6,Odisha,37.95692212352817,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Debagarh,7,Odisha,31.643385664118973,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Debagarh,8,Odisha,30.930365626936567,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Debagarh,9,Odisha,32.33960545341871,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Debagarh,10,Odisha,32.79258004544512,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Debagarh,11,Odisha,29.33465193141912,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Debagarh,12,Odisha,28.30047717413756,"{""type"":""MultiPoint"",""coordinates"":[]}"

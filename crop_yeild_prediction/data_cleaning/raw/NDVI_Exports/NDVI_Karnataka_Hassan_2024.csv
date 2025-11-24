@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5014546879776346,Hassan,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.442304008070489,Hassan,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.35797702331688247,Hassan,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.39121285589942195,Hassan,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.38767643837934135,Hassan,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Hassan,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Hassan,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Hassan,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Hassan,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5274543141092785,Hassan,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5802912322271416,Hassan,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5264684029780772,Hassan,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

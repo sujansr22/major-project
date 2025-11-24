@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dimapur,1,Nagaland,23.10053239838981,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dimapur,2,Nagaland,24.983196987404227,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dimapur,3,Nagaland,29.528314504609774,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dimapur,4,Nagaland,32.79009868848202,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dimapur,5,Nagaland,31.565958966367987,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dimapur,6,Nagaland,31.755648617062707,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dimapur,7,Nagaland,32.73619010518114,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dimapur,8,Nagaland,31.845669393585247,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dimapur,9,Nagaland,32.74294896766652,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dimapur,10,Nagaland,29.941682898324878,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dimapur,11,Nagaland,27.90296065446044,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dimapur,12,Nagaland,24.54302687962601,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3309445499536587,Madhubani,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.45285604336697566,Madhubani,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5269554355669811,Madhubani,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3512469176585448,Madhubani,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3524822876969761,Madhubani,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3420184878957557,Madhubani,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Madhubani,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Madhubani,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5668644829279385,Madhubani,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5815473862636327,Madhubani,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2757369450247349,Madhubani,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3130350326833609,Madhubani,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

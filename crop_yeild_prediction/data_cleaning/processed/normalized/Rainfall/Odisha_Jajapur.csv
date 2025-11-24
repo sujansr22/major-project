@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Jajapur,1,16.501424433394142,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jajapur,2,26.88166541178664,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jajapur,3,52.35224202655602,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jajapur,4,20.05688334945853,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jajapur,5,115.94926987559536,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jajapur,6,124.00018184476396,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jajapur,7,188.40382226684696,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jajapur,8,347.7202986926052,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jajapur,9,265.17721187548017,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jajapur,10,116.87987888773706,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jajapur,11,12.252816871803,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jajapur,12,19.297400182557187,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

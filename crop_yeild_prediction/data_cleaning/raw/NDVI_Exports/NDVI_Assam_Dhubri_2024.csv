@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.26065871698763277,Dhubri,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2638450732710767,Dhubri,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3064514310792649,Dhubri,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.382830820814363,Dhubri,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.38208442247759394,Dhubri,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Dhubri,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Dhubri,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.4677354179450674,Dhubri,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4770912464975724,Dhubri,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.48487187959937433,Dhubri,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4509758674437791,Dhubri,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3813611452385792,Dhubri,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

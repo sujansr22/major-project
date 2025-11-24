@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4463355905887623,Jalgaon,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4110139608888701,Jalgaon,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.33703275631127205,Jalgaon,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.25971905357898106,Jalgaon,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.20505962254411952,Jalgaon,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.19492159008564458,Jalgaon,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Jalgaon,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Jalgaon,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.11444366609875892,Jalgaon,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.600664555865086,Jalgaon,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5120834147354333,Jalgaon,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.42780265002097956,Jalgaon,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

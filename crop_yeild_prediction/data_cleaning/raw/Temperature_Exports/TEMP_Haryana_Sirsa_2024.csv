@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sirsa,1,Haryana,17.83983648914429,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sirsa,2,Haryana,24.72399701772655,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sirsa,3,Haryana,30.965467329965445,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sirsa,4,Haryana,36.71955188770201,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sirsa,5,Haryana,42.63562017148073,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sirsa,6,Haryana,42.15561682927771,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sirsa,7,Haryana,37.96173820266606,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sirsa,8,Haryana,34.53758821487797,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sirsa,9,Haryana,35.16462278097002,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sirsa,10,Haryana,36.75498695255357,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sirsa,11,Haryana,31.15128224904557,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sirsa,12,Haryana,23.21353078040442,"{""type"":""MultiPoint"",""coordinates"":[]}"

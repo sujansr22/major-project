@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Parbhani,1,Maharashtra,31.22604941836098,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Parbhani,2,Maharashtra,35.00673658132238,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Parbhani,3,Maharashtra,38.6132412521305,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Parbhani,4,Maharashtra,39.54345760880703,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Parbhani,5,Maharashtra,41.07650532276543,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Parbhani,6,Maharashtra,36.14468328847247,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Parbhani,7,Maharashtra,30.90869152176141,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Parbhani,8,Maharashtra,31.036977153554563,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Parbhani,9,Maharashtra,30.893547485773354,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Parbhani,10,Maharashtra,33.06062736916615,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Parbhani,11,Maharashtra,31.21577829727388,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Parbhani,12,Maharashtra,31.822119978764835,"{""type"":""MultiPoint"",""coordinates"":[]}"

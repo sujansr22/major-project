@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,,Hathras,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6001985277559782,Hathras,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4405773772467049,Hathras,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2624887694211129,Hathras,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3697086844105585,Hathras,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3903026139210249,Hathras,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Hathras,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Hathras,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5401328166709033,Hathras,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3634023057142945,Hathras,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2675729420223002,Hathras,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5180234961704581,Hathras,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

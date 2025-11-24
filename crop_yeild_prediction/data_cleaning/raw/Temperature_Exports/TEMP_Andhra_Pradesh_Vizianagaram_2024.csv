@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Vizianagaram,1,Andhra_Pradesh,27.935701135634936,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Vizianagaram,2,Andhra_Pradesh,30.129196574478193,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Vizianagaram,3,Andhra_Pradesh,32.39573981755372,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Vizianagaram,4,Andhra_Pradesh,35.901185280185366,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Vizianagaram,5,Andhra_Pradesh,36.026185797323265,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Vizianagaram,6,Andhra_Pradesh,34.877846844424226,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Vizianagaram,7,Andhra_Pradesh,31.181296154562187,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Vizianagaram,8,Andhra_Pradesh,31.680404608733404,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Vizianagaram,9,Andhra_Pradesh,31.812592309124376,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Vizianagaram,10,Andhra_Pradesh,32.38895083052354,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Vizianagaram,11,Andhra_Pradesh,29.46866247440167,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Vizianagaram,12,Andhra_Pradesh,28.447044039467965,"{""type"":""MultiPoint"",""coordinates"":[]}"

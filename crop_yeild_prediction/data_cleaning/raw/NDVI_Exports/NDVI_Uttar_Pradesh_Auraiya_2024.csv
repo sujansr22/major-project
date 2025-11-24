@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5836735978901368,Auraiya,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6412580062046455,Auraiya,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.543760706318661,Auraiya,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.24585319857384522,Auraiya,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.26644435887973894,Auraiya,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.24923493528494392,Auraiya,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Auraiya,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Auraiya,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Auraiya,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5490306731728433,Auraiya,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3157912551199609,Auraiya,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.401354007156834,Auraiya,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

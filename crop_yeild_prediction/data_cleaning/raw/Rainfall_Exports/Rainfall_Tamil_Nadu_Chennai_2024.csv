@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Chennai,1,41.41604557457063,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chennai,2,0.0,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chennai,3,0.0,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chennai,4,2.029953118105639,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chennai,5,34.09696347118882,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chennai,6,183.3688930559858,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chennai,7,140.34767124198177,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chennai,8,113.4189124823819,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chennai,9,114.49311696314287,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chennai,10,277.57296516965147,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chennai,11,494.50760159480836,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chennai,12,342.575973231402,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

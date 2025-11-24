@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Uttar_Bastar_Kanker,1,9.807689445901849,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Uttar_Bastar_Kanker,2,13.0639114314036,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Uttar_Bastar_Kanker,3,28.72988128035985,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Uttar_Bastar_Kanker,4,34.96227063719676,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Uttar_Bastar_Kanker,5,45.79512125615609,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Uttar_Bastar_Kanker,6,174.75002704508876,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Uttar_Bastar_Kanker,7,395.78702891354914,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Uttar_Bastar_Kanker,8,324.2393696593607,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Uttar_Bastar_Kanker,9,247.25246104229845,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Uttar_Bastar_Kanker,10,36.82750799748936,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Uttar_Bastar_Kanker,11,6.422957344767545,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Uttar_Bastar_Kanker,12,3.105196234220637,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

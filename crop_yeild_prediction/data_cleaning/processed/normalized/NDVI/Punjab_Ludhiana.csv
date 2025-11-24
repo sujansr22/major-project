@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.573329026072625,Ludhiana,1,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6489517591684328,Ludhiana,2,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6308958857296145,Ludhiana,3,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3790905572101934,Ludhiana,4,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2470944313932407,Ludhiana,5,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1934638428434423,Ludhiana,6,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.228466144856621,Ludhiana,7,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6913849686040973,Ludhiana,8,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6410674572976324,Ludhiana,9,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4551043647459858,Ludhiana,10,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.201327919999214,Ludhiana,11,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3452181959148261,Ludhiana,12,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

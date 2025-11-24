@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.15759770355101482,Kapurthala,1,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6206528034161383,Kapurthala,2,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5765718054955911,Kapurthala,3,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.41845350596277936,Kapurthala,4,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.30233498488550825,Kapurthala,5,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2132391946634813,Kapurthala,6,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3458896239139457,Kapurthala,7,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.41550292011082945,Kapurthala,8,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7052864231795566,Kapurthala,9,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4317828579698549,Kapurthala,10,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2141901454434688,Kapurthala,11,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.39469730843486583,Kapurthala,12,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

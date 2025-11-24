@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5163454712098697,Sidhi,1,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5028684908998927,Sidhi,2,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4111685843030589,Sidhi,3,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2928095737144853,Sidhi,4,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.278326422162924,Sidhi,5,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2719500092648974,Sidhi,6,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Sidhi,7,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Sidhi,8,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6120682631060212,Sidhi,9,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5874875117840893,Sidhi,10,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4735674981852846,Sidhi,11,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4559140738943064,Sidhi,12,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

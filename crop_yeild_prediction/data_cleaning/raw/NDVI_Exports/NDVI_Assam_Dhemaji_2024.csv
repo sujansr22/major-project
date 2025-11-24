@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.40124775114864736,Dhemaji,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.36601509518381486,Dhemaji,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.45256566123270947,Dhemaji,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5008084612949061,Dhemaji,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5054294179987843,Dhemaji,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Dhemaji,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.44717802626713554,Dhemaji,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.006857859146293596,Dhemaji,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,-0.010666603229153884,Dhemaji,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5396811891755984,Dhemaji,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5318004243323929,Dhemaji,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.42937721457796457,Dhemaji,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

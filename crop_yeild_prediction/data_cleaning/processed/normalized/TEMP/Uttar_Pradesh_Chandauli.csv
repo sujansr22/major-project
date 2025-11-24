@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Chandauli,1,Uttar_Pradesh,21.66261046148352,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chandauli,2,Uttar_Pradesh,26.85656520574845,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chandauli,3,Uttar_Pradesh,32.658540123181275,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chandauli,4,Uttar_Pradesh,40.3140074087298,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chandauli,5,Uttar_Pradesh,41.52780282067302,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chandauli,6,Uttar_Pradesh,40.82978443274124,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chandauli,7,Uttar_Pradesh,34.62813978398642,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chandauli,8,Uttar_Pradesh,32.812699723288404,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chandauli,9,Uttar_Pradesh,33.11164866553601,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chandauli,10,Uttar_Pradesh,34.235994822815314,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chandauli,11,Uttar_Pradesh,30.41368383468714,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chandauli,12,Uttar_Pradesh,25.66298312951888,"{""type"":""MultiPoint"",""coordinates"":[]}"

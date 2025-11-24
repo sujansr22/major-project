@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Mansa,1,8.409858877851747,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mansa,2,23.855572659632383,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mansa,3,18.78012468776965,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mansa,4,7.68772100079822,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mansa,5,6.521517562106951,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mansa,6,31.708924880437586,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mansa,7,128.67976464491863,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mansa,8,173.08681923804463,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mansa,9,85.56107624990352,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mansa,10,8.829514390490287,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mansa,11,0.0,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mansa,12,14.121782616230371,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

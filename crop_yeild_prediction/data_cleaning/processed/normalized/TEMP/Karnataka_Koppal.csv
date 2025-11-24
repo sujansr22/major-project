@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Koppal,1,Karnataka,31.90511552405172,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Koppal,2,Karnataka,34.3457518532547,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Koppal,3,Karnataka,37.51163032303444,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Koppal,4,Karnataka,38.16240463178399,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Koppal,5,Karnataka,35.833131324062514,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Koppal,6,Karnataka,30.59691683350469,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Koppal,7,Karnataka,28.569437800984797,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Koppal,8,Karnataka,29.719073643201117,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Koppal,9,Karnataka,29.64401385206428,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Koppal,10,Karnataka,30.70407120826794,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Koppal,11,Karnataka,29.628385909853364,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Koppal,12,Karnataka,30.466331908446502,"{""type"":""MultiPoint"",""coordinates"":[]}"

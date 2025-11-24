@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3300397831814191,Karimnagar,1,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4525957191216517,Karimnagar,2,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4662978418826948,Karimnagar,3,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3579881615631605,Karimnagar,4,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2533058244709064,Karimnagar,5,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2956622489056085,Karimnagar,6,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Karimnagar,7,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Karimnagar,8,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5597540204152714,Karimnagar,9,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.541860184401312,Karimnagar,10,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4617079370844676,Karimnagar,11,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.37890524627657,Karimnagar,12,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"

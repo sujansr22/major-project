@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Chandigarh,1,23.33991709081768,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chandigarh,2,45.08315668425557,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chandigarh,3,47.35654089116064,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chandigarh,4,10.663532967246876,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chandigarh,5,12.20581200299899,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chandigarh,6,45.8114495586261,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chandigarh,7,254.1842265968568,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chandigarh,8,431.0886678021887,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chandigarh,9,219.27344468620444,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chandigarh,10,18.12273328654654,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chandigarh,11,0.0,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chandigarh,12,29.501227007707527,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

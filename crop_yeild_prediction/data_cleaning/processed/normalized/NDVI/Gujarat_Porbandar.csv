@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4238729167691853,Porbandar,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3119275629610302,Porbandar,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2160844490305986,Porbandar,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2196245306659778,Porbandar,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.197417223755409,Porbandar,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1350777644865981,Porbandar,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Porbandar,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Porbandar,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.321848769230364,Porbandar,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.473752749265442,Porbandar,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3419130482008277,Porbandar,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3488827536063572,Porbandar,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

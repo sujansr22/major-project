@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jhansi,1,Uttar_Pradesh,21.76024195704482,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jhansi,2,Uttar_Pradesh,27.275452276980666,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jhansi,3,Uttar_Pradesh,33.89268001960608,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jhansi,4,Uttar_Pradesh,40.10168991177257,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jhansi,5,Uttar_Pradesh,44.168513278673906,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jhansi,6,Uttar_Pradesh,41.81736587648159,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jhansi,7,Uttar_Pradesh,34.48550819891277,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jhansi,8,Uttar_Pradesh,32.009782996167885,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jhansi,9,Uttar_Pradesh,33.223697754210846,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jhansi,10,Uttar_Pradesh,35.22702187862044,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jhansi,11,Uttar_Pradesh,30.57422355405044,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jhansi,12,Uttar_Pradesh,25.090972284110144,"{""type"":""MultiPoint"",""coordinates"":[]}"

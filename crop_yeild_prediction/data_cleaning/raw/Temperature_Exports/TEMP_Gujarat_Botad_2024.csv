@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Botad,1,Gujarat,29.415995857290813,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Botad,2,Gujarat,32.557080104281994,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Botad,3,Gujarat,36.095553730223926,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Botad,4,Gujarat,39.588961108531855,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Botad,5,Gujarat,42.02218135066606,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Botad,6,Gujarat,39.05716581550659,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Botad,7,Gujarat,33.08054355201602,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Botad,8,Gujarat,32.02142423484875,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Botad,9,Gujarat,32.582347059033594,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Botad,10,Gujarat,34.34144137709368,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Botad,11,Gujarat,32.39314310203208,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Botad,12,Gujarat,28.545126959751457,"{""type"":""MultiPoint"",""coordinates"":[]}"

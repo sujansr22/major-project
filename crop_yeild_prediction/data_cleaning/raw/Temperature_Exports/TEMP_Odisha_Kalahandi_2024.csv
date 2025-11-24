@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kalahandi,1,Odisha,28.357630864618727,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kalahandi,2,Odisha,31.63692762952964,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kalahandi,3,Odisha,34.780473767744006,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kalahandi,4,Odisha,37.492987673732145,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kalahandi,5,Odisha,38.93865568031801,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kalahandi,6,Odisha,36.229132859664475,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kalahandi,7,Odisha,30.052041769879974,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kalahandi,8,Odisha,30.327119272587026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kalahandi,9,Odisha,31.161447409407117,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kalahandi,10,Odisha,32.42998353531007,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kalahandi,11,Odisha,28.89954907515907,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kalahandi,12,Odisha,28.98212913656789,"{""type"":""MultiPoint"",""coordinates"":[]}"

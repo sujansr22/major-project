@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.319749702578137,Yadgir,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2860505285680533,Yadgir,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2501153911746235,Yadgir,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2121608116871263,Yadgir,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2000115193196056,Yadgir,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Yadgir,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Yadgir,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Yadgir,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Yadgir,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6322569101640173,Yadgir,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5647604339858707,Yadgir,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4105198760862057,Yadgir,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

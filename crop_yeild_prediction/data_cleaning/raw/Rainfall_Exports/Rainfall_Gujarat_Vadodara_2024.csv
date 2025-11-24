@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Vadodara,1,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Vadodara,2,0.7373177382856548,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Vadodara,3,0.4546745225976892,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Vadodara,4,0.8914280228173153,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Vadodara,5,0.15314864932777345,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Vadodara,6,123.35607648362587,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Vadodara,7,282.4406720183938,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Vadodara,8,479.1737756787791,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Vadodara,9,310.91121625165624,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Vadodara,10,55.15056544230325,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Vadodara,11,1.7563474102690333,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Vadodara,12,0.02639581052042808,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

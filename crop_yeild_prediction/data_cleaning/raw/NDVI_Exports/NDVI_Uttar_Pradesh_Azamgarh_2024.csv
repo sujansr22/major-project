@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.49011449716355787,Azamgarh,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6472817976236805,Azamgarh,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5315457150490699,Azamgarh,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2294965485072618,Azamgarh,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.20944049565474965,Azamgarh,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.20768217816597656,Azamgarh,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Azamgarh,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Azamgarh,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6762740942672049,Azamgarh,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6007304483727299,Azamgarh,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3334354804813892,Azamgarh,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.32248771462754566,Azamgarh,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

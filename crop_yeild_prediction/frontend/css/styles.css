@@ -1,0 +1,145 @@
+.navbar {
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 10px 25px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-left .brand {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.nav-right a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-right a:hover {
+  color: #5cb85c;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Segoe UI, Roboto, Arial, sans-serif;
+  background: #f6f8fb;
+  color: #222;
+}
+
+header {
+  background: linear-gradient(90deg, #0b63d6, #1e90ff);
+  color: #fff;
+  padding: 22px 28px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+header .subtitle {
+  font-size: 13px;
+  opacity: 0.9;
+  margin-top: 4px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 0 20px 60px;
+  display: grid;
+  gap: 20px;
+}
+
+.controls {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.controls .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.controls label {
+  min-width: 80px;
+  font-weight: 600;
+}
+
+.controls select,
+.controls input[type="date"],
+.controls input[type="number"],
+.controls button {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: white;
+}
+
+.controls button {
+  background: #0b63d6;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.controls a {
+  text-decoration: none;
+  background: #059669;
+  color: #fff;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+.charts {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.logs pre {
+  background: #0f172a;
+  color: #e6eef8;
+  padding: 12px;
+  border-radius: 8px;
+  max-height: 160px;
+  overflow-y: auto;
+}
+
+#reportBox {
+  background: #fff;
+  border: 1px solid #e6eef8;
+  border-radius: 8px;
+  padding: 10px;
+  color: #111827;
+  min-height: 80px;
+  white-space: pre-wrap;
+}
+
+#downloadReport {
+  display: none;
+  padding: 8px 10px;
+  background: #0b63d6;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}

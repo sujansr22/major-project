@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Thrissur,1,42.18665987703466,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Thrissur,2,1.656528901204198,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Thrissur,3,15.565055152099813,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Thrissur,4,26.121267775769677,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Thrissur,5,546.4653855629684,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Thrissur,6,721.0984698171306,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Thrissur,7,910.2621866532594,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Thrissur,8,343.00680532095083,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Thrissur,9,91.5915683503362,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Thrissur,10,372.6609135081555,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Thrissur,11,108.56298953489475,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Thrissur,12,74.18048064324938,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

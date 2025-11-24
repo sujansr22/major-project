@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kaushambi,1,Uttar_Pradesh,21.346795267351705,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kaushambi,2,Uttar_Pradesh,26.7936012663322,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kaushambi,3,Uttar_Pradesh,33.2095806616049,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kaushambi,4,Uttar_Pradesh,40.43690070560461,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kaushambi,5,Uttar_Pradesh,42.380328924422514,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kaushambi,6,Uttar_Pradesh,41.890912993319546,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kaushambi,7,Uttar_Pradesh,34.99037909478712,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kaushambi,8,Uttar_Pradesh,32.69809513588926,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kaushambi,9,Uttar_Pradesh,33.541885547178936,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kaushambi,10,Uttar_Pradesh,34.87691894937354,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kaushambi,11,Uttar_Pradesh,30.91075845786497,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kaushambi,12,Uttar_Pradesh,25.683864996109804,"{""type"":""MultiPoint"",""coordinates"":[]}"

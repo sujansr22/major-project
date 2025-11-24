@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Jaisalmer,1,2.3310159871306233,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jaisalmer,2,5.460043628354754,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jaisalmer,3,1.0489691424957224,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jaisalmer,4,7.150366165173127,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jaisalmer,5,2.8522402003109364,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jaisalmer,6,34.02405126210071,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jaisalmer,7,94.94582124949194,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jaisalmer,8,202.90442005370355,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jaisalmer,9,30.799053880685694,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jaisalmer,10,3.4723549462733656,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jaisalmer,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jaisalmer,12,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

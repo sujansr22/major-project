@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.44241835357239073,Botad,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4062058187375703,Botad,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.27071275969839304,Botad,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2184628870665741,Botad,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.18381311956201676,Botad,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.13792778292845387,Botad,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Botad,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Botad,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Botad,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6090177458463767,Botad,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5310213136609585,Botad,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4581046045613804,Botad,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

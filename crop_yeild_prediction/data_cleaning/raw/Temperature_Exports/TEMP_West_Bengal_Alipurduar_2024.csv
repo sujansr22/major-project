@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Alipurduar,1,West_Bengal,23.133302752293588,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Alipurduar,2,West_Bengal,26.160416832867988,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Alipurduar,3,West_Bengal,30.03645193458317,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Alipurduar,4,West_Bengal,33.69913641802951,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Alipurduar,5,West_Bengal,32.62332269644993,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Alipurduar,6,West_Bengal,31.343019545273243,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Alipurduar,7,West_Bengal,32.5092999601117,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Alipurduar,8,West_Bengal,32.4493558037495,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Alipurduar,9,West_Bengal,33.125,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Alipurduar,10,West_Bengal,31.42370362983645,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Alipurduar,11,West_Bengal,29.125277223773434,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Alipurduar,12,West_Bengal,25.78852213801356,"{""type"":""MultiPoint"",""coordinates"":[]}"

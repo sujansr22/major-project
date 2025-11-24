@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Bargarh,1,14.698551605750925,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bargarh,2,19.86271025468086,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bargarh,3,49.88992710225651,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bargarh,4,24.956438449196668,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bargarh,5,30.96649039119517,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bargarh,6,200.32193680657008,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bargarh,7,295.76977612594743,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bargarh,8,476.6294884310974,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bargarh,9,241.22165556395663,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bargarh,10,17.92206435041111,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bargarh,11,5.345594259388749,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bargarh,12,0.7032024590427889,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

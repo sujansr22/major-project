@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5246278469332213,Chirang,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4419608055960506,Chirang,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4250590789464153,Chirang,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5185618409384918,Chirang,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6418078260369051,Chirang,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Chirang,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Chirang,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6633700650406509,Chirang,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7267233671511338,Chirang,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7342801607232736,Chirang,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6620720247045612,Chirang,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6076901260449701,Chirang,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

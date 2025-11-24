@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.42515336292260114,Patna,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5137742125540048,Patna,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4715825906738624,Patna,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2669900659509772,Patna,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.22542092827918034,Patna,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.23378533002542137,Patna,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.17632588000915442,Patna,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Patna,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.40356362639190857,Patna,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.42956523297141586,Patna,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3214735709201037,Patna,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2867775863600906,Patna,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

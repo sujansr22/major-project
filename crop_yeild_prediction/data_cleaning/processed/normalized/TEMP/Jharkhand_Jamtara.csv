@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jamtara,1,Jharkhand,24.41264618496744,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jamtara,2,Jharkhand,28.6547790631519,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jamtara,3,Jharkhand,33.63879511979265,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jamtara,4,Jharkhand,41.42988494847967,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jamtara,5,Jharkhand,39.1002022883874,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jamtara,6,Jharkhand,38.73003350401417,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jamtara,7,Jharkhand,33.31624312535557,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jamtara,8,Jharkhand,32.33205006637588,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jamtara,9,Jharkhand,32.95920728238197,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jamtara,10,Jharkhand,33.06511473544473,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jamtara,11,Jharkhand,30.162004551488707,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jamtara,12,Jharkhand,26.789537897465067,"{""type"":""MultiPoint"",""coordinates"":[]}"

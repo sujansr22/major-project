@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Mahendragarh,1,Haryana,18.85111187039094,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mahendragarh,2,Haryana,24.67577517724438,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mahendragarh,3,Haryana,31.08428290766208,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mahendragarh,4,Haryana,36.83821360439622,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mahendragarh,5,Haryana,41.53877736966488,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mahendragarh,6,Haryana,40.54932376640756,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mahendragarh,7,Haryana,36.03238518265424,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mahendragarh,8,Haryana,32.847934284331316,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mahendragarh,9,Haryana,33.255354346402434,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mahendragarh,10,Haryana,35.238071239429395,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mahendragarh,11,Haryana,30.340397482987385,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mahendragarh,12,Haryana,23.173352125508952,"{""type"":""MultiPoint"",""coordinates"":[]}"

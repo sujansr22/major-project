@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bahraich,1,Uttar_Pradesh,20.7500375296484,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bahraich,2,Uttar_Pradesh,25.348811060737965,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bahraich,3,Uttar_Pradesh,31.564942804815765,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bahraich,4,Uttar_Pradesh,38.70757498423753,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bahraich,5,Uttar_Pradesh,39.727243522382665,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bahraich,6,Uttar_Pradesh,38.65814243252169,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bahraich,7,Uttar_Pradesh,33.8189554748251,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bahraich,8,Uttar_Pradesh,32.79361845858225,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bahraich,9,Uttar_Pradesh,32.85572702434922,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bahraich,10,Uttar_Pradesh,33.368377518239406,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bahraich,11,Uttar_Pradesh,29.159999399525617,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bahraich,12,Uttar_Pradesh,23.91603566817785,"{""type"":""MultiPoint"",""coordinates"":[]}"

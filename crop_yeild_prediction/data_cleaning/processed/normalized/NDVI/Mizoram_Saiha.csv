@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7897524280344701,Saiha,1,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7628674719990206,Saiha,2,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.7307235899857396,Saiha,3,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.6753517380101643,Saiha,4,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6892199070707634,Saiha,5,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.6186867846275224,Saiha,6,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Saiha,7,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Saiha,8,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.8909049000839594,Saiha,9,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7864037097973864,Saiha,10,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.8158625143936067,Saiha,11,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.8706268328632804,Saiha,12,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"

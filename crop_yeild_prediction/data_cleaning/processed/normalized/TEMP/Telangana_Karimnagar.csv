@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Karimnagar,1,Telangana,31.52041904610304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Karimnagar,2,Telangana,34.23333664962096,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Karimnagar,3,Telangana,37.22134727500649,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Karimnagar,4,Telangana,39.70081680163954,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Karimnagar,5,Telangana,40.27352159898125,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Karimnagar,6,Telangana,36.823204230256486,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Karimnagar,7,Telangana,30.866791193266625,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Karimnagar,8,Telangana,31.518310882066192,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Karimnagar,9,Telangana,31.412378375151736,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Karimnagar,10,Telangana,32.88410370694629,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Karimnagar,11,Telangana,30.33486181029508,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Karimnagar,12,Telangana,31.088472750064653,"{""type"":""MultiPoint"",""coordinates"":[]}"

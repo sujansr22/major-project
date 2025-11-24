@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4930615373848566,Simdega,1,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3751654376325448,Simdega,2,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3911834542387,Simdega,3,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3920130947986813,Simdega,4,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3953350562450943,Simdega,5,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4126449508162088,Simdega,6,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Simdega,7,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Simdega,8,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Simdega,9,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.454055711935739,Simdega,10,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4961089476226942,Simdega,11,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4843291772028175,Simdega,12,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Narsimhapur,1,Madhya_Pradesh,25.544770445244545,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Narsimhapur,2,Madhya_Pradesh,29.53791511058433,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Narsimhapur,3,Madhya_Pradesh,34.24711183666167,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Narsimhapur,4,Madhya_Pradesh,37.29217299908312,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Narsimhapur,5,Madhya_Pradesh,40.52396627680749,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Narsimhapur,6,Madhya_Pradesh,38.07253169935372,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Narsimhapur,7,Madhya_Pradesh,30.71334950913522,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Narsimhapur,8,Madhya_Pradesh,30.000839725384093,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Narsimhapur,9,Madhya_Pradesh,31.120365856385718,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Narsimhapur,10,Madhya_Pradesh,33.14861573898071,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Narsimhapur,11,Madhya_Pradesh,29.203972762036813,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Narsimhapur,12,Madhya_Pradesh,26.90762126260707,"{""type"":""MultiPoint"",""coordinates"":[]}"

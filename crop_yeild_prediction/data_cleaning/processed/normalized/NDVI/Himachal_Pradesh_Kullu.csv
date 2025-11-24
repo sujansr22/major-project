@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2191825940466337,Kullu,1,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2231498973257297,Kullu,2,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.1990090065873626,Kullu,3,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2436883070485606,Kullu,4,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3463802237106607,Kullu,5,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3890287530743209,Kullu,6,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kullu,7,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.7947748399700559,Kullu,8,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5495671638863289,Kullu,9,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4423841074957528,Kullu,10,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3788692285673858,Kullu,11,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2944304104636472,Kullu,12,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

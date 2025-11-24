@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sahibganj,1,Jharkhand,23.09168447889574,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sahibganj,2,Jharkhand,27.190298987922027,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sahibganj,3,Jharkhand,32.38164610749144,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sahibganj,4,Jharkhand,38.97815662743685,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sahibganj,5,Jharkhand,36.747678401277355,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sahibganj,6,Jharkhand,35.3718472354562,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sahibganj,7,Jharkhand,33.5177384048827,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sahibganj,8,Jharkhand,32.50794468337154,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sahibganj,9,Jharkhand,33.10050475135845,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sahibganj,10,Jharkhand,32.546043109886426,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sahibganj,11,Jharkhand,30.348695629780337,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sahibganj,12,Jharkhand,26.28867914810332,"{""type"":""MultiPoint"",""coordinates"":[]}"

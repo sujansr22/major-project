@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Darbhanga,1,5.141806591805224,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Darbhanga,2,12.15705817776868,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Darbhanga,3,27.00567048605624,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Darbhanga,4,9.35442647388703,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Darbhanga,5,91.9450230053969,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Darbhanga,6,164.1688983864941,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Darbhanga,7,203.89174181944688,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Darbhanga,8,211.52448009124456,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Darbhanga,9,245.41493182887797,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Darbhanga,10,41.55314253555199,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Darbhanga,11,0.3297485991218092,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Darbhanga,12,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

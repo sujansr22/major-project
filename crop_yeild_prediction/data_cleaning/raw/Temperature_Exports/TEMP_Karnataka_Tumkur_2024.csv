@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Tumkur,1,Karnataka,31.43021618587175,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tumkur,2,Karnataka,33.89835368787665,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tumkur,3,Karnataka,36.875875856380205,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tumkur,4,Karnataka,37.92808525995005,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tumkur,5,Karnataka,35.077078225603216,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tumkur,6,Karnataka,30.418837499713597,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tumkur,7,Karnataka,28.459768462296324,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tumkur,8,Karnataka,29.565712714524665,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tumkur,9,Karnataka,30.14193169580461,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tumkur,10,Karnataka,30.038585225580313,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tumkur,11,Karnataka,29.023922507618657,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tumkur,12,Karnataka,29.330268886190215,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4506721787011298,Kokrajhar,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4025815746305332,Kokrajhar,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3980840505322316,Kokrajhar,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5079746870507362,Kokrajhar,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5972299080809641,Kokrajhar,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Kokrajhar,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kokrajhar,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6980975409659742,Kokrajhar,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7166405300874968,Kokrajhar,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7318430054880137,Kokrajhar,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6523057425294962,Kokrajhar,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5641286994509143,Kokrajhar,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

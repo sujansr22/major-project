@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sukma,1,Chhattisgarh,30.216118907567814,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sukma,2,Chhattisgarh,33.51008772425009,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sukma,3,Chhattisgarh,36.5100888532623,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sukma,4,Chhattisgarh,39.95316970182792,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sukma,5,Chhattisgarh,39.375887685863695,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sukma,6,Chhattisgarh,35.73632935544697,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sukma,7,Chhattisgarh,30.38159371365992,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sukma,8,Chhattisgarh,31.74187054745808,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sukma,9,Chhattisgarh,31.48664830140114,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sukma,10,Chhattisgarh,32.507093583823554,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sukma,11,Chhattisgarh,30.254133878269936,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sukma,12,Chhattisgarh,30.21510166755109,"{""type"":""MultiPoint"",""coordinates"":[]}"

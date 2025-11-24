@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4061633654257326,Sahibganj,1,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4528689244152404,Sahibganj,2,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4017342440842258,Sahibganj,3,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3275420857768887,Sahibganj,4,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3019071093304251,Sahibganj,5,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4760267032852844,Sahibganj,6,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Sahibganj,7,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Sahibganj,8,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5992128517129922,Sahibganj,9,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5536881855509933,Sahibganj,10,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5009295379153348,Sahibganj,11,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4363550172622685,Sahibganj,12,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kota,1,Rajasthan,23.33259418486255,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kota,2,Rajasthan,28.145847432350443,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kota,3,Rajasthan,33.81207252980081,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kota,4,Rajasthan,38.63777576648944,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kota,5,Rajasthan,43.05600695265816,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kota,6,Rajasthan,39.77508767960176,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kota,7,Rajasthan,33.412831562599635,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kota,8,Rajasthan,31.27445720926884,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kota,9,Rajasthan,32.671319256600384,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kota,10,Rajasthan,35.57537874502465,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kota,11,Rajasthan,31.797115058264502,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kota,12,Rajasthan,25.91856030608151,"{""type"":""MultiPoint"",""coordinates"":[]}"

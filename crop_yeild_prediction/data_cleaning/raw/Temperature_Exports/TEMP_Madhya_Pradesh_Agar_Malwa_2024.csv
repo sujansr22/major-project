@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Agar_Malwa,1,Madhya_Pradesh,25.842704589581523,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Agar_Malwa,2,Madhya_Pradesh,30.336890155740058,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Agar_Malwa,3,Madhya_Pradesh,35.07973313504356,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Agar_Malwa,4,Madhya_Pradesh,38.77465402569503,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Agar_Malwa,5,Madhya_Pradesh,42.35445738835874,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Agar_Malwa,6,Madhya_Pradesh,38.03716900070226,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Agar_Malwa,7,Madhya_Pradesh,31.286607179741395,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Agar_Malwa,8,Madhya_Pradesh,29.86143677448671,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Agar_Malwa,9,Madhya_Pradesh,31.108423183376704,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Agar_Malwa,10,Madhya_Pradesh,33.8304478043541,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Agar_Malwa,11,Madhya_Pradesh,30.760401949849204,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Agar_Malwa,12,Madhya_Pradesh,27.39910563060271,"{""type"":""MultiPoint"",""coordinates"":[]}"

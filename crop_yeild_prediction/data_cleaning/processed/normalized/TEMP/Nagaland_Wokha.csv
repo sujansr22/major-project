@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Wokha,1,Nagaland,22.163803871502022,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Wokha,2,Nagaland,22.98616679893724,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Wokha,3,Nagaland,27.585925261378144,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Wokha,4,Nagaland,29.94387012180394,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Wokha,5,Nagaland,29.69841620371968,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Wokha,6,Nagaland,30.51859494151341,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Wokha,7,Nagaland,31.263479521065523,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Wokha,8,Nagaland,30.82251820158036,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Wokha,9,Nagaland,31.65535350747042,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Wokha,10,Nagaland,28.462261481660384,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Wokha,11,Nagaland,27.000320899899936,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Wokha,12,Nagaland,23.675604706531864,"{""type"":""MultiPoint"",""coordinates"":[]}"

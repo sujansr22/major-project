@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Sonitpur,1,10.713413290703889,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sonitpur,2,18.83991038424588,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sonitpur,3,107.44676315297365,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sonitpur,4,90.18833352734318,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sonitpur,5,399.1734199174024,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sonitpur,6,417.47529423234676,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sonitpur,7,300.1013614870092,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sonitpur,8,256.6641812235377,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sonitpur,9,170.96410240251433,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sonitpur,10,231.57850862294836,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sonitpur,11,7.493757214781748,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sonitpur,12,3.897298658867322,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

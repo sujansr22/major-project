@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Tinsukia,1,Assam,22.76968470574483,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tinsukia,2,Assam,22.355180877797903,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tinsukia,3,Assam,26.81582169364736,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tinsukia,4,Assam,27.89227251475658,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tinsukia,5,Assam,30.32475162176377,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tinsukia,6,Assam,31.19392788264858,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tinsukia,7,Assam,32.06242183390801,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tinsukia,8,Assam,32.408573432295,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tinsukia,9,Assam,33.11367833557362,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tinsukia,10,Assam,29.50785605750689,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tinsukia,11,Assam,28.062892291508383,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tinsukia,12,Assam,24.01446876278418,"{""type"":""MultiPoint"",""coordinates"":[]}"

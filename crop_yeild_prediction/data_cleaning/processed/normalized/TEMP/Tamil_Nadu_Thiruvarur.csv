@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Thiruvarur,1,Tamil_Nadu,30.46774460826125,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Thiruvarur,2,Tamil_Nadu,32.18608748629217,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Thiruvarur,3,Tamil_Nadu,33.72854392591688,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Thiruvarur,4,Tamil_Nadu,35.62910442305348,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Thiruvarur,5,Tamil_Nadu,35.96180821250151,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Thiruvarur,6,Tamil_Nadu,35.57274521749724,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Thiruvarur,7,Tamil_Nadu,35.60239064213476,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Thiruvarur,8,Tamil_Nadu,34.29972218837576,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Thiruvarur,9,Tamil_Nadu,35.34189350554404,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Thiruvarur,10,Tamil_Nadu,32.54531010113317,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Thiruvarur,11,Tamil_Nadu,29.94587059826976,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Thiruvarur,12,Tamil_Nadu,29.65121237967589,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4643625251756584,Basti,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6075192863216561,Basti,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5600766296889697,Basti,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2846928895034165,Basti,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2273658956501296,Basti,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2539339612777584,Basti,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Basti,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Basti,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Basti,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5553493613929713,Basti,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3050264577453504,Basti,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3306600266524503,Basti,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

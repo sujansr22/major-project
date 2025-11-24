@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Mahe,1,Puducherry,32.60712927756654,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mahe,2,Puducherry,33.42257604562738,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mahe,3,Puducherry,34.34020912547529,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mahe,4,Puducherry,34.695674904942976,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mahe,5,Puducherry,33.44672053231939,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mahe,6,Puducherry,30.04035171102662,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mahe,7,Puducherry,28.429562737642595,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mahe,8,Puducherry,29.31145437262357,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mahe,9,Puducherry,30.109553231939167,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mahe,10,Puducherry,30.756749049429654,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mahe,11,Puducherry,31.99206273764259,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mahe,12,Puducherry,32.10171102661597,"{""type"":""MultiPoint"",""coordinates"":[]}"

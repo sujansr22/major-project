@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Buxar,1,Bihar,21.24539671028776,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Buxar,2,Bihar,26.317724231136896,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Buxar,3,Bihar,32.246154860401475,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Buxar,4,Bihar,40.17352737581173,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Buxar,5,Bihar,41.199587961894714,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Buxar,6,Bihar,40.50921646833899,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Buxar,7,Bihar,34.4509213172034,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Buxar,8,Bihar,33.15368362066122,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Buxar,9,Bihar,33.22756370109106,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Buxar,10,Bihar,33.88341629033852,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Buxar,11,Bihar,30.29978903649008,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Buxar,12,Bihar,25.526996736658198,"{""type"":""MultiPoint"",""coordinates"":[]}"

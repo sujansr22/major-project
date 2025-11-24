@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3455042834012107,Koch_Bihar,1,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4092686784356254,Koch_Bihar,2,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.424750881803884,Koch_Bihar,3,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.505424075153497,Koch_Bihar,4,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.48209303221422195,Koch_Bihar,5,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Koch_Bihar,6,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Koch_Bihar,7,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5550400906159386,Koch_Bihar,8,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7025703017431641,Koch_Bihar,9,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6254400659187609,Koch_Bihar,10,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4736028644785965,Koch_Bihar,11,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.35627698755243536,Koch_Bihar,12,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

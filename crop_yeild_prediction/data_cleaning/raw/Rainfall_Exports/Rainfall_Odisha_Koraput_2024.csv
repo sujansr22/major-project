@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Koraput,1,0.8902065546279971,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Koraput,2,8.71989603840238,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Koraput,3,16.175704718333897,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Koraput,4,25.344096367542168,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Koraput,5,102.68141156104966,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Koraput,6,208.759422570106,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Koraput,7,436.5460203973024,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Koraput,8,471.72825672617086,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Koraput,9,246.33553229009925,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Koraput,10,50.17999437610411,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Koraput,11,10.931638301692574,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Koraput,12,21.744043357504825,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Almora,1,19.84625757599821,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Almora,2,41.294627645026345,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Almora,3,59.200201279132465,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Almora,4,13.299833002474477,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Almora,5,41.114738312763755,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Almora,6,131.73640841192153,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Almora,7,434.55413175619873,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Almora,8,226.69203393221528,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Almora,9,288.5367051885909,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Almora,10,16.896276433989925,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Almora,11,0.0,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Almora,12,20.760411472899957,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

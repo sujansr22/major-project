@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Tikamgarh,1,Madhya_Pradesh,22.53432438776308,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tikamgarh,2,Madhya_Pradesh,27.3330367621581,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tikamgarh,3,Madhya_Pradesh,33.531166798931444,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tikamgarh,4,Madhya_Pradesh,39.45400315200013,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tikamgarh,5,Madhya_Pradesh,43.54753260978908,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tikamgarh,6,Madhya_Pradesh,40.83068617479071,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tikamgarh,7,Madhya_Pradesh,33.53847340360132,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tikamgarh,8,Madhya_Pradesh,31.28142108263382,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tikamgarh,9,Madhya_Pradesh,32.674528038271085,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tikamgarh,10,Madhya_Pradesh,34.61781215420211,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tikamgarh,11,Madhya_Pradesh,30.10469335062091,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tikamgarh,12,Madhya_Pradesh,25.22910570377907,"{""type"":""MultiPoint"",""coordinates"":[]}"

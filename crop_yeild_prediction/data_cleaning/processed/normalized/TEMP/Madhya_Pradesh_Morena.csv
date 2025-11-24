@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Morena,1,Madhya_Pradesh,20.976143482654077,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Morena,2,Madhya_Pradesh,26.78446615021893,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Morena,3,Madhya_Pradesh,33.16312899966319,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Morena,4,Madhya_Pradesh,38.69479622768605,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Morena,5,Madhya_Pradesh,42.6241349500393,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Morena,6,Madhya_Pradesh,40.7115235208263,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Morena,7,Madhya_Pradesh,34.77343886830583,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Morena,8,Madhya_Pradesh,32.024366228808816,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Morena,9,Madhya_Pradesh,32.507869091725624,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Morena,10,Madhya_Pradesh,35.099330863365886,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Morena,11,Madhya_Pradesh,31.18329067025936,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Morena,12,Madhya_Pradesh,24.759694622207256,"{""type"":""MultiPoint"",""coordinates"":[]}"

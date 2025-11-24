@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4400650281080683,Barwani,1,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3651014561146181,Barwani,2,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2713521925456698,Barwani,3,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2243015117872288,Barwani,4,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.193483605653217,Barwani,5,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1726763750095017,Barwani,6,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Barwani,7,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Barwani,8,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Barwani,9,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5534484864402685,Barwani,10,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4437158990676874,Barwani,11,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3850085669902638,Barwani,12,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Faridkot,1,13.062217071066897,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Faridkot,2,20.73606642571417,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Faridkot,3,48.11962146345778,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Faridkot,4,11.085540503361765,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Faridkot,5,15.34824614081133,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Faridkot,6,29.529522944117915,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Faridkot,7,148.37327995901194,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Faridkot,8,174.18017103211895,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Faridkot,9,50.86196341354921,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Faridkot,10,8.36933666449392,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Faridkot,11,0.1333236571274034,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Faridkot,12,1.9119772594339817,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

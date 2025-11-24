@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Saharsa,1,0.08110291426655844,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Saharsa,2,9.554350968672365,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Saharsa,3,35.9322287017676,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Saharsa,4,11.219143544541026,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Saharsa,5,85.57535861842004,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Saharsa,6,154.28687197571858,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Saharsa,7,248.18705374954035,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Saharsa,8,259.9543252976098,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Saharsa,9,274.5346351953385,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Saharsa,10,39.73827732059515,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Saharsa,11,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Saharsa,12,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

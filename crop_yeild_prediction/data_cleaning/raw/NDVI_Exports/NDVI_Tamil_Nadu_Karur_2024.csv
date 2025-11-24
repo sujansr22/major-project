@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3700330335097799,Karur,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.32433446420054374,Karur,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2677370787663019,Karur,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2392476232554077,Karur,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.19810250036927265,Karur,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4489196636975071,Karur,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Karur,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.2991566402318289,Karur,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.3397975768328051,Karur,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5748730816394454,Karur,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,,Karur,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.21902736653723362,Karur,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

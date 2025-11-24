@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Belgaum,1,0.17643224464544682,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Belgaum,2,0.0,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Belgaum,3,0.8781083662856813,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Belgaum,4,52.66356284848878,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Belgaum,5,102.6566387516176,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Belgaum,6,159.16504683205414,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Belgaum,7,220.10798625008306,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Belgaum,8,149.87140753444663,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Belgaum,9,124.85004068087676,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Belgaum,10,224.6362350874834,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Belgaum,11,10.45865303722855,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Belgaum,12,8.603791417623693,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kheda,1,0.0034086043002513103,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kheda,2,0.331598883491204,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kheda,3,0.09798488810675934,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kheda,4,1.1532417596582814,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kheda,5,1.9102869047413287,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kheda,6,70.3685830970268,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kheda,7,391.66980541554017,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kheda,8,472.9649078629135,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kheda,9,238.31467111312153,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kheda,10,17.404155871427506,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kheda,11,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kheda,12,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4310422452289326,Baghpat,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5475347866082682,Baghpat,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.534087029246164,Baghpat,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3030288311720018,Baghpat,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.31937928016189937,Baghpat,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4112346415512603,Baghpat,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Baghpat,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6130492446797388,Baghpat,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5549838841381711,Baghpat,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.553456466879206,Baghpat,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3738204785330358,Baghpat,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.40990236580520467,Baghpat,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

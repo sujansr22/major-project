@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kinnaur,1,Himachal_Pradesh,-4.999692113627502,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kinnaur,2,Himachal_Pradesh,-10.309124557050266,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kinnaur,3,Himachal_Pradesh,-3.420581913542853,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kinnaur,4,Himachal_Pradesh,2.712610063154052,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kinnaur,5,Himachal_Pradesh,7.89729624312235,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kinnaur,6,Himachal_Pradesh,13.894613233304849,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kinnaur,7,Himachal_Pradesh,16.142004497962642,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kinnaur,8,Himachal_Pradesh,14.481199014099706,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kinnaur,9,Himachal_Pradesh,12.908740321496447,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kinnaur,10,Himachal_Pradesh,9.44255719964481,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kinnaur,11,Himachal_Pradesh,6.267144125677393,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kinnaur,12,Himachal_Pradesh,-2.7491356774745026,"{""type"":""MultiPoint"",""coordinates"":[]}"

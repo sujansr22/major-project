@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5985705607871452,Madurai,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4780124332923398,Madurai,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4101186922364649,Madurai,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3821908294123996,Madurai,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3696498944986235,Madurai,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Madurai,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Madurai,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Madurai,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4566935421227769,Madurai,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4709056356734262,Madurai,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,,Madurai,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.562341484532787,Madurai,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

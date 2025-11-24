@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Hazaribagh,1,Jharkhand,22.526741141767243,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hazaribagh,2,Jharkhand,26.569945387558796,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hazaribagh,3,Jharkhand,31.82673995711558,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hazaribagh,4,Jharkhand,38.88121379408384,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hazaribagh,5,Jharkhand,39.1390117635909,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hazaribagh,6,Jharkhand,38.12669730965611,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hazaribagh,7,Jharkhand,31.888987478232018,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hazaribagh,8,Jharkhand,30.74529397130771,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hazaribagh,9,Jharkhand,31.309802992430072,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hazaribagh,10,Jharkhand,31.495730515441927,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hazaribagh,11,Jharkhand,27.788726854868337,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hazaribagh,12,Jharkhand,25.27772854892019,"{""type"":""MultiPoint"",""coordinates"":[]}"

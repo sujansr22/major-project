@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Sitamarhi,1,7.079831409833984,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sitamarhi,2,12.633142308821798,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sitamarhi,3,34.001442637771625,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sitamarhi,4,11.380697858319381,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sitamarhi,5,83.40982566322016,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sitamarhi,6,186.59629216838607,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sitamarhi,7,275.5799460219225,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sitamarhi,8,203.59736509697154,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sitamarhi,9,303.31278584881295,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sitamarhi,10,30.60918916120609,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sitamarhi,11,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sitamarhi,12,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

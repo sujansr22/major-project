@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Solapur,1,Maharashtra,32.67002985981476,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Solapur,2,Maharashtra,35.92333742390142,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Solapur,3,Maharashtra,39.0550311989095,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Solapur,4,Maharashtra,40.82096342872215,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Solapur,5,Maharashtra,39.842980944881226,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Solapur,6,Maharashtra,33.60590480834956,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Solapur,7,Maharashtra,30.366191254711804,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Solapur,8,Maharashtra,31.192206468427308,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Solapur,9,Maharashtra,30.951024707297854,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Solapur,10,Maharashtra,32.33074721488273,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Solapur,11,Maharashtra,31.81578892668557,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Solapur,12,Maharashtra,32.86554689030216,"{""type"":""MultiPoint"",""coordinates"":[]}"

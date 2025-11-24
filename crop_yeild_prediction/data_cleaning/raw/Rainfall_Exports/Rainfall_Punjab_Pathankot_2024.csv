@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Pathankot,1,24.414325464139495,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pathankot,2,63.616528525912805,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pathankot,3,123.55531273502909,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pathankot,4,43.80240960553584,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pathankot,5,27.00933868237709,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pathankot,6,45.093345041421344,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pathankot,7,514.3326389522042,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pathankot,8,441.94670481644437,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pathankot,9,231.41400039053565,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pathankot,10,22.52871473129355,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pathankot,11,3.8652243921067284,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pathankot,12,34.90685894009612,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

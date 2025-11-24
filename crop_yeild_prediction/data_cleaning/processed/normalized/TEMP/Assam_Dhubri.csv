@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dhubri,1,Assam,23.119612121212125,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dhubri,2,Assam,26.096842424242432,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dhubri,3,Assam,29.768814141414147,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dhubri,4,Assam,33.62107878787881,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dhubri,5,Assam,32.21131717171717,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dhubri,6,Assam,30.900202020202027,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dhubri,7,Assam,32.479438383838385,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dhubri,8,Assam,31.78603030303031,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dhubri,9,Assam,32.81290101010103,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dhubri,10,Assam,30.581567676767683,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dhubri,11,Assam,28.929547474747483,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dhubri,12,Assam,24.83390909090909,"{""type"":""MultiPoint"",""coordinates"":[]}"

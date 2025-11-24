@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kachchh,1,Gujarat,28.24436799530622,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kachchh,2,Gujarat,31.606217370282437,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kachchh,3,Gujarat,34.98874916473356,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kachchh,4,Gujarat,38.651053522243885,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kachchh,5,Gujarat,41.23298569045976,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kachchh,6,Gujarat,38.563203728955386,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kachchh,7,Gujarat,34.52202373514854,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kachchh,8,Gujarat,32.47071691665806,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kachchh,9,Gujarat,33.84362535515798,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kachchh,10,Gujarat,37.52989792093358,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kachchh,11,Gujarat,34.940829589347736,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kachchh,12,Gujarat,28.07504685641025,"{""type"":""MultiPoint"",""coordinates"":[]}"

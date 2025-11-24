@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.01731819086028001,Kargil,1,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,-0.01799653944844268,Kargil,2,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,-0.026622485510830216,Kargil,3,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,-0.027781590918061233,Kargil,4,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,-0.015906565038546105,Kargil,5,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.011742273216466792,Kargil,6,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.059241507255311236,Kargil,7,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.06575445531899715,Kargil,8,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.06320802123712933,Kargil,9,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.0529847124988585,Kargil,10,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.03301757166233352,Kargil,11,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.007571834525051029,Kargil,12,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"

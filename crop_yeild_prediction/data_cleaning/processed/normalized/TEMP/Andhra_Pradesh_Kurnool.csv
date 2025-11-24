@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kurnool,1,Andhra_Pradesh,33.016917005937806,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kurnool,2,Andhra_Pradesh,35.66979528762532,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kurnool,3,Andhra_Pradesh,39.0083342350507,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kurnool,4,Andhra_Pradesh,40.55293678059867,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kurnool,5,Andhra_Pradesh,38.82315204306605,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kurnool,6,Andhra_Pradesh,34.15289316002328,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kurnool,7,Andhra_Pradesh,32.34999864742404,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kurnool,8,Andhra_Pradesh,32.92683307859822,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kurnool,9,Andhra_Pradesh,32.0820908795802,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kurnool,10,Andhra_Pradesh,32.757530466774014,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kurnool,11,Andhra_Pradesh,31.63402303436896,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kurnool,12,Andhra_Pradesh,31.910535214315694,"{""type"":""MultiPoint"",""coordinates"":[]}"

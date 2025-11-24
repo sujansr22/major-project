@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Barddhaman,1,West_Bengal,24.988162640547763,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Barddhaman,2,West_Bengal,29.29356553739934,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Barddhaman,3,West_Bengal,33.28288919827717,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Barddhaman,4,West_Bengal,39.645723520838914,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Barddhaman,5,West_Bengal,36.5757594261661,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Barddhaman,6,West_Bengal,37.241610284718654,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Barddhaman,7,West_Bengal,33.408463398549124,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Barddhaman,8,West_Bengal,32.677696359802304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Barddhaman,9,West_Bengal,33.37752945295259,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Barddhaman,10,West_Bengal,32.77285036190288,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Barddhaman,11,West_Bengal,30.243776817045653,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Barddhaman,12,West_Bengal,27.047421085627256,"{""type"":""MultiPoint"",""coordinates"":[]}"

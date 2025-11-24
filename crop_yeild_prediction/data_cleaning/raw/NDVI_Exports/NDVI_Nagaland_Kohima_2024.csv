@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6867919270818006,Kohima,1,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5884089754304711,Kohima,2,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5958280331214728,Kohima,3,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.36055496889448846,Kohima,4,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.49289354011278835,Kohima,5,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Kohima,6,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kohima,7,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6877597155742227,Kohima,8,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.743912888293828,Kohima,9,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.675458819353312,Kohima,10,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.8016997452630188,Kohima,11,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.8002234706719757,Kohima,12,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"

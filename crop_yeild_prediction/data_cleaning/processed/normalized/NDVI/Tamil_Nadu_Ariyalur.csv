@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,,Ariyalur,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4545178413547846,Ariyalur,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3796089168496331,Ariyalur,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3097762736012264,Ariyalur,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4039454858226391,Ariyalur,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4822144612802642,Ariyalur,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3964789121997707,Ariyalur,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.4576414721290007,Ariyalur,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4462873996059442,Ariyalur,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5303917034324422,Ariyalur,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4915280800644914,Ariyalur,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6234305311879736,Ariyalur,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

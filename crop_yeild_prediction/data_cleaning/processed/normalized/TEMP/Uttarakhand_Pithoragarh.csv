@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Pithoragarh,1,Uttarakhand,1.2928350084681195,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pithoragarh,2,Uttarakhand,1.6172786640337833,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pithoragarh,3,Uttarakhand,7.401536834475972,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pithoragarh,4,Uttarakhand,13.922358796861236,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pithoragarh,5,Uttarakhand,18.48683114789258,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pithoragarh,6,Uttarakhand,20.5380458979536,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pithoragarh,7,Uttarakhand,18.77161959279063,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pithoragarh,8,Uttarakhand,18.16541013068268,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pithoragarh,9,Uttarakhand,17.383648022009723,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pithoragarh,10,Uttarakhand,15.869675992692995,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pithoragarh,11,Uttarakhand,10.588856101114532,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pithoragarh,12,Uttarakhand,3.7747213655491674,"{""type"":""MultiPoint"",""coordinates"":[]}"

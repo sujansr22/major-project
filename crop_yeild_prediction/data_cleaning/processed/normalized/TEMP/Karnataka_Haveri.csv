@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Haveri,1,Karnataka,31.70048590130917,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Haveri,2,Karnataka,34.15968655589123,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Haveri,3,Karnataka,36.28806772406848,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Haveri,4,Karnataka,36.38262713997986,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Haveri,5,Karnataka,34.15873363544813,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Haveri,6,Karnataka,28.90918303121855,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Haveri,7,Karnataka,26.862727844914406,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Haveri,8,Karnataka,28.26411505538771,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Haveri,9,Karnataka,28.76297834843908,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Haveri,10,Karnataka,30.09457703927492,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Haveri,11,Karnataka,29.38228726082579,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Haveri,12,Karnataka,30.092035498489423,"{""type"":""MultiPoint"",""coordinates"":[]}"

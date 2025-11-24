@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Rudraprayag,1,25.077520033882728,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Rudraprayag,2,35.72564741388855,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Rudraprayag,3,65.86747855707519,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Rudraprayag,4,20.642630955014823,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Rudraprayag,5,26.39571515780663,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Rudraprayag,6,87.51236670941918,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Rudraprayag,7,338.87532732871546,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Rudraprayag,8,320.80461062456936,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Rudraprayag,9,368.9197884773538,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Rudraprayag,10,15.860993322672032,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Rudraprayag,11,3.858537935901384,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Rudraprayag,12,21.997794784040643,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4527473275038333,Sitamarhi,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4976355381983301,Sitamarhi,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5709090812636342,Sitamarhi,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3392207650439355,Sitamarhi,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3191254349606884,Sitamarhi,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3221994946655913,Sitamarhi,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Sitamarhi,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Sitamarhi,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6334868907787459,Sitamarhi,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.526772831683986,Sitamarhi,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2789093295287774,Sitamarhi,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3130626099211677,Sitamarhi,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

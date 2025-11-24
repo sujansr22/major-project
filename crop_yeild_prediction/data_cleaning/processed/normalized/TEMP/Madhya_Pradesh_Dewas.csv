@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dewas,1,Madhya_Pradesh,27.385580355294216,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dewas,2,Madhya_Pradesh,31.448678620232727,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dewas,3,Madhya_Pradesh,35.799029359393764,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dewas,4,Madhya_Pradesh,38.90551575634602,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dewas,5,Madhya_Pradesh,41.54939252142947,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dewas,6,Madhya_Pradesh,37.12564909520062,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dewas,7,Madhya_Pradesh,30.41005010559443,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dewas,8,Madhya_Pradesh,29.425589465402293,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dewas,9,Madhya_Pradesh,30.46164727317903,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dewas,10,Madhya_Pradesh,33.38913329744502,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dewas,11,Madhya_Pradesh,30.28662801772331,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dewas,12,Madhya_Pradesh,28.25039960246801,"{""type"":""MultiPoint"",""coordinates"":[]}"

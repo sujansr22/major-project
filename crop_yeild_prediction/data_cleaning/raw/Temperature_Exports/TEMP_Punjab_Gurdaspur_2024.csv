@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Gurdaspur,1,Punjab,15.894171678062431,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Gurdaspur,2,Punjab,22.818181069280822,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Gurdaspur,3,Punjab,28.342297553340433,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Gurdaspur,4,Punjab,33.53596671884007,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Gurdaspur,5,Punjab,40.78687288903532,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Gurdaspur,6,Punjab,41.649532498558315,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Gurdaspur,7,Punjab,35.87644369387921,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Gurdaspur,8,Punjab,33.396360902875,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Gurdaspur,9,Punjab,34.076933849575724,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Gurdaspur,10,Punjab,33.22667023642801,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Gurdaspur,11,Punjab,27.7751647582173,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Gurdaspur,12,Punjab,20.71473350358348,"{""type"":""MultiPoint"",""coordinates"":[]}"

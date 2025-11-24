@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5748723602411212,Aravalli,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5033495011020447,Aravalli,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.335190171320804,Aravalli,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3058244043057419,Aravalli,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2773116177672433,Aravalli,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.22865856859234615,Aravalli,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Aravalli,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Aravalli,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5724580069430726,Aravalli,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5535954983016309,Aravalli,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.44135170921454675,Aravalli,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4464926957300808,Aravalli,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

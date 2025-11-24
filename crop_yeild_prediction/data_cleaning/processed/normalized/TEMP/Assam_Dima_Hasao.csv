@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dima_Hasao,1,Assam,21.37148183094376,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dima_Hasao,2,Assam,23.63688928267322,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dima_Hasao,3,Assam,27.849400501691477,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dima_Hasao,4,Assam,31.355022668170182,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dima_Hasao,5,Assam,29.66051480910409,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dima_Hasao,6,Assam,29.753066531654856,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dima_Hasao,7,Assam,30.9331749246312,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dima_Hasao,8,Assam,29.83311969254133,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dima_Hasao,9,Assam,30.95412284537314,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dima_Hasao,10,Assam,28.370144754102107,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dima_Hasao,11,Assam,26.55721008906172,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dima_Hasao,12,Assam,23.440344740294098,"{""type"":""MultiPoint"",""coordinates"":[]}"

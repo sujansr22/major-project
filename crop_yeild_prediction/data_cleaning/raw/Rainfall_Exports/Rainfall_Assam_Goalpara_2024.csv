@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Goalpara,1,6.654335158376918,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Goalpara,2,11.312106243149396,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Goalpara,3,87.31297295079786,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Goalpara,4,86.61103946301617,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Goalpara,5,459.11343445591916,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Goalpara,6,670.7859553393885,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Goalpara,7,557.2995665681628,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Goalpara,8,259.7698764236921,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Goalpara,9,233.67804899508974,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Goalpara,10,177.03888681112636,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Goalpara,11,4.779499617355846,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Goalpara,12,0.0,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

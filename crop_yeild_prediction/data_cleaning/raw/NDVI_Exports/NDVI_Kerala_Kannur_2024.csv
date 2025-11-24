@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6352035127115108,Kannur,1,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6941461179046885,Kannur,2,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6262814221537931,Kannur,3,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.6281014550177672,Kannur,4,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6323032318534852,Kannur,5,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Kannur,6,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kannur,7,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kannur,8,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Kannur,9,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.34181633766677494,Kannur,10,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7290019513765663,Kannur,11,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7158516338485498,Kannur,12,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

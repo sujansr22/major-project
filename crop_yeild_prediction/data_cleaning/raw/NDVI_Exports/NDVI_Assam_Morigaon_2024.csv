@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.28348649910572493,Morigaon,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3015314063323669,Morigaon,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.30022070169706816,Morigaon,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.43908747504603285,Morigaon,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.38417521733452026,Morigaon,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Morigaon,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3775838818756891,Morigaon,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Morigaon,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6161902493718542,Morigaon,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.44144072972884657,Morigaon,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4698350569849541,Morigaon,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3515672445550588,Morigaon,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

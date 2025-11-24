@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Birbhum,1,West_Bengal,24.640601645182308,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Birbhum,2,West_Bengal,28.8646824998746,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Birbhum,3,West_Bengal,33.4920411797161,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Birbhum,4,West_Bengal,40.329148066409175,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Birbhum,5,West_Bengal,37.225223203089726,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Birbhum,6,West_Bengal,37.48851632642824,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Birbhum,7,West_Bengal,33.684018407985164,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Birbhum,8,West_Bengal,32.6935760144455,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Birbhum,9,West_Bengal,33.42476174951098,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Birbhum,10,West_Bengal,32.91196017454984,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Birbhum,11,West_Bengal,30.40351983748809,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Birbhum,12,West_Bengal,26.85627100366152,"{""type"":""MultiPoint"",""coordinates"":[]}"

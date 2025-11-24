@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Guna,1,11.194486769483504,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Guna,2,3.6262133739284548,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Guna,3,4.727564368836708,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Guna,4,1.6449175769073465,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Guna,5,5.342612287343314,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Guna,6,177.76264323051097,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Guna,7,424.62478768844846,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Guna,8,409.64580600785274,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Guna,9,269.2658031616163,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Guna,10,12.260229101152373,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Guna,11,0.0,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Guna,12,9.54281223392092,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

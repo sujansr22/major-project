@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Maharajganj,1,Uttar_Pradesh,21.84415017969922,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Maharajganj,2,Uttar_Pradesh,25.841107505495653,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Maharajganj,3,Uttar_Pradesh,32.46919990229944,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Maharajganj,4,Uttar_Pradesh,39.34400362887748,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Maharajganj,5,Uttar_Pradesh,38.04902299452179,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Maharajganj,6,Uttar_Pradesh,37.07689556509298,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Maharajganj,7,Uttar_Pradesh,33.73959489165706,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Maharajganj,8,Uttar_Pradesh,33.14381869569768,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Maharajganj,9,Uttar_Pradesh,32.900012212568484,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Maharajganj,10,Uttar_Pradesh,33.361289647231246,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Maharajganj,11,Uttar_Pradesh,29.682553473603413,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Maharajganj,12,Uttar_Pradesh,24.194445025995314,"{""type"":""MultiPoint"",""coordinates"":[]}"

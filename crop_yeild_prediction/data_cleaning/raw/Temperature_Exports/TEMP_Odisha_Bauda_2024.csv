@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bauda,1,Odisha,28.119089497221335,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bauda,2,Odisha,31.53820519057687,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bauda,3,Odisha,34.879258275171665,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bauda,4,Odisha,38.09308422057144,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bauda,5,Odisha,40.39805587261195,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bauda,6,Odisha,37.90153247385065,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bauda,7,Odisha,31.41142151451077,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bauda,8,Odisha,31.205963362835167,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bauda,9,Odisha,32.320431113522815,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bauda,10,Odisha,32.98652396010702,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bauda,11,Odisha,29.055000654903345,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bauda,12,Odisha,28.63067567314709,"{""type"":""MultiPoint"",""coordinates"":[]}"

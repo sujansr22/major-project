@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Udupi,1,12.729700257223486,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Udupi,2,1.125376631359685,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Udupi,3,0.5896523401108937,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Udupi,4,37.864812450424,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Udupi,5,185.1396217989389,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Udupi,6,1159.290959414618,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Udupi,7,1890.291671694616,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Udupi,8,1119.4573535947934,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Udupi,9,213.73390319740133,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Udupi,10,284.86906989922693,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Udupi,11,39.03227874944692,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Udupi,12,44.09990523546196,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

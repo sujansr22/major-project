@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Uttarkashi,1,Uttarakhand,0.0145658843739757,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Uttarkashi,2,Uttarakhand,-1.8422237521974825,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Uttarkashi,3,Uttarakhand,4.0961337673709775,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Uttarkashi,4,Uttarakhand,9.368229915175505,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Uttarkashi,5,Uttarakhand,14.67247047184882,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Uttarkashi,6,Uttarakhand,18.26693181286472,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Uttarkashi,7,Uttarakhand,17.96034772029973,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Uttarkashi,8,Uttarakhand,16.550848579239723,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Uttarkashi,9,Uttarakhand,15.418104583464231,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Uttarkashi,10,Uttarakhand,13.108513866700536,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Uttarkashi,11,Uttarakhand,8.750841894881784,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Uttarkashi,12,Uttarakhand,1.6733735286057096,"{""type"":""MultiPoint"",""coordinates"":[]}"

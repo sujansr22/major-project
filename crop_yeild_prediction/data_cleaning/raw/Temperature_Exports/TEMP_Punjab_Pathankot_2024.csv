@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Pathankot,1,Punjab,16.358482568612907,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pathankot,2,Punjab,21.50620430221468,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pathankot,3,Punjab,27.411073434354144,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pathankot,4,Punjab,32.489212673519134,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pathankot,5,Punjab,39.561640351806716,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pathankot,6,Punjab,41.030279749920524,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pathankot,7,Punjab,34.85786266822085,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pathankot,8,Punjab,32.68024796015684,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pathankot,9,Punjab,33.307316943944045,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pathankot,10,Punjab,32.09490304122073,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pathankot,11,Punjab,26.660644272544243,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pathankot,12,Punjab,19.616705520822293,"{""type"":""MultiPoint"",""coordinates"":[]}"

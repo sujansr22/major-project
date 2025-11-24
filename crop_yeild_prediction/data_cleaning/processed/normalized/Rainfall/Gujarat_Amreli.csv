@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Amreli,1,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Amreli,2,0.0856785009409624,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Amreli,3,0.2503606519833933,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Amreli,4,0.3487856458018613,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Amreli,5,0.0056153327332102,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Amreli,6,90.83914229304288,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Amreli,7,379.8208093073138,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Amreli,8,269.8602567274934,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Amreli,9,130.25372594338884,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Amreli,10,65.46304020265285,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Amreli,11,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Amreli,12,0.0161815447976713,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

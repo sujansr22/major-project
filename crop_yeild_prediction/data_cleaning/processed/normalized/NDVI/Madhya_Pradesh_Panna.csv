@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4964819435910426,Panna,1,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4323447946526722,Panna,2,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3005745612299637,Panna,3,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2190877767029902,Panna,4,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.208406507776753,Panna,5,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1650148288152675,Panna,6,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.5182581573611412,Panna,7,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Panna,8,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Panna,9,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4844857744636986,Panna,10,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4110711749773411,Panna,11,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4167499690577029,Panna,12,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

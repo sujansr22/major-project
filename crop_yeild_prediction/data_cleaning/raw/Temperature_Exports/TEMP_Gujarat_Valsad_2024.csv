@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Valsad,1,Gujarat,30.40204914845635,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Valsad,2,Gujarat,32.3036064235166,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Valsad,3,Gujarat,34.023670192083365,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Valsad,4,Gujarat,37.18556847344273,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Valsad,5,Gujarat,37.369177229955675,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Valsad,6,Gujarat,34.057617233066345,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Valsad,7,Gujarat,30.709575005832487,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Valsad,8,Gujarat,30.57389960339062,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Valsad,9,Gujarat,30.287312388210587,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Valsad,10,Gujarat,33.43318687300723,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Valsad,11,Gujarat,32.67608873162764,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Valsad,12,Gujarat,30.81244653550044,"{""type"":""MultiPoint"",""coordinates"":[]}"

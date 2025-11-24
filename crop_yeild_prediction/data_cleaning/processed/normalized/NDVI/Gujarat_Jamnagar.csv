@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3687349911821604,Jamnagar,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.312820969730665,Jamnagar,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2018219623635867,Jamnagar,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.1836792116448919,Jamnagar,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1632598333999863,Jamnagar,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1260805931734119,Jamnagar,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Jamnagar,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Jamnagar,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.2417281107298346,Jamnagar,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5160168295110655,Jamnagar,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3901727046570178,Jamnagar,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3345758518316952,Jamnagar,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

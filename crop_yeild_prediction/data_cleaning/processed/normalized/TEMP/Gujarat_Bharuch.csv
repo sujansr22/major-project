@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bharuch,1,Gujarat,31.123474520043658,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bharuch,2,Gujarat,34.013451619116935,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bharuch,3,Gujarat,36.085232112664,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bharuch,4,Gujarat,39.36474755473749,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bharuch,5,Gujarat,40.70968687798298,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bharuch,6,Gujarat,36.95112364360163,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bharuch,7,Gujarat,32.4366682362006,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bharuch,8,Gujarat,31.832142627827828,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bharuch,9,Gujarat,32.38745906726879,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bharuch,10,Gujarat,35.43356804999679,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bharuch,11,Gujarat,34.16620187059906,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bharuch,12,Gujarat,31.656083727500373,"{""type"":""MultiPoint"",""coordinates"":[]}"

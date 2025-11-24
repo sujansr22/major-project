@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kapurthala,1,19.535093601457056,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kapurthala,2,23.16339850216201,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kapurthala,3,64.3302802196375,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kapurthala,4,12.808492686916937,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kapurthala,5,17.112034108582513,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kapurthala,6,27.48185024814468,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kapurthala,7,265.32523744735556,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kapurthala,8,256.4962114337022,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kapurthala,9,113.21713513627215,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kapurthala,10,30.825871796524893,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kapurthala,11,0.0,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kapurthala,12,13.861878900277734,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kota,1,5.469946711970136,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kota,2,0.8352226182859587,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kota,3,1.3648693881447278,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kota,4,0.6845466191730735,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kota,5,2.661279465644525,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kota,6,125.16390261568608,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kota,7,332.4360286578806,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kota,8,434.67002628436506,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kota,9,194.8995316863438,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kota,10,10.67942294652198,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kota,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kota,12,2.955118081541636,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

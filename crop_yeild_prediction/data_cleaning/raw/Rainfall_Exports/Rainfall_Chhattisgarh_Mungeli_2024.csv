@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Mungeli,1,14.432359421269847,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mungeli,2,19.431903958297397,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mungeli,3,47.332928005772274,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mungeli,4,28.371821256475066,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mungeli,5,20.783814367377655,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mungeli,6,278.6583410492117,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mungeli,7,347.28148456329,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mungeli,8,453.6853059883345,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mungeli,9,307.2673790310801,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mungeli,10,28.729913203288962,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mungeli,11,0.26119286286157856,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mungeli,12,7.076145357039447,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

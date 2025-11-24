@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dhemaji,1,Assam,23.203269230769223,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dhemaji,2,Assam,23.43949519230769,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dhemaji,3,Assam,27.714886363636342,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dhemaji,4,Assam,28.97135708041956,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dhemaji,5,Assam,30.86033216783217,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dhemaji,6,Assam,31.49792395104895,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dhemaji,7,Assam,32.72570367132865,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dhemaji,8,Assam,32.8755944055944,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dhemaji,9,Assam,33.60032342657341,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dhemaji,10,Assam,29.737226835664316,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dhemaji,11,Assam,28.76144230769229,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dhemaji,12,Assam,24.93285839160839,"{""type"":""MultiPoint"",""coordinates"":[]}"

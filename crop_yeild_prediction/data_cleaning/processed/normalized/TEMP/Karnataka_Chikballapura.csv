@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Chikballapura,1,Karnataka,30.339597767927582,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chikballapura,2,Karnataka,33.209986946106035,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chikballapura,3,Karnataka,36.42364763093341,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chikballapura,4,Karnataka,37.56858601942304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chikballapura,5,Karnataka,35.60579535510892,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chikballapura,6,Karnataka,31.181487857009664,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chikballapura,7,Karnataka,29.3938115935792,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chikballapura,8,Karnataka,30.025340333663287,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chikballapura,9,Karnataka,30.34021316578445,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chikballapura,10,Karnataka,29.92763695829928,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chikballapura,11,Karnataka,28.49467802785788,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chikballapura,12,Karnataka,28.507552610061538,"{""type"":""MultiPoint"",""coordinates"":[]}"

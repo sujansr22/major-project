@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Mysore,1,Karnataka,30.437312204754896,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mysore,2,Karnataka,32.68731220475491,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mysore,3,Karnataka,34.70826879888486,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mysore,4,Karnataka,35.42469410671417,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mysore,5,Karnataka,32.458618252923415,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mysore,6,Karnataka,28.56828196391234,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mysore,7,Karnataka,26.608099395957566,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mysore,8,Karnataka,28.102325176179058,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mysore,9,Karnataka,28.87000600170369,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mysore,10,Karnataka,28.61056009447844,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mysore,11,Karnataka,28.093016727329054,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mysore,12,Karnataka,28.29561875629214,"{""type"":""MultiPoint"",""coordinates"":[]}"

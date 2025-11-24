@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Palakkad,1,39.85130691626883,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Palakkad,2,3.089186560531582,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Palakkad,3,13.438536867833204,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Palakkad,4,16.437640168622412,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Palakkad,5,373.1024361267467,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Palakkad,6,509.8072382799265,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Palakkad,7,599.4146496132223,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Palakkad,8,256.986078069632,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Palakkad,9,70.958765760623,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Palakkad,10,404.9964038804917,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Palakkad,11,98.13688138275552,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Palakkad,12,78.07392453405821,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

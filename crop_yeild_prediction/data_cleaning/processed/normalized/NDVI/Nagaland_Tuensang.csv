@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7086619479520674,Tuensang,1,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6472898661333865,Tuensang,2,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5851743953038545,Tuensang,3,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4298623961597481,Tuensang,4,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.642680638414661,Tuensang,5,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Tuensang,6,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Tuensang,7,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.7481676669981847,Tuensang,8,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.677998359647518,Tuensang,9,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.764751340900082,Tuensang,10,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7946418282052615,Tuensang,11,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.8146703667178464,Tuensang,12,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"

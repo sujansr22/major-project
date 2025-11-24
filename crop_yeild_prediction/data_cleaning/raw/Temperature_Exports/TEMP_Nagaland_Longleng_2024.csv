@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Longleng,1,Nagaland,21.28278252611586,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Longleng,2,Nagaland,21.38602089268755,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Longleng,3,Nagaland,25.73236467236466,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Longleng,4,Nagaland,27.79513770180436,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Longleng,5,Nagaland,28.55863247863247,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Longleng,6,Nagaland,29.626049382716054,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Longleng,7,Nagaland,30.02012345679011,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Longleng,8,Nagaland,29.844824311490974,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Longleng,9,Nagaland,30.552079772079765,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Longleng,10,Nagaland,27.510227920227912,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Longleng,11,Nagaland,26.090417853751177,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Longleng,12,Nagaland,22.96840455840455,"{""type"":""MultiPoint"",""coordinates"":[]}"

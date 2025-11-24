@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.49623134437264443,Sundargarh,1,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.42348284003042147,Sundargarh,2,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.44445922110356173,Sundargarh,3,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4128828534365991,Sundargarh,4,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.40488069067163585,Sundargarh,5,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4559507030926882,Sundargarh,6,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Sundargarh,7,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Sundargarh,8,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Sundargarh,9,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6620397334270497,Sundargarh,10,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5855898912682868,Sundargarh,11,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5223601353332947,Sundargarh,12,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

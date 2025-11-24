@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Pali,1,Rajasthan,24.89919816514597,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pali,2,Rajasthan,28.763163112855402,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pali,3,Rajasthan,33.78274296052961,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pali,4,Rajasthan,38.13038337300624,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pali,5,Rajasthan,42.65973692506611,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pali,6,Rajasthan,40.0940458622123,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pali,7,Rajasthan,35.55570125141064,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pali,8,Rajasthan,32.17850351573743,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pali,9,Rajasthan,33.78922434471133,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pali,10,Rajasthan,35.699053789183694,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pali,11,Rajasthan,32.075444207371376,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pali,12,Rajasthan,26.230330374235287,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3768455136858134,Gaya,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5323482232881901,Gaya,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5185173889927799,Gaya,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3017352812369106,Gaya,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2547529919339545,Gaya,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2757352312251228,Gaya,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3008272687203243,Gaya,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Gaya,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6979022050084152,Gaya,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6147395120786956,Gaya,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4026699298923855,Gaya,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3245708350429407,Gaya,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

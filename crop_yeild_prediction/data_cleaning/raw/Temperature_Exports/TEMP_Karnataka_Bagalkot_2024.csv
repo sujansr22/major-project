@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bagalkot,1,Karnataka,31.508134089453943,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bagalkot,2,Karnataka,34.17796579164002,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bagalkot,3,Karnataka,37.0640135369981,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bagalkot,4,Karnataka,38.20245312357086,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bagalkot,5,Karnataka,35.858825573950455,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bagalkot,6,Karnataka,30.295847434372995,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bagalkot,7,Karnataka,27.902258300557957,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bagalkot,8,Karnataka,29.110728985639827,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bagalkot,9,Karnataka,29.40337693222357,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bagalkot,10,Karnataka,30.57374096771243,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bagalkot,11,Karnataka,29.366227019116472,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bagalkot,12,Karnataka,30.413050397878,"{""type"":""MultiPoint"",""coordinates"":[]}"

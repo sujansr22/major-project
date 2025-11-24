@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Amritsar,1,14.497983936784037,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Amritsar,2,25.97070092414099,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Amritsar,3,85.38234975755637,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Amritsar,4,20.687438926302686,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Amritsar,5,24.283694103078805,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Amritsar,6,40.638532746758486,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Amritsar,7,310.9603745744231,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Amritsar,8,270.9234253888306,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Amritsar,9,91.32756192756554,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Amritsar,10,13.480748241240788,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Amritsar,11,0.0,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Amritsar,12,11.20734449909071,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

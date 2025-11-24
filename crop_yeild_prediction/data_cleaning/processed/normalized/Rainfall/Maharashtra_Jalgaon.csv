@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Jalgaon,1,7.583431180268114,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jalgaon,2,3.7012447328567135,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jalgaon,3,0.0968083262229844,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jalgaon,4,1.7909199885943088,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jalgaon,5,8.99566314986196,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jalgaon,6,196.7823466640136,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jalgaon,7,217.95530874583284,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jalgaon,8,218.9196509143627,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jalgaon,9,190.0698339578001,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jalgaon,10,79.76263629283014,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jalgaon,11,0.567986806312049,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jalgaon,12,4.917504156366014,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

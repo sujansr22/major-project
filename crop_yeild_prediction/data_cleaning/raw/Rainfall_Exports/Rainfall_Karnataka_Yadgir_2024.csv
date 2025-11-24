@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Yadgir,1,0.0,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Yadgir,2,0.0,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Yadgir,3,0.0,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Yadgir,4,24.56507074664729,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Yadgir,5,73.32673064048004,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Yadgir,6,108.15502201028707,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Yadgir,7,123.89211301740288,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Yadgir,8,194.20802188064533,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Yadgir,9,178.94207507707043,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Yadgir,10,92.54436501172518,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Yadgir,11,9.220130854882395,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Yadgir,12,1.7929896684872104,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

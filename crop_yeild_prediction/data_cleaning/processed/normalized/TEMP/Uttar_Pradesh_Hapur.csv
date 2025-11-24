@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Hapur,1,Uttar_Pradesh,17.902845932253896,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hapur,2,Uttar_Pradesh,23.923820403297903,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hapur,3,Uttar_Pradesh,30.20965530942684,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hapur,4,Uttar_Pradesh,36.05011920135094,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hapur,5,Uttar_Pradesh,40.04997019966226,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hapur,6,Uttar_Pradesh,39.26687195788219,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hapur,7,Uttar_Pradesh,34.10318863613786,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hapur,8,Uttar_Pradesh,32.66614681633059,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hapur,9,Uttar_Pradesh,32.612203238303366,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hapur,10,Uttar_Pradesh,33.397471938015286,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hapur,11,Uttar_Pradesh,28.64248038144432,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hapur,12,Uttar_Pradesh,22.605597496771622,"{""type"":""MultiPoint"",""coordinates"":[]}"

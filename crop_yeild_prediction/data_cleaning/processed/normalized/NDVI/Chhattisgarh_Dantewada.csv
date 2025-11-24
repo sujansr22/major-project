@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5543275460198316,Dantewada,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4568016087058041,Dantewada,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3568343175607131,Dantewada,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.38986726840241,Dantewada,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4630355201455819,Dantewada,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Dantewada,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Dantewada,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Dantewada,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Dantewada,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7147707326124593,Dantewada,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6698563163563146,Dantewada,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6179655239801541,Dantewada,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Shahjahanpur,1,Uttar_Pradesh,19.51920697312638,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Shahjahanpur,2,Uttar_Pradesh,24.963740217791443,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Shahjahanpur,3,Uttar_Pradesh,31.64683228633517,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Shahjahanpur,4,Uttar_Pradesh,38.63608996663064,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Shahjahanpur,5,Uttar_Pradesh,40.72675010984573,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Shahjahanpur,6,Uttar_Pradesh,39.85015853412343,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Shahjahanpur,7,Uttar_Pradesh,34.24007410134308,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Shahjahanpur,8,Uttar_Pradesh,33.0695448229999,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Shahjahanpur,9,Uttar_Pradesh,32.74565426498354,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Shahjahanpur,10,Uttar_Pradesh,33.873467206593105,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Shahjahanpur,11,Uttar_Pradesh,29.436731228253496,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Shahjahanpur,12,Uttar_Pradesh,23.65873600209003,"{""type"":""MultiPoint"",""coordinates"":[]}"

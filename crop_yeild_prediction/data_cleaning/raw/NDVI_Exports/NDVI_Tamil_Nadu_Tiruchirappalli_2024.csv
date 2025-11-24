@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4054951169699621,Tiruchirappalli,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3974727231641006,Tiruchirappalli,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3206637274518303,Tiruchirappalli,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.31122402284154316,Tiruchirappalli,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2882999886303804,Tiruchirappalli,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5163711361763372,Tiruchirappalli,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Tiruchirappalli,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.4309064035705084,Tiruchirappalli,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.39355758954312614,Tiruchirappalli,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5195966323102248,Tiruchirappalli,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5561842921129642,Tiruchirappalli,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,,Tiruchirappalli,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

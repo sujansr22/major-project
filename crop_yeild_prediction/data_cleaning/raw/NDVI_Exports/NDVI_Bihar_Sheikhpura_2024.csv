@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.32218552516135057,Sheikhpura,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5671892924760731,Sheikhpura,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5120818479502921,Sheikhpura,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.27752785502858784,Sheikhpura,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2044893461871438,Sheikhpura,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.29901161137160104,Sheikhpura,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Sheikhpura,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Sheikhpura,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5987193701801474,Sheikhpura,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3345300910255788,Sheikhpura,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.36633746958760205,Sheikhpura,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2621242569413526,Sheikhpura,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

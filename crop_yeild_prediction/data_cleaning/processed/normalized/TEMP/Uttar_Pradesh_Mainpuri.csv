@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Mainpuri,1,Uttar_Pradesh,19.944221745813444,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mainpuri,2,Uttar_Pradesh,25.784218509829294,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mainpuri,3,Uttar_Pradesh,32.608975811018524,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mainpuri,4,Uttar_Pradesh,39.41918331850175,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mainpuri,5,Uttar_Pradesh,42.86000930345441,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mainpuri,6,Uttar_Pradesh,41.76827319796131,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mainpuri,7,Uttar_Pradesh,35.31450934390421,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mainpuri,8,Uttar_Pradesh,32.97280964323276,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mainpuri,9,Uttar_Pradesh,33.273833023218195,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mainpuri,10,Uttar_Pradesh,35.43227287436291,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mainpuri,11,Uttar_Pradesh,30.96503519132756,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mainpuri,12,Uttar_Pradesh,24.76768465334519,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3716769604935937,Muzaffarpur,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5489370688499826,Muzaffarpur,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5652173021837793,Muzaffarpur,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3758954509938199,Muzaffarpur,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3682665125662976,Muzaffarpur,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3108118076330235,Muzaffarpur,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Muzaffarpur,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Muzaffarpur,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5815913221649825,Muzaffarpur,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.497050719703358,Muzaffarpur,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2796244750523881,Muzaffarpur,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3119008606119082,Muzaffarpur,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Budaun,1,Uttar_Pradesh,18.85602605436294,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Budaun,2,Uttar_Pradesh,24.56049251657885,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Budaun,3,Uttar_Pradesh,31.392090639825977,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Budaun,4,Uttar_Pradesh,37.865223716285286,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Budaun,5,Uttar_Pradesh,40.60982411994444,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Budaun,6,Uttar_Pradesh,39.94750596314646,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Budaun,7,Uttar_Pradesh,34.40450577966504,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Budaun,8,Uttar_Pradesh,33.054778380645345,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Budaun,9,Uttar_Pradesh,32.85723310004981,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Budaun,10,Uttar_Pradesh,34.51752640821998,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Budaun,11,Uttar_Pradesh,29.761062619590582,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Budaun,12,Uttar_Pradesh,23.57022882755368,"{""type"":""MultiPoint"",""coordinates"":[]}"

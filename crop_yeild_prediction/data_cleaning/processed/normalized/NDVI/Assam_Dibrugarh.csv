@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3714160572555117,Dibrugarh,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3258827289359717,Dibrugarh,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3589420099596147,Dibrugarh,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4055147440887002,Dibrugarh,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4493234017441961,Dibrugarh,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Dibrugarh,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3720856438398,Dibrugarh,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6006546418542277,Dibrugarh,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6807544858912417,Dibrugarh,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4990121199248136,Dibrugarh,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5014299802244477,Dibrugarh,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4231636645351733,Dibrugarh,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

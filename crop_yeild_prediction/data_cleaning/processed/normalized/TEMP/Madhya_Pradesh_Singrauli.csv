@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Singrauli,1,Madhya_Pradesh,22.75607570505752,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Singrauli,2,Madhya_Pradesh,26.7993786434536,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Singrauli,3,Madhya_Pradesh,32.386796911926886,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Singrauli,4,Madhya_Pradesh,39.14984638411849,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Singrauli,5,Madhya_Pradesh,41.594538758468566,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Singrauli,6,Madhya_Pradesh,39.85251890657002,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Singrauli,7,Madhya_Pradesh,33.168550102410606,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Singrauli,8,Madhya_Pradesh,31.313892390105572,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Singrauli,9,Madhya_Pradesh,32.10143177879314,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Singrauli,10,Madhya_Pradesh,33.47416988340946,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Singrauli,11,Madhya_Pradesh,29.762062785568,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Singrauli,12,Madhya_Pradesh,25.99929100362376,"{""type"":""MultiPoint"",""coordinates"":[]}"

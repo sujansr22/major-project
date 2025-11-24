@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Cuttack,1,16.059586705444595,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Cuttack,2,19.596415268543684,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Cuttack,3,44.78913091393311,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Cuttack,4,21.138975673526495,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Cuttack,5,97.08658702171844,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Cuttack,6,137.51234913082268,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Cuttack,7,243.05201386053878,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Cuttack,8,382.3896941623611,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Cuttack,9,230.76356420925023,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Cuttack,10,111.97790518040088,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Cuttack,11,13.81763991311081,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Cuttack,12,9.945727241245539,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

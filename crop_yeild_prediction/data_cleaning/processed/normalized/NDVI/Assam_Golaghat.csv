@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4184567728762767,Golaghat,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3867362484984309,Golaghat,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.341517536343163,Golaghat,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3748776728349995,Golaghat,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5319210731395635,Golaghat,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Golaghat,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.4173470167872494,Golaghat,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6892706659516334,Golaghat,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7279600507393996,Golaghat,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3931830443815288,Golaghat,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5396231096359924,Golaghat,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4757806475365572,Golaghat,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

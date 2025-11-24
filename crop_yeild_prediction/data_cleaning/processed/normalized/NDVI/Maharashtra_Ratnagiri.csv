@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5479261596207763,Ratnagiri,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5029510114702241,Ratnagiri,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4384477478850285,Ratnagiri,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4262691655945175,Ratnagiri,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4409729032056593,Ratnagiri,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3791667575077815,Ratnagiri,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Ratnagiri,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Ratnagiri,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7130337362961513,Ratnagiri,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6423644052041209,Ratnagiri,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6979637326021824,Ratnagiri,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5910655906536157,Ratnagiri,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

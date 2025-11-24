@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Mahesana,1,0.029555817375382005,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mahesana,2,0.6699764053795974,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mahesana,3,0.015207111527743988,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mahesana,4,0.9279383790588466,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mahesana,5,3.1049725915357413,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mahesana,6,54.39105265741935,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mahesana,7,371.1748219408741,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mahesana,8,458.65959616990966,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mahesana,9,225.19328804917578,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mahesana,10,17.92215167686528,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mahesana,11,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mahesana,12,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7205601782316443,Faridkot,1,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7417740800189774,Faridkot,2,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.7486168258914457,Faridkot,3,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2848430270530851,Faridkot,4,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.15283284526973723,Faridkot,5,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1661889665027316,Faridkot,6,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.39402487732445735,Faridkot,7,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.41822050556618867,Faridkot,8,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7664768671955555,Faridkot,9,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5390089495632886,Faridkot,10,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.17717343551828862,Faridkot,11,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.32573863009207754,Faridkot,12,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

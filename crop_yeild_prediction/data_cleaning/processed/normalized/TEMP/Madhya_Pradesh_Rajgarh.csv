@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Rajgarh,1,Madhya_Pradesh,25.798406965675586,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Rajgarh,2,Madhya_Pradesh,30.176209007596544,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Rajgarh,3,Madhya_Pradesh,35.052847303880384,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Rajgarh,4,Madhya_Pradesh,38.8507241913508,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Rajgarh,5,Madhya_Pradesh,42.67098941710061,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Rajgarh,6,Madhya_Pradesh,38.38656326408721,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Rajgarh,7,Madhya_Pradesh,31.27814453963456,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Rajgarh,8,Madhya_Pradesh,30.199958004367552,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Rajgarh,9,Madhya_Pradesh,31.24167273270249,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Rajgarh,10,Madhya_Pradesh,33.97229874759693,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Rajgarh,11,Madhya_Pradesh,30.68187095208766,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Rajgarh,12,Madhya_Pradesh,27.14248651473581,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Latur,1,2.0508719080971143,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Latur,2,1.7861630623264009,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Latur,3,1.0902151661219464,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Latur,4,36.10990364438697,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Latur,5,30.191136166340957,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Latur,6,208.0325353312241,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Latur,7,230.4634535223394,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Latur,8,233.3847232592455,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Latur,9,220.06045993221647,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Latur,10,69.87760713205178,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Latur,11,5.661396706473517,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Latur,12,2.895038926145202,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Seoni,1,Madhya_Pradesh,26.4487132777591,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Seoni,2,Madhya_Pradesh,30.313940425981304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Seoni,3,Madhya_Pradesh,34.11472519784304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Seoni,4,Madhya_Pradesh,36.505993703344366,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Seoni,5,Madhya_Pradesh,39.73072358737767,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Seoni,6,Madhya_Pradesh,36.960164742688576,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Seoni,7,Madhya_Pradesh,29.807056346487677,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Seoni,8,Madhya_Pradesh,29.27263990918032,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Seoni,9,Madhya_Pradesh,30.31993544937921,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Seoni,10,Madhya_Pradesh,31.78319373766576,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Seoni,11,Madhya_Pradesh,28.283625395191063,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Seoni,12,Madhya_Pradesh,27.850540231933437,"{""type"":""MultiPoint"",""coordinates"":[]}"

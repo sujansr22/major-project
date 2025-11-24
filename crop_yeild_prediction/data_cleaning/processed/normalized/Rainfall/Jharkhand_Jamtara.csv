@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Jamtara,1,7.973254749580825,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jamtara,2,22.616313987331672,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jamtara,3,30.395095840688683,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jamtara,4,8.64671897086619,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jamtara,5,85.85240700128037,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jamtara,6,126.94005428390396,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jamtara,7,261.0305691586541,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jamtara,8,310.486731379677,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jamtara,9,336.42971529577727,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jamtara,10,169.66244878675622,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jamtara,11,0.0138117244119132,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jamtara,12,0.0,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

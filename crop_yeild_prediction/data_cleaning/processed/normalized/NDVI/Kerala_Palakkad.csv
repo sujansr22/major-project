@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.658868787106024,Palakkad,1,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6098839945640023,Palakkad,2,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5487616583021903,Palakkad,3,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5225872813641024,Palakkad,4,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.497328943854965,Palakkad,5,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5963932859623292,Palakkad,6,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Palakkad,7,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Palakkad,8,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.598724682105483,Palakkad,9,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Palakkad,10,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,,Palakkad,11,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6892615574033389,Palakkad,12,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

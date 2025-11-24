@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Khordha,1,15.164407134880586,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Khordha,2,17.552531031603948,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Khordha,3,36.756433610111635,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Khordha,4,21.040476268262907,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Khordha,5,90.49929798010926,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Khordha,6,162.48661521374837,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Khordha,7,294.8461813417577,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Khordha,8,414.76855841608227,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Khordha,9,217.2181529381367,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Khordha,10,110.89738420097822,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Khordha,11,16.030428769867996,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Khordha,12,8.064090400488285,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

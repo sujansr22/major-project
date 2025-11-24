@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Raipur,1,8.84566167777108,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Raipur,2,11.45495533246912,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Raipur,3,40.50082807921447,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Raipur,4,33.76523357913657,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Raipur,5,42.71386233407432,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Raipur,6,223.6168360421512,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Raipur,7,348.0448606646908,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Raipur,8,363.2598365030328,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Raipur,9,262.090193314625,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Raipur,10,20.55171405119545,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Raipur,11,0.114341855196491,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Raipur,12,0.3406552296608749,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

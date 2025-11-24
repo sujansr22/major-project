@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6519061082082089,Karbi_Anglong,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5953660365127952,Karbi_Anglong,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5421023153655384,Karbi_Anglong,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5246856812923956,Karbi_Anglong,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6421053463604455,Karbi_Anglong,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Karbi_Anglong,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.7497323982951476,Karbi_Anglong,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Karbi_Anglong,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5893004897557922,Karbi_Anglong,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6757170965213041,Karbi_Anglong,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7510512605788636,Karbi_Anglong,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7257843865950269,Karbi_Anglong,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

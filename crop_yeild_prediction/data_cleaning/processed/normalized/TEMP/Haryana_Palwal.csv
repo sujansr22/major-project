@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Palwal,1,Haryana,18.9020181696238,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Palwal,2,Haryana,24.43782086458142,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Palwal,3,Haryana,31.39008597036767,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Palwal,4,Haryana,37.34392415096641,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Palwal,5,Haryana,41.65161270654228,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Palwal,6,Haryana,40.74022925431375,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Palwal,7,Haryana,35.27019693921102,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Palwal,8,Haryana,32.81997439180539,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Palwal,9,Haryana,33.02511432229741,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Palwal,10,Haryana,34.74687519053715,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Palwal,11,Haryana,30.047247119078104,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Palwal,12,Haryana,23.15644168038534,"{""type"":""MultiPoint"",""coordinates"":[]}"

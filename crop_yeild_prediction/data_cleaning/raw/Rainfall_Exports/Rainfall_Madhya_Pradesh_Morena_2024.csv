@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Morena,1,14.70122437449587,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Morena,2,3.362515357542933,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Morena,3,12.405435827979353,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Morena,4,1.6486577758098564,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Morena,5,2.4154528831486717,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Morena,6,89.37563995199646,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Morena,7,276.37318333240273,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Morena,8,325.43946192070314,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Morena,9,306.9769228584804,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Morena,10,12.741535717594704,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Morena,11,0.0,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Morena,12,5.710793531393384,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

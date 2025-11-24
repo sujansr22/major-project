@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Shimoga,1,Karnataka,30.434410293737823,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Shimoga,2,Karnataka,32.54372177479319,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Shimoga,3,Karnataka,33.95398890167256,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Shimoga,4,Karnataka,34.29823585119791,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Shimoga,5,Karnataka,32.485131528485454,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Shimoga,6,Karnataka,27.76538934153577,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Shimoga,7,Karnataka,25.4532727543106,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Shimoga,8,Karnataka,26.971440982413327,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Shimoga,9,Karnataka,27.512883608443502,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Shimoga,10,Karnataka,28.672533596312054,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Shimoga,11,Karnataka,28.999087401285163,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Shimoga,12,Karnataka,29.23808729953745,"{""type"":""MultiPoint"",""coordinates"":[]}"

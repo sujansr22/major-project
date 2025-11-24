@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Basti,1,Uttar_Pradesh,21.327107031198032,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Basti,2,Uttar_Pradesh,25.859087784651543,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Basti,3,Uttar_Pradesh,32.092228209051214,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Basti,4,Uttar_Pradesh,39.73058604403646,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Basti,5,Uttar_Pradesh,39.66682188075122,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Basti,6,Uttar_Pradesh,38.573549302645276,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Basti,7,Uttar_Pradesh,33.91799152974567,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Basti,8,Uttar_Pradesh,32.749732810040136,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Basti,9,Uttar_Pradesh,32.79591786957581,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Basti,10,Uttar_Pradesh,34.161759684250214,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Basti,11,Uttar_Pradesh,30.13603627574891,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Basti,12,Uttar_Pradesh,24.619905097674017,"{""type"":""MultiPoint"",""coordinates"":[]}"

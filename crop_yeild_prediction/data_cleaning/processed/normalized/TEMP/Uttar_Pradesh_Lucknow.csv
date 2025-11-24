@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Lucknow,1,Uttar_Pradesh,20.55591393127675,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Lucknow,2,Uttar_Pradesh,25.79378416950269,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Lucknow,3,Uttar_Pradesh,32.138408167746206,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Lucknow,4,Uttar_Pradesh,39.5165045559337,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Lucknow,5,Uttar_Pradesh,41.15252826874517,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Lucknow,6,Uttar_Pradesh,40.21943572291142,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Lucknow,7,Uttar_Pradesh,34.324830387528806,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Lucknow,8,Uttar_Pradesh,32.780318366450764,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Lucknow,9,Uttar_Pradesh,33.014688769349,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Lucknow,10,Uttar_Pradesh,34.54366450762983,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Lucknow,11,Uttar_Pradesh,30.14891206499066,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Lucknow,12,Uttar_Pradesh,24.66713799538918,"{""type"":""MultiPoint"",""coordinates"":[]}"

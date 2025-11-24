@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4017777249633198,Belgaum,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3351927634654411,Belgaum,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2988564846182351,Belgaum,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.313171841853196,Belgaum,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3398325700773215,Belgaum,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3800117174510912,Belgaum,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Belgaum,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5356212646860472,Belgaum,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Belgaum,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.571325301740042,Belgaum,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5228271754056459,Belgaum,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.467554946963822,Belgaum,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Nagaur,1,Rajasthan,21.98480559797081,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nagaur,2,Rajasthan,26.547295660184503,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nagaur,3,Rajasthan,32.38238551039212,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nagaur,4,Rajasthan,37.26387441161992,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nagaur,5,Rajasthan,42.41824135885823,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nagaur,6,Rajasthan,40.61231023560442,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nagaur,7,Rajasthan,36.85596014789951,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nagaur,8,Rajasthan,32.57383649028938,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nagaur,9,Rajasthan,33.90238002094822,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nagaur,10,Rajasthan,36.002864606337475,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nagaur,11,Rajasthan,31.7790741768989,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nagaur,12,Rajasthan,24.602464886488374,"{""type"":""MultiPoint"",""coordinates"":[]}"

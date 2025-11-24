@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Navsari,1,Gujarat,30.94059888579388,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Navsari,2,Gujarat,33.13592779087209,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Navsari,3,Gujarat,34.80799764302551,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Navsari,4,Gujarat,37.72107081637029,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Navsari,5,Gujarat,37.94789211484895,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Navsari,6,Gujarat,34.79814923934005,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Navsari,7,Gujarat,31.231104028283692,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Navsari,8,Gujarat,31.064918577244498,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Navsari,9,Gujarat,31.041279194343264,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Navsari,10,Gujarat,34.08424308977931,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Navsari,11,Gujarat,33.37610081422757,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Navsari,12,Gujarat,31.518909363616892,"{""type"":""MultiPoint"",""coordinates"":[]}"

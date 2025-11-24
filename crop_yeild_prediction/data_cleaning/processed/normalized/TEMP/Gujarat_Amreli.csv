@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Amreli,1,Gujarat,29.025264914278463,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Amreli,2,Gujarat,31.409795501992757,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Amreli,3,Gujarat,34.573318782817736,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Amreli,4,Gujarat,37.70507291073573,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Amreli,5,Gujarat,39.22628977668121,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Amreli,6,Gujarat,36.63049440121466,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Amreli,7,Gujarat,31.727999462263547,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Amreli,8,Gujarat,31.09489941165305,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Amreli,9,Gujarat,31.56173372556459,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Amreli,10,Gujarat,33.50534652369201,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Amreli,11,Gujarat,31.202135130005672,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Amreli,12,Gujarat,27.93520117669386,"{""type"":""MultiPoint"",""coordinates"":[]}"

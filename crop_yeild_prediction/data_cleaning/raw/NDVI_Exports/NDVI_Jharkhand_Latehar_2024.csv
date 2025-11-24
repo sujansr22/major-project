@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5382638107786369,Latehar,1,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5255198915277371,Latehar,2,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4531065925569933,Latehar,3,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.35625044287506774,Latehar,4,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3590836555685466,Latehar,5,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3546396250124531,Latehar,6,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Latehar,7,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Latehar,8,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Latehar,9,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6328404266849035,Latehar,10,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5731438406398888,Latehar,11,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5242240834067797,Latehar,12,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

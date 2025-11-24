@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Gumla,1,13.44591102069072,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Gumla,2,32.827921668078325,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Gumla,3,57.206927463741366,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Gumla,4,13.52832061871148,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Gumla,5,26.310334813486367,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Gumla,6,154.93881507404663,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Gumla,7,264.4333323769529,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Gumla,8,504.0796530736533,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Gumla,9,258.5029311137429,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Gumla,10,53.8058657241409,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Gumla,11,0.1201585039229202,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Gumla,12,0.0,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

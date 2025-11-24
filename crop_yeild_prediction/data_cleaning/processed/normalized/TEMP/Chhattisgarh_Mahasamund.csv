@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Mahasamund,1,Chhattisgarh,28.10712492499113,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mahasamund,2,Chhattisgarh,31.517694747541537,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mahasamund,3,Chhattisgarh,34.8522465924538,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mahasamund,4,Chhattisgarh,37.94716925676919,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mahasamund,5,Chhattisgarh,41.28577464271281,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mahasamund,6,Chhattisgarh,38.98899298284286,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mahasamund,7,Chhattisgarh,31.35477546321808,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mahasamund,8,Chhattisgarh,30.743036114478844,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mahasamund,9,Chhattisgarh,31.780098460634115,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mahasamund,10,Chhattisgarh,33.324191434904535,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mahasamund,11,Chhattisgarh,29.419089606524857,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mahasamund,12,Chhattisgarh,29.125089092178246,"{""type"":""MultiPoint"",""coordinates"":[]}"

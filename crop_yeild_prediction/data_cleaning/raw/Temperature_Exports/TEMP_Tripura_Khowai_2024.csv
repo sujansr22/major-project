@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Khowai,1,Tripura,24.217235099337753,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Khowai,2,Tripura,27.63004966887417,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Khowai,3,Tripura,31.047240618101533,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Khowai,4,Tripura,35.34659492273731,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Khowai,5,Tripura,32.77298013245032,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Khowai,6,Tripura,32.017660044150105,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Khowai,7,Tripura,32.121633554083886,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Khowai,8,Tripura,30.75583885209712,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Khowai,9,Tripura,32.8914348785872,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Khowai,10,Tripura,31.28528697571743,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Khowai,11,Tripura,29.6953421633554,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Khowai,12,Tripura,26.31371964679912,"{""type"":""MultiPoint"",""coordinates"":[]}"

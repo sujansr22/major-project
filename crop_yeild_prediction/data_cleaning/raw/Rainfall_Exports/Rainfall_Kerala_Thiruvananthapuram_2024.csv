@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Thiruvananthapuram,1,29.980452588082613,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Thiruvananthapuram,2,10.449808539609634,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Thiruvananthapuram,3,36.82648706864036,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Thiruvananthapuram,4,95.94633971322321,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Thiruvananthapuram,5,577.1657970158252,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Thiruvananthapuram,6,424.6030861862834,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Thiruvananthapuram,7,276.8431391841664,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Thiruvananthapuram,8,176.52341185882747,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Thiruvananthapuram,9,94.92249139194249,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Thiruvananthapuram,10,300.10647057980236,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Thiruvananthapuram,11,279.1911929231014,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Thiruvananthapuram,12,60.553447553976795,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

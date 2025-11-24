@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jind,1,Haryana,17.558834313041746,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jind,2,Haryana,24.282686061572186,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jind,3,Haryana,30.370558931951784,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jind,4,Haryana,36.41544086878549,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jind,5,Haryana,41.62395935040353,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jind,6,Haryana,41.52245093155325,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jind,7,Haryana,35.89591909933249,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jind,8,Haryana,33.75628175749727,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jind,9,Haryana,33.556281757497274,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jind,10,Haryana,33.909628375012474,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jind,11,Haryana,29.359003686360467,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jind,12,Haryana,22.61497459400219,"{""type"":""MultiPoint"",""coordinates"":[]}"

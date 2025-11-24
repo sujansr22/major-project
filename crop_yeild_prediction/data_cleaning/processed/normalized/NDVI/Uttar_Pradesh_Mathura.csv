@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,,Mathura,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.665247643343058,Mathura,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.581369167293241,Mathura,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2025113196099713,Mathura,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.209167093289577,Mathura,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.246071255076727,Mathura,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Mathura,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6547144633802909,Mathura,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.626029710365317,Mathura,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3864476150175088,Mathura,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2100256458884051,Mathura,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.440237007380916,Mathura,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

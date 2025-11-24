@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Ajmer,1,4.01037967719493,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ajmer,2,0.7600870301827912,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ajmer,3,0.2695592976201941,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ajmer,4,5.085382170734613,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ajmer,5,7.501366458540322,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ajmer,6,79.24418451957042,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ajmer,7,314.6240983626264,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ajmer,8,346.51305922198577,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ajmer,9,172.815419156047,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ajmer,10,12.79298202450258,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ajmer,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ajmer,12,0.0911325772155518,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

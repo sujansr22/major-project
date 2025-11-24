@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Datia,1,Madhya_Pradesh,21.233497493036207,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Datia,2,Madhya_Pradesh,26.961477437325904,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Datia,3,Madhya_Pradesh,33.32436545961002,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Datia,4,Madhya_Pradesh,39.69948077994429,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Datia,5,Madhya_Pradesh,43.899315877437324,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Datia,6,Madhya_Pradesh,41.57172367688023,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Datia,7,Madhya_Pradesh,34.61475431754875,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Datia,8,Madhya_Pradesh,32.10226183844012,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Datia,9,Madhya_Pradesh,33.01693816155989,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Datia,10,Madhya_Pradesh,35.2579052924791,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Datia,11,Madhya_Pradesh,30.73905515320332,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Datia,12,Madhya_Pradesh,24.88043899721448,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Panchkula,1,31.54066974560464,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Panchkula,2,56.661099090456474,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Panchkula,3,59.58913844261452,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Panchkula,4,17.326157967142308,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Panchkula,5,16.109338677747207,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Panchkula,6,65.81123923310508,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Panchkula,7,380.70328374428533,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Panchkula,8,416.9325948819864,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Panchkula,9,275.19850492133304,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Panchkula,10,17.571900825228493,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Panchkula,11,2.2604714293515276,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Panchkula,12,31.575284181019263,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"

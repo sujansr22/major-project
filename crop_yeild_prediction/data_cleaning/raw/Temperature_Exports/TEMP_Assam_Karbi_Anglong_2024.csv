@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Karbi_Anglong,1,Assam,22.57011562343488,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Karbi_Anglong,2,Assam,24.006872781909514,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Karbi_Anglong,3,Assam,28.54754939711021,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Karbi_Anglong,4,Assam,31.18683389969248,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Karbi_Anglong,5,Assam,30.402557502059874,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Karbi_Anglong,6,Assam,30.786648105165074,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Karbi_Anglong,7,Assam,32.12332286780584,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Karbi_Anglong,8,Assam,31.37697817318201,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Karbi_Anglong,9,Assam,32.1837696363274,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Karbi_Anglong,10,Assam,28.90508323056293,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Karbi_Anglong,11,Assam,27.566580142065483,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Karbi_Anglong,12,Assam,24.120699125957906,"{""type"":""MultiPoint"",""coordinates"":[]}"

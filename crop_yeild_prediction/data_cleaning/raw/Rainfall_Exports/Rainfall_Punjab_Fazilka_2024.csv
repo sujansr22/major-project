@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Fazilka,1,5.976421706430939,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Fazilka,2,15.382862606175689,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Fazilka,3,29.205359223094096,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Fazilka,4,5.623211424352416,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Fazilka,5,9.454804039390844,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Fazilka,6,35.97856122004,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Fazilka,7,140.36944982043545,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Fazilka,8,119.10938234553217,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Fazilka,9,45.27335284172481,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Fazilka,10,5.565154773032377,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Fazilka,11,0.0,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Fazilka,12,0.14816825343328013,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

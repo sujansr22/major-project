@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.684862773372755,South_Goa,1,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.615210421904843,South_Goa,2,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5724363655261896,South_Goa,3,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5123133631135977,South_Goa,4,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5916117148123577,South_Goa,5,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,South_Goa,6,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,South_Goa,7,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,South_Goa,8,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,South_Goa,9,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.38232313117809935,South_Goa,10,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7081362446786788,South_Goa,11,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6762444466622448,South_Goa,12,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"

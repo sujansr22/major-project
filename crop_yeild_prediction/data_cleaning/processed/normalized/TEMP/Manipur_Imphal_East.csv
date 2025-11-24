@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Imphal_East,1,Manipur,21.547586533902315,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Imphal_East,2,Manipur,23.69887150308202,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Imphal_East,3,Manipur,27.94250355618776,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Imphal_East,4,Manipur,31.786296823138933,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Imphal_East,5,Manipur,30.67261261261261,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Imphal_East,6,Manipur,29.959070649596956,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Imphal_East,7,Manipur,30.34764343290659,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Imphal_East,8,Manipur,29.247501185395908,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Imphal_East,9,Manipur,30.41568515884305,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Imphal_East,10,Manipur,28.5005974395448,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Imphal_East,11,Manipur,26.000673304883826,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Imphal_East,12,Manipur,23.19008060692271,"{""type"":""MultiPoint"",""coordinates"":[]}"

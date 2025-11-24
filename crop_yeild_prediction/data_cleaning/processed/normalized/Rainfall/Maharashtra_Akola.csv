@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Akola,1,6.7831817040662665,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Akola,2,7.602143758594499,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Akola,3,1.416033365654076,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Akola,4,12.31451803290222,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Akola,5,8.180859113756078,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Akola,6,175.32640681942743,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Akola,7,259.00350397759223,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Akola,8,197.03982651586324,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Akola,9,161.62359005291947,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Akola,10,60.38965054562469,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Akola,11,5.305023870619485,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Akola,12,7.114652942266274,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

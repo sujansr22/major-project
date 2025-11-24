@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3852756421683461,Ramgarh,1,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3129551134797783,Ramgarh,2,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4072508097451595,Ramgarh,3,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3641032971657985,Ramgarh,4,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3480936438725943,Ramgarh,5,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3776403603476498,Ramgarh,6,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Ramgarh,7,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Ramgarh,8,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Ramgarh,9,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Ramgarh,10,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4796925424382794,Ramgarh,11,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3897563328593623,Ramgarh,12,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

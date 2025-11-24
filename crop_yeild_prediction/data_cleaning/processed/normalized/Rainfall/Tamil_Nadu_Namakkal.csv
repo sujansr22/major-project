@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Namakkal,1,22.06345551392176,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Namakkal,2,2.4062175767690026,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Namakkal,3,0.7853025202674616,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Namakkal,4,5.490236141923749,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Namakkal,5,256.65327657487944,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Namakkal,6,77.65744847432998,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Namakkal,7,56.298591054494025,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Namakkal,8,134.07862793108785,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Namakkal,9,32.44341278818954,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Namakkal,10,303.16088134531446,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Namakkal,11,129.40165987326716,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Namakkal,12,121.31240507960742,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

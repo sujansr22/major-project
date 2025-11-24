@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Hardwar,1,Uttarakhand,18.203516388598445,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hardwar,2,Uttarakhand,22.902607173705512,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hardwar,3,Uttarakhand,29.1906259944538,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hardwar,4,Uttarakhand,35.126460426421794,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hardwar,5,Uttarakhand,39.25934672909945,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hardwar,6,Uttarakhand,38.8154998408874,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hardwar,7,Uttarakhand,33.26226758194299,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hardwar,8,Uttarakhand,32.16657726053553,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hardwar,9,Uttarakhand,32.09919989089422,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hardwar,10,Uttarakhand,32.07528981224713,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hardwar,11,Uttarakhand,27.42990635086604,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hardwar,12,Uttarakhand,21.487020957403285,"{""type"":""MultiPoint"",""coordinates"":[]}"

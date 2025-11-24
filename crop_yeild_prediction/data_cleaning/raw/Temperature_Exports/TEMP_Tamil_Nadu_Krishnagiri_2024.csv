@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Krishnagiri,1,Tamil_Nadu,30.44011936260845,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Krishnagiri,2,Tamil_Nadu,33.47748365586552,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Krishnagiri,3,Tamil_Nadu,36.35475967299868,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Krishnagiri,4,Tamil_Nadu,37.48484237253948,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Krishnagiri,5,Tamil_Nadu,35.436282198834874,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Krishnagiri,6,Tamil_Nadu,32.53549791768015,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Krishnagiri,7,Tamil_Nadu,30.70948849681422,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Krishnagiri,8,Tamil_Nadu,31.279177987921372,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Krishnagiri,9,Tamil_Nadu,32.0454966125224,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Krishnagiri,10,Tamil_Nadu,30.461452759222123,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Krishnagiri,11,Tamil_Nadu,29.262265516545853,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Krishnagiri,12,Tamil_Nadu,29.25637688209681,"{""type"":""MultiPoint"",""coordinates"":[]}"

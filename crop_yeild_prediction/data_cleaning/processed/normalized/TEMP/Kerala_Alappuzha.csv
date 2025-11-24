@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Alappuzha,1,Kerala,32.65908545127075,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Alappuzha,2,Kerala,33.42316890134079,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Alappuzha,3,Kerala,34.027866720031994,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Alappuzha,4,Kerala,34.07753151891134,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Alappuzha,5,Kerala,32.61231739043425,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Alappuzha,6,Kerala,30.55509305583349,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Alappuzha,7,Kerala,29.830073043826285,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Alappuzha,8,Kerala,30.16677506503901,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Alappuzha,9,Kerala,30.88624174504701,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Alappuzha,10,Kerala,30.930288172903733,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Alappuzha,11,Kerala,31.220692415449257,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Alappuzha,12,Kerala,31.73452571542924,"{""type"":""MultiPoint"",""coordinates"":[]}"

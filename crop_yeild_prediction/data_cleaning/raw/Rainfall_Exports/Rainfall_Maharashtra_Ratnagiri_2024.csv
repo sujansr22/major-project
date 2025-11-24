@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Ratnagiri,1,0.18709013822482073,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ratnagiri,2,0.04002964592504696,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ratnagiri,3,0.0,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ratnagiri,4,6.560367804641609,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ratnagiri,5,62.653279711123425,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ratnagiri,6,687.3523513119966,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ratnagiri,7,1389.1754430206379,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ratnagiri,8,732.5677109339191,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ratnagiri,9,360.08779850174466,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ratnagiri,10,231.79772970832968,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ratnagiri,11,15.634447808487366,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ratnagiri,12,4.226738802370701,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Chamba,1,Himachal_Pradesh,3.5538797778557067,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chamba,2,Himachal_Pradesh,1.13182192573987,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chamba,3,Himachal_Pradesh,7.218117318936902,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chamba,4,Himachal_Pradesh,12.16497394452917,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chamba,5,Himachal_Pradesh,18.85050439150894,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chamba,6,Himachal_Pradesh,21.755368894905523,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chamba,7,Himachal_Pradesh,22.32700390628187,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chamba,8,Himachal_Pradesh,20.599685214029996,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chamba,9,Himachal_Pradesh,20.922327785162665,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chamba,10,Himachal_Pradesh,17.60014760689268,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chamba,11,Himachal_Pradesh,13.205061040750923,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chamba,12,Himachal_Pradesh,3.794235991616585,"{""type"":""MultiPoint"",""coordinates"":[]}"

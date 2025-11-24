@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.38331554756580266,Hugli,1,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.49406070737570407,Hugli,2,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5328088586639725,Hugli,3,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.546083379501383,Hugli,4,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4751690980018501,Hugli,5,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5717727325368119,Hugli,6,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Hugli,7,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Hugli,8,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.46084242563550826,Hugli,9,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4770125577972995,Hugli,10,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.448482550437313,Hugli,11,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.36327777535286776,Hugli,12,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

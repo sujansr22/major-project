@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kottayam,1,36.08814906434056,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kottayam,2,2.17073340985547,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kottayam,3,35.203088095101535,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kottayam,4,70.53916097501137,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kottayam,5,659.3739330160007,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kottayam,6,675.4058476802775,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kottayam,7,725.7924791489025,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kottayam,8,509.1830381096783,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kottayam,9,135.36076177540696,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kottayam,10,366.3926629103072,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kottayam,11,224.58149342761217,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kottayam,12,70.22230281493165,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

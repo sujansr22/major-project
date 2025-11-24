@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kokrajhar,1,Assam,23.093625118934337,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kokrajhar,2,Assam,26.07991368764443,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kokrajhar,3,Assam,29.79917085768657,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kokrajhar,4,Assam,32.86959188527933,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kokrajhar,5,Assam,32.034881745276614,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kokrajhar,6,Assam,31.0133342394998,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kokrajhar,7,Assam,32.47147274704362,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kokrajhar,8,Assam,32.12991028952018,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kokrajhar,9,Assam,32.92580365638168,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kokrajhar,10,Assam,30.914666304200104,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kokrajhar,11,Assam,28.887725975261645,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kokrajhar,12,Assam,25.20668580943319,"{""type"":""MultiPoint"",""coordinates"":[]}"

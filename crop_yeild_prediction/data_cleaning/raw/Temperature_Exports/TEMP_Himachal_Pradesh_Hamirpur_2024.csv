@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Hamirpur,1,Himachal_Pradesh,16.19449218935474,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hamirpur,2,Himachal_Pradesh,19.894511181805235,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hamirpur,3,Himachal_Pradesh,25.551839893642285,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hamirpur,4,Himachal_Pradesh,30.165846825886717,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hamirpur,5,Himachal_Pradesh,35.831157115046786,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hamirpur,6,Himachal_Pradesh,36.83129481031291,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hamirpur,7,Himachal_Pradesh,32.562964721523215,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hamirpur,8,Himachal_Pradesh,30.3167655856797,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hamirpur,9,Himachal_Pradesh,30.672413465647416,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hamirpur,10,Himachal_Pradesh,29.759593561559292,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hamirpur,11,Himachal_Pradesh,25.42651346089929,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hamirpur,12,Himachal_Pradesh,19.234889131570206,"{""type"":""MultiPoint"",""coordinates"":[]}"

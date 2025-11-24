@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Firozpur,1,Punjab,15.703119766393264,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Firozpur,2,Punjab,23.57330484819855,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Firozpur,3,Punjab,29.083819298320957,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Firozpur,4,Punjab,34.00081805299093,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Firozpur,5,Punjab,40.91188860737749,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Firozpur,6,Punjab,41.620393352514256,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Firozpur,7,Punjab,37.25065057757547,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Firozpur,8,Punjab,34.44957057585777,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Firozpur,9,Punjab,34.617258556276035,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Firozpur,10,Punjab,34.68358311504272,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Firozpur,11,Punjab,29.085652939408256,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Firozpur,12,Punjab,21.193142096448657,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Belgaum,1,Karnataka,31.11821214382693,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Belgaum,2,Karnataka,33.806204986647735,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Belgaum,3,Karnataka,36.14959538559757,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Belgaum,4,Karnataka,37.528574768245846,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Belgaum,5,Karnataka,34.961156567790894,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Belgaum,6,Karnataka,29.020529235638456,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Belgaum,7,Karnataka,26.2286637834144,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Belgaum,8,Karnataka,27.44636566352267,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Belgaum,9,Karnataka,28.27057374322269,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Belgaum,10,Karnataka,29.959810100973783,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Belgaum,11,Karnataka,28.990089644568712,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Belgaum,12,Karnataka,30.25495877428811,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Coimbatore,1,32.87951560121365,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Coimbatore,2,2.914520594608509,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Coimbatore,3,9.30376658666761,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Coimbatore,4,16.212962865907883,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Coimbatore,5,212.08811821800109,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Coimbatore,6,163.9436875396819,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Coimbatore,7,169.78958407324532,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Coimbatore,8,132.07738520619574,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Coimbatore,9,29.585241002133078,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Coimbatore,10,297.8584609649589,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Coimbatore,11,131.95245965966942,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Coimbatore,12,88.95976825587752,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

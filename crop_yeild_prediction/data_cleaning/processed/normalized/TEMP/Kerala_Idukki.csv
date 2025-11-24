@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Idukki,1,Kerala,26.99464466067248,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Idukki,2,Kerala,28.51345485897278,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Idukki,3,Kerala,30.11275649710556,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Idukki,4,Kerala,30.50530237714004,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Idukki,5,Kerala,28.77306811183644,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Idukki,6,Kerala,26.64561768690725,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Idukki,7,Kerala,25.40746520507451,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Idukki,8,Kerala,26.11351644291169,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Idukki,9,Kerala,26.59282793447469,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Idukki,10,Kerala,26.270431087572355,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Idukki,11,Kerala,25.75655868949377,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Idukki,12,Kerala,26.12135607833477,"{""type"":""MultiPoint"",""coordinates"":[]}"

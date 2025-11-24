@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sangli,1,Maharashtra,31.586510944821327,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sangli,2,Maharashtra,34.47092384082801,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sangli,3,Maharashtra,37.30897615217848,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sangli,4,Maharashtra,39.614453458283805,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sangli,5,Maharashtra,37.81368836981608,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sangli,6,Maharashtra,31.127482341422468,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sangli,7,Maharashtra,27.608664941604296,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sangli,8,Maharashtra,28.78922512063783,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sangli,9,Maharashtra,29.288125043709364,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sangli,10,Maharashtra,30.75179173368769,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sangli,11,Maharashtra,29.795900412616252,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sangli,12,Maharashtra,31.45392265193371,"{""type"":""MultiPoint"",""coordinates"":[]}"

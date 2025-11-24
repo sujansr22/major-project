@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Nawada,1,Bihar,22.25094331014031,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nawada,2,Bihar,26.773956883768687,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nawada,3,Bihar,32.15195848066615,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nawada,4,Bihar,39.71006273525723,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nawada,5,Bihar,39.67260864605908,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nawada,6,Bihar,39.60355195619938,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nawada,7,Bihar,34.064617314931,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nawada,8,Bihar,32.60069807231665,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nawada,9,Bihar,32.841608303866785,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nawada,10,Bihar,32.78870080985515,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nawada,11,Bihar,29.70230181361926,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nawada,12,Bihar,26.01031595756816,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Fazilka,1,Punjab,16.56942573942753,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Fazilka,2,Punjab,23.90681524740281,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Fazilka,3,Punjab,29.844947659058853,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Fazilka,4,Punjab,34.82609896112667,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Fazilka,5,Punjab,41.64833243946525,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Fazilka,6,Punjab,41.211632203086836,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Fazilka,7,Punjab,37.907405200325755,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Fazilka,8,Punjab,34.89274973680553,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Fazilka,9,Punjab,35.56793794569256,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Fazilka,10,Punjab,35.971420058399374,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Fazilka,11,Punjab,30.27491607572055,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Fazilka,12,Punjab,22.019057267147367,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kendujhar,1,15.105931418528137,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kendujhar,2,29.578908413049614,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kendujhar,3,55.147118774170536,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kendujhar,4,18.860648459823967,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kendujhar,5,74.91402505985093,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kendujhar,6,139.4901926107688,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kendujhar,7,199.32749733070665,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kendujhar,8,367.9628807813799,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kendujhar,9,229.1345756044135,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kendujhar,10,78.18123981806879,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kendujhar,11,6.878346926989106,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kendujhar,12,7.981122453324,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

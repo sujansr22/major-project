@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5356228500646095,Garhwal,1,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.596476811455394,Garhwal,2,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5541214452638848,Garhwal,3,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4772186825984687,Garhwal,4,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4142295557017349,Garhwal,5,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4414325247114691,Garhwal,6,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.53851284676226,Garhwal,7,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.7351906961589553,Garhwal,8,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6377624372668045,Garhwal,9,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7199580864140681,Garhwal,10,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6309476568322729,Garhwal,11,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6650960122769879,Garhwal,12,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

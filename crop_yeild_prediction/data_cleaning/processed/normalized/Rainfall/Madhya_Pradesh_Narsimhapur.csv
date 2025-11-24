@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Narsimhapur,1,21.1264388208675,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Narsimhapur,2,17.70461702149307,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Narsimhapur,3,10.98993346725589,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Narsimhapur,4,10.030164678608534,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Narsimhapur,5,7.8459530959429875,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Narsimhapur,6,168.53384758197055,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Narsimhapur,7,587.1671783328536,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Narsimhapur,8,447.13255766027976,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Narsimhapur,9,265.38901706701614,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Narsimhapur,10,28.673682001551157,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Narsimhapur,11,2.6371473773461345,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Narsimhapur,12,17.307688966481496,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

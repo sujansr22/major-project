@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Chikmagalur,1,15.034298621005451,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chikmagalur,2,1.1686940620169275,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chikmagalur,3,3.9051545291339114,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chikmagalur,4,87.05171839800067,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chikmagalur,5,194.5782437658511,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chikmagalur,6,398.848445138944,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chikmagalur,7,553.5620308641676,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chikmagalur,8,527.9194847795443,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chikmagalur,9,91.06778665828566,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chikmagalur,10,307.1015586842587,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chikmagalur,11,34.18853681702132,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chikmagalur,12,56.17892058779172,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

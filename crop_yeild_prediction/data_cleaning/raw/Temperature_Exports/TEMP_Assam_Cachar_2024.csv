@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Cachar,1,Assam,24.14347305209878,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Cachar,2,Assam,26.265250011231426,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Cachar,3,Assam,29.850388606855642,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Cachar,4,Assam,33.11520583434416,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Cachar,5,Assam,32.219169774023996,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Cachar,6,Assam,31.72426434251314,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Cachar,7,Assam,33.23755334920707,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Cachar,8,Assam,31.852061338484788,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Cachar,9,Assam,33.77470686014648,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Cachar,10,Assam,31.578143672222485,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Cachar,11,Assam,29.649642841097965,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Cachar,12,Assam,26.40084010961858,"{""type"":""MultiPoint"",""coordinates"":[]}"

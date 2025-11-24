@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,,Saharsa,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4801941195883527,Saharsa,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6021808807279931,Saharsa,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4574867483321983,Saharsa,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.377595703266132,Saharsa,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Saharsa,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Saharsa,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Saharsa,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Saharsa,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5463161764702765,Saharsa,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2877811771252275,Saharsa,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.269007369932965,Saharsa,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

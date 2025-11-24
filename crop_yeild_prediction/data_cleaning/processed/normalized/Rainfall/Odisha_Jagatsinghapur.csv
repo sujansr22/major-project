@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Jagatsinghapur,1,12.91578470658988,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jagatsinghapur,2,18.36175258023721,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jagatsinghapur,3,27.460447955688863,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jagatsinghapur,4,20.787971916563627,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jagatsinghapur,5,149.8417325784346,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jagatsinghapur,6,106.26254596861924,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jagatsinghapur,7,302.4248610923697,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jagatsinghapur,8,415.58397204829424,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jagatsinghapur,9,237.82070902006697,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jagatsinghapur,10,159.2771747169651,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jagatsinghapur,11,14.320542529184277,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jagatsinghapur,12,14.89182911727326,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

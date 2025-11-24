@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Nashik,1,Maharashtra,29.8375371939523,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nashik,2,Maharashtra,32.51639479209148,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nashik,3,Maharashtra,35.26229363964536,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nashik,4,Maharashtra,38.50121814913828,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nashik,5,Maharashtra,39.1140940534989,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nashik,6,Maharashtra,33.52072061866576,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nashik,7,Maharashtra,29.320320358874447,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nashik,8,Maharashtra,29.276386182729944,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nashik,9,Maharashtra,29.21857507514313,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nashik,10,Maharashtra,32.1288930928754,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nashik,11,Maharashtra,30.385416949869363,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nashik,12,Maharashtra,30.03258076940505,"{""type"":""MultiPoint"",""coordinates"":[]}"

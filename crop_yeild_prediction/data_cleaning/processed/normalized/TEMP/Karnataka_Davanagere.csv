@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Davanagere,1,Karnataka,31.79730832197701,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Davanagere,2,Karnataka,34.19560441570556,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Davanagere,3,Karnataka,36.51534430247765,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Davanagere,4,Karnataka,36.79159479407701,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Davanagere,5,Karnataka,34.333904350768755,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Davanagere,6,Karnataka,29.212042583937727,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Davanagere,7,Karnataka,27.167308413437357,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Davanagere,8,Karnataka,28.575106322653813,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Davanagere,9,Karnataka,29.191622232181224,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Davanagere,10,Karnataka,30.0351866248388,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Davanagere,11,Karnataka,29.03984561493364,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Davanagere,12,Karnataka,29.682515525393985,"{""type"":""MultiPoint"",""coordinates"":[]}"

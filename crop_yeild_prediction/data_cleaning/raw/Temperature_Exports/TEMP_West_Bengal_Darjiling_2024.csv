@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Darjiling,1,West_Bengal,18.220662387858603,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Darjiling,2,West_Bengal,20.729443991347836,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Darjiling,3,West_Bengal,25.130940392184705,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Darjiling,4,West_Bengal,28.8021772277579,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Darjiling,5,West_Bengal,28.74207829509594,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Darjiling,6,West_Bengal,28.53465302648844,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Darjiling,7,West_Bengal,29.25600333321517,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Darjiling,8,West_Bengal,29.172818339775205,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Darjiling,9,West_Bengal,29.39829084075034,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Darjiling,10,West_Bengal,28.261707031665573,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Darjiling,11,West_Bengal,25.572454877486628,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Darjiling,12,West_Bengal,21.86623169391158,"{""type"":""MultiPoint"",""coordinates"":[]}"

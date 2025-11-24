@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5096126351769138,Rupnagar,1,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6100333178194489,Rupnagar,2,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6213389345557826,Rupnagar,3,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4427086613776255,Rupnagar,4,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3120278221967864,Rupnagar,5,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2816961902795823,Rupnagar,6,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.2990277103581469,Rupnagar,7,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.7469184380482873,Rupnagar,8,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6759936601726492,Rupnagar,9,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5022397835234852,Rupnagar,10,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3357416198971626,Rupnagar,11,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4015815615792,Rupnagar,12,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

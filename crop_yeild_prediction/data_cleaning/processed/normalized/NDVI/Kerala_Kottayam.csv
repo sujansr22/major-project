@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6963501968802213,Kottayam,1,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6696179351165426,Kottayam,2,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.563622196248936,Kottayam,3,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.567064608212694,Kottayam,4,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6591330175307013,Kottayam,5,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Kottayam,6,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kottayam,7,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kottayam,8,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Kottayam,9,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Kottayam,10,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6482565794649352,Kottayam,11,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6131019227353524,Kottayam,12,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

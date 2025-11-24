@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3875856066832574,Raigarh,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4273334929112504,Raigarh,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4044383088368937,Raigarh,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3939875585936576,Raigarh,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3614949892013945,Raigarh,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3586597366164197,Raigarh,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Raigarh,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Raigarh,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Raigarh,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6432105685611593,Raigarh,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5411630345803927,Raigarh,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.457461397750965,Raigarh,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

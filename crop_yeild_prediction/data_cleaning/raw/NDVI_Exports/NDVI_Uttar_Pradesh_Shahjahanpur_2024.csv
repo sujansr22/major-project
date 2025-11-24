@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4862513616224001,Shahjahanpur,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6146782553931348,Shahjahanpur,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5198861503179746,Shahjahanpur,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.266112309022547,Shahjahanpur,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.25151270083321525,Shahjahanpur,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.29343727401983577,Shahjahanpur,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Shahjahanpur,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Shahjahanpur,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Shahjahanpur,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.456365331076347,Shahjahanpur,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.26779649319624954,Shahjahanpur,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.40153124093237347,Shahjahanpur,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

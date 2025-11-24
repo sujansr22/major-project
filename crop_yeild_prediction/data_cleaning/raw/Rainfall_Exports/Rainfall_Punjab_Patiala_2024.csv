@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Patiala,1,17.39143488118625,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Patiala,2,36.50307010375076,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Patiala,3,28.976121828723784,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Patiala,4,8.275561527291133,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Patiala,5,10.37309860425396,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Patiala,6,30.0547839490006,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Patiala,7,198.7791161081201,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Patiala,8,335.2931138910557,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Patiala,9,151.67069122216367,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Patiala,10,10.547577485883373,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Patiala,11,0.0,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Patiala,12,23.024949656402065,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

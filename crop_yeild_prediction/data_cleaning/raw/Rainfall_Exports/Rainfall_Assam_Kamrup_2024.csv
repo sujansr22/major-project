@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kamrup,1,4.015571564127314,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kamrup,2,16.59257955286252,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kamrup,3,83.59645031570875,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kamrup,4,76.82262415974748,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kamrup,5,343.2425011513976,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kamrup,6,487.44201140381847,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kamrup,7,350.95793546797876,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kamrup,8,212.180025235055,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kamrup,9,126.41636128983748,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kamrup,10,158.78481429315124,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kamrup,11,3.0203792835308834,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kamrup,12,0.0,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

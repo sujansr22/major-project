@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Guntur,1,Andhra_Pradesh,31.262510507292063,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Guntur,2,Andhra_Pradesh,33.6995187660236,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Guntur,3,Andhra_Pradesh,36.20452023704452,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Guntur,4,Andhra_Pradesh,38.56849756230825,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Guntur,5,Andhra_Pradesh,39.38890009666709,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Guntur,6,Andhra_Pradesh,36.83630216870508,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Guntur,7,Andhra_Pradesh,32.85825137645527,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Guntur,8,Andhra_Pradesh,33.775090362711715,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Guntur,9,Andhra_Pradesh,32.937650254276456,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Guntur,10,Andhra_Pradesh,32.8873066658261,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Guntur,11,Andhra_Pradesh,31.232774345395704,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Guntur,12,Andhra_Pradesh,30.69244945992519,"{""type"":""MultiPoint"",""coordinates"":[]}"

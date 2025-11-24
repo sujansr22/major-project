@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Baran,1,Rajasthan,24.166984390567922,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Baran,2,Rajasthan,28.934849717701745,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Baran,3,Rajasthan,34.625742278312835,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Baran,4,Rajasthan,39.16599883759546,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Baran,5,Rajasthan,43.118654931916275,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Baran,6,Rajasthan,39.73296247093985,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Baran,7,Rajasthan,33.061314347392866,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Baran,8,Rajasthan,31.162653603453975,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Baran,9,Rajasthan,32.374845566257065,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Baran,10,Rajasthan,35.208854201262035,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Baran,11,Rajasthan,31.600303885752233,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Baran,12,Rajasthan,26.592368814347388,"{""type"":""MultiPoint"",""coordinates"":[]}"

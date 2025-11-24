@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Tawang,1,Arunachal_Pradesh,7.184744190839302,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tawang,2,Arunachal_Pradesh,6.399474470606423,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tawang,3,Arunachal_Pradesh,9.755373795661809,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tawang,4,Arunachal_Pradesh,12.387536709773817,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tawang,5,Arunachal_Pradesh,14.284288216806633,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tawang,6,Arunachal_Pradesh,17.294662270080895,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tawang,7,Arunachal_Pradesh,18.22639497140502,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tawang,8,Arunachal_Pradesh,17.61216188366223,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tawang,9,Arunachal_Pradesh,17.475441805348034,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tawang,10,Arunachal_Pradesh,15.799283837395029,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tawang,11,Arunachal_Pradesh,12.373259827914888,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tawang,12,Arunachal_Pradesh,9.996063681797102,"{""type"":""MultiPoint"",""coordinates"":[]}"

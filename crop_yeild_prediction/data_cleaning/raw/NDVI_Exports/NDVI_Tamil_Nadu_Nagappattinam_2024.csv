@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,,Nagappattinam,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.34789048065684375,Nagappattinam,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.34666376708892394,Nagappattinam,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.34586724213779607,Nagappattinam,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,,Nagappattinam,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Nagappattinam,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Nagappattinam,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.44588057254690744,Nagappattinam,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4215646924273042,Nagappattinam,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.37773527023348324,Nagappattinam,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.49876658819180847,Nagappattinam,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,,Nagappattinam,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

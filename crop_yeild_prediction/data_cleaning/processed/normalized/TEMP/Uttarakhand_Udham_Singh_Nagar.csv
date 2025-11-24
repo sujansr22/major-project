@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Udham_Singh_Nagar,1,Uttarakhand,18.848486526745976,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Udham_Singh_Nagar,2,Uttarakhand,23.81938200637854,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Udham_Singh_Nagar,3,Uttarakhand,30.21409201153486,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Udham_Singh_Nagar,4,Uttarakhand,36.90834176804229,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Udham_Singh_Nagar,5,Uttarakhand,39.25435326470982,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Udham_Singh_Nagar,6,Uttarakhand,38.48916601417029,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Udham_Singh_Nagar,7,Uttarakhand,33.492391574203126,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Udham_Singh_Nagar,8,Uttarakhand,32.65329526574105,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Udham_Singh_Nagar,9,Uttarakhand,32.053012623417295,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Udham_Singh_Nagar,10,Uttarakhand,32.448356664056654,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Udham_Singh_Nagar,11,Uttarakhand,27.599551209823705,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Udham_Singh_Nagar,12,Uttarakhand,21.938336229780568,"{""type"":""MultiPoint"",""coordinates"":[]}"

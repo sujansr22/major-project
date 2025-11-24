@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.31100668943927195,Daman,1,Daman_and_Diu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3090559991529114,Daman,2,Daman_and_Diu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.27358542958872456,Daman,3,Daman_and_Diu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2438728507141003,Daman,4,Daman_and_Diu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.27547472789791744,Daman,5,Daman_and_Diu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Daman,6,Daman_and_Diu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Daman,7,Daman_and_Diu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Daman,8,Daman_and_Diu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5024714559744006,Daman,9,Daman_and_Diu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5101296667072842,Daman,10,Daman_and_Diu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4539630577080118,Daman,11,Daman_and_Diu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.39900064094003385,Daman,12,Daman_and_Diu,"{""type"":""MultiPoint"",""coordinates"":[]}"

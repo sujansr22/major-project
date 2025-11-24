@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kargil,1,Jammu_and_Kashmir,-12.473643830797633,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kargil,2,Jammu_and_Kashmir,-15.605514730454663,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kargil,3,Jammu_and_Kashmir,-8.438151437868253,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kargil,4,Jammu_and_Kashmir,-3.048447102277722,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kargil,5,Jammu_and_Kashmir,4.871193034913373,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kargil,6,Jammu_and_Kashmir,10.536131210975286,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kargil,7,Jammu_and_Kashmir,16.769437340603282,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kargil,8,Jammu_and_Kashmir,15.471672148447798,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kargil,9,Jammu_and_Kashmir,13.366828599067803,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kargil,10,Jammu_and_Kashmir,9.208486148975467,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kargil,11,Jammu_and_Kashmir,1.8006307272887176,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kargil,12,Jammu_and_Kashmir,-10.500944156186792,"{""type"":""MultiPoint"",""coordinates"":[]}"

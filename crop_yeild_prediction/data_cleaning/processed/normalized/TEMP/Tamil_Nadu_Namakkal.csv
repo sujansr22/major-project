@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Namakkal,1,Tamil_Nadu,32.73018287748826,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Namakkal,2,Tamil_Nadu,35.39361097624571,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Namakkal,3,Tamil_Nadu,37.46219632806459,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Namakkal,4,Tamil_Nadu,38.3882649116182,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Namakkal,5,Tamil_Nadu,36.399189009368655,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Namakkal,6,Tamil_Nadu,34.62560644476811,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Namakkal,7,Tamil_Nadu,33.23499307690924,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Namakkal,8,Tamil_Nadu,33.70090269910629,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Namakkal,9,Tamil_Nadu,34.38206469942996,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Namakkal,10,Tamil_Nadu,32.36769524015033,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Namakkal,11,Tamil_Nadu,30.99918900936866,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Namakkal,12,Tamil_Nadu,31.480194565823297,"{""type"":""MultiPoint"",""coordinates"":[]}"

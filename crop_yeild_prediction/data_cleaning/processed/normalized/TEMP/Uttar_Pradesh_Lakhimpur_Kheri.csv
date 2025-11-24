@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Lakhimpur_Kheri,1,Uttar_Pradesh,19.939698017569093,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Lakhimpur_Kheri,2,Uttar_Pradesh,25.136110454835084,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Lakhimpur_Kheri,3,Uttar_Pradesh,31.493831482634903,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Lakhimpur_Kheri,4,Uttar_Pradesh,38.456468853139725,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Lakhimpur_Kheri,5,Uttar_Pradesh,39.84168044846318,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Lakhimpur_Kheri,6,Uttar_Pradesh,38.74124229472282,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Lakhimpur_Kheri,7,Uttar_Pradesh,33.8033871002384,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Lakhimpur_Kheri,8,Uttar_Pradesh,33.01141275943782,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Lakhimpur_Kheri,9,Uttar_Pradesh,32.843391539050806,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Lakhimpur_Kheri,10,Uttar_Pradesh,32.8652376554479,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Lakhimpur_Kheri,11,Uttar_Pradesh,28.450685510141252,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Lakhimpur_Kheri,12,Uttar_Pradesh,23.270101018779027,"{""type"":""MultiPoint"",""coordinates"":[]}"

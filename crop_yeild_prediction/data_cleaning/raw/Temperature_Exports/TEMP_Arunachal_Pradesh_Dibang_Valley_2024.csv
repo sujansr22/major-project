@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dibang_Valley,1,Arunachal_Pradesh,3.7045199015481414,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dibang_Valley,2,Arunachal_Pradesh,3.36170499395599,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dibang_Valley,3,Arunachal_Pradesh,7.527226453839771,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dibang_Valley,4,Arunachal_Pradesh,10.77108996111443,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dibang_Valley,5,Arunachal_Pradesh,14.676981052386292,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dibang_Valley,6,Arunachal_Pradesh,18.16434396982363,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dibang_Valley,7,Arunachal_Pradesh,18.55473835981534,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dibang_Valley,8,Arunachal_Pradesh,18.97472219390355,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dibang_Valley,9,Arunachal_Pradesh,19.135888324133816,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dibang_Valley,10,Arunachal_Pradesh,14.450042963459211,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dibang_Valley,11,Arunachal_Pradesh,11.96005490584449,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dibang_Valley,12,Arunachal_Pradesh,7.615779968833285,"{""type"":""MultiPoint"",""coordinates"":[]}"

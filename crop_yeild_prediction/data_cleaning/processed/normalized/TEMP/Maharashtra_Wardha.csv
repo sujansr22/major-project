@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Wardha,1,Maharashtra,30.16699451327269,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Wardha,2,Maharashtra,33.251557656899124,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Wardha,3,Maharashtra,37.34564809074843,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Wardha,4,Maharashtra,38.99758695028636,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Wardha,5,Maharashtra,41.48839367499694,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Wardha,6,Maharashtra,37.98291712543601,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Wardha,7,Maharashtra,30.929311892226973,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Wardha,8,Maharashtra,30.820333274734217,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Wardha,9,Maharashtra,31.305745797055824,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Wardha,10,Maharashtra,33.237802903431714,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Wardha,11,Maharashtra,30.006942144172317,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Wardha,12,Maharashtra,30.3532194043246,"{""type"":""MultiPoint"",""coordinates"":[]}"

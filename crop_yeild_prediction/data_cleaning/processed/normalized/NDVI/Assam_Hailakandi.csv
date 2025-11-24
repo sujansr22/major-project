@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5584231812520732,Hailakandi,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4278058816215939,Hailakandi,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5519707483368568,Hailakandi,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5850861062804324,Hailakandi,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5955531898679668,Hailakandi,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Hailakandi,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Hailakandi,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Hailakandi,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5887567488017494,Hailakandi,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6421588853964464,Hailakandi,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.691669426447455,Hailakandi,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5683739423872016,Hailakandi,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

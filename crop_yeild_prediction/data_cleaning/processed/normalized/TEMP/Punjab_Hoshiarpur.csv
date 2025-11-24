@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Hoshiarpur,1,Punjab,16.340745849783566,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hoshiarpur,2,Punjab,22.424290856046557,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hoshiarpur,3,Punjab,28.15478127130605,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hoshiarpur,4,Punjab,33.62657248410469,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hoshiarpur,5,Punjab,40.44459718720767,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hoshiarpur,6,Punjab,41.15118838097958,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hoshiarpur,7,Punjab,35.3196166103791,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hoshiarpur,8,Punjab,33.04167499088299,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hoshiarpur,9,Punjab,33.44507919897255,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hoshiarpur,10,Punjab,32.662652016045925,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hoshiarpur,11,Punjab,27.41156986792243,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hoshiarpur,12,Punjab,20.90332334427374,"{""type"":""MultiPoint"",""coordinates"":[]}"

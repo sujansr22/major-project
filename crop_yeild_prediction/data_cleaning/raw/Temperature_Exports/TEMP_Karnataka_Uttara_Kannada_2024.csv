@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Uttara_Kannada,1,Karnataka,30.78724675309415,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Uttara_Kannada,2,Karnataka,32.49206820998711,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Uttara_Kannada,3,Karnataka,33.459166231004616,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Uttara_Kannada,4,Karnataka,33.962268927801496,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Uttara_Kannada,5,Karnataka,32.92010820082352,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Uttara_Kannada,6,Karnataka,28.35354530982908,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Uttara_Kannada,7,Karnataka,26.33660383343414,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Uttara_Kannada,8,Karnataka,27.698650133048222,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Uttara_Kannada,9,Karnataka,27.971595815294954,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Uttara_Kannada,10,Karnataka,29.41175876268065,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Uttara_Kannada,11,Karnataka,30.260208295396428,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Uttara_Kannada,12,Karnataka,30.438480019267,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3243389667699747,Banka,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.41669866480403367,Banka,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4309060162443971,Banka,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.30618901727673664,Banka,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.25712475246670086,Banka,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3879153796317885,Banka,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Banka,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Banka,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.668597857176506,Banka,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6201901256916096,Banka,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4028733844762483,Banka,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.36722790193961014,Banka,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

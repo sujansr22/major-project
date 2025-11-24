@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,West_Garo_Hills,1,Meghalaya,22.50786034284868,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,West_Garo_Hills,2,Meghalaya,25.729203228553445,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,West_Garo_Hills,3,Meghalaya,29.305140878966277,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,West_Garo_Hills,4,Meghalaya,34.11645747713727,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,West_Garo_Hills,5,Meghalaya,31.92932541004852,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,West_Garo_Hills,6,Meghalaya,30.44736569291718,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,West_Garo_Hills,7,Meghalaya,31.69741567625608,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,West_Garo_Hills,8,Meghalaya,30.94012921618721,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,West_Garo_Hills,9,Meghalaya,32.13807804805806,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,West_Garo_Hills,10,Meghalaya,30.24640860453924,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,West_Garo_Hills,11,Meghalaya,28.32455477803696,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,West_Garo_Hills,12,Meghalaya,24.57329778962568,"{""type"":""MultiPoint"",""coordinates"":[]}"

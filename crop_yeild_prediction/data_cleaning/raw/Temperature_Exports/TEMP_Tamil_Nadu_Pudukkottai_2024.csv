@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Pudukkottai,1,Tamil_Nadu,31.438858876927714,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pudukkottai,2,Tamil_Nadu,33.42699376070947,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pudukkottai,3,Tamil_Nadu,35.21654393009902,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pudukkottai,4,Tamil_Nadu,36.65106800434267,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pudukkottai,5,Tamil_Nadu,36.29153575492802,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pudukkottai,6,Tamil_Nadu,35.34408052216453,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pudukkottai,7,Tamil_Nadu,35.639257825273724,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pudukkottai,8,Tamil_Nadu,34.507761834377604,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pudukkottai,9,Tamil_Nadu,35.749277314881446,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pudukkottai,10,Tamil_Nadu,32.81930125178219,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pudukkottai,11,Tamil_Nadu,30.451278596748278,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pudukkottai,12,Tamil_Nadu,30.729038207479327,"{""type"":""MultiPoint"",""coordinates"":[]}"

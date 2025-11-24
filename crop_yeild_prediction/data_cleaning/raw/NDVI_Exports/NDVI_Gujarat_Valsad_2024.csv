@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4171487160662453,Valsad,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.35123582100730855,Valsad,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.32097106179792056,Valsad,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2942985722288012,Valsad,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.30994242624353135,Valsad,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Valsad,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Valsad,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Valsad,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4535631898958338,Valsad,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.645767085900608,Valsad,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5803603714305808,Valsad,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.48334402783556507,Valsad,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

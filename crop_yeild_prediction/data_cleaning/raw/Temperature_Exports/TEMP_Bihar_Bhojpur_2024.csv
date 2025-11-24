@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bhojpur,1,Bihar,21.2560480323386,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bhojpur,2,Bihar,25.945894661752465,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bhojpur,3,Bihar,31.82248484127926,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bhojpur,4,Bihar,39.42193318273687,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bhojpur,5,Bihar,40.63783141124715,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bhojpur,6,Bihar,40.124724765188446,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bhojpur,7,Bihar,34.40431577695874,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bhojpur,8,Bihar,33.106546189513715,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bhojpur,9,Bihar,33.25210795386992,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bhojpur,10,Bihar,33.555869694447736,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bhojpur,11,Bihar,30.079926287005105,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bhojpur,12,Bihar,25.393273094756847,"{""type"":""MultiPoint"",""coordinates"":[]}"

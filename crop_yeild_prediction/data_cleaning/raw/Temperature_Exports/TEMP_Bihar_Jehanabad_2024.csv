@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jehanabad,1,Bihar,21.486418711194165,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jehanabad,2,Bihar,26.017210199529824,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jehanabad,3,Bihar,31.60586533244923,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jehanabad,4,Bihar,39.13093013442641,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jehanabad,5,Bihar,40.54032792814515,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jehanabad,6,Bihar,40.15779733558382,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jehanabad,7,Bihar,34.6080414732654,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jehanabad,8,Bihar,33.054970160950035,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jehanabad,9,Bihar,33.22054976189041,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jehanabad,10,Bihar,33.340177225872566,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jehanabad,11,Bihar,29.849864367954677,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jehanabad,12,Bihar,25.553824823678344,"{""type"":""MultiPoint"",""coordinates"":[]}"

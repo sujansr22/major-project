@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Raigarh,1,Maharashtra,30.541390843137425,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Raigarh,2,Maharashtra,31.21377329966301,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Raigarh,3,Maharashtra,32.573138349535064,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Raigarh,4,Maharashtra,35.270985532461175,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Raigarh,5,Maharashtra,35.03291048368707,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Raigarh,6,Maharashtra,32.18234504193305,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Raigarh,7,Maharashtra,29.4264131820984,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Raigarh,8,Maharashtra,29.64187393900493,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Raigarh,9,Maharashtra,29.505126559293263,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Raigarh,10,Maharashtra,31.922087278193956,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Raigarh,11,Maharashtra,31.512502217004634,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Raigarh,12,Maharashtra,31.35351215763115,"{""type"":""MultiPoint"",""coordinates"":[]}"

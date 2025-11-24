@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Balrampur,1,14.11605069063533,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Balrampur,2,34.835222973700056,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Balrampur,3,50.46117516091672,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Balrampur,4,10.121885902548565,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Balrampur,5,11.734892922746708,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Balrampur,6,131.58061623758516,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Balrampur,7,314.9070127910771,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Balrampur,8,523.5047785248731,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Balrampur,9,258.3485682470905,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Balrampur,10,49.95115412491988,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Balrampur,11,0.0995405211279663,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Balrampur,12,0.5838515491649608,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

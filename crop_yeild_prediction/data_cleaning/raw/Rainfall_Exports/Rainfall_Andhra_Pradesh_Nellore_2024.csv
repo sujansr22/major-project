@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Nellore,1,6.614281638224012,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nellore,2,0.007543575557264009,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nellore,3,0.0,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nellore,4,2.2885873473211142,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nellore,5,54.18856804689208,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nellore,6,91.5115562408596,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nellore,7,99.14501771517051,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nellore,8,106.17295490383086,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nellore,9,96.21341315796245,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nellore,10,299.9011606618274,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nellore,11,191.75818780860706,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nellore,12,97.80568869339785,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

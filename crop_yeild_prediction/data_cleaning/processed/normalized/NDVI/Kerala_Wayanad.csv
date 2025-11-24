@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6864575225421191,Wayanad,1,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6488972904484848,Wayanad,2,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5985367376456354,Wayanad,3,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.6296574546001259,Wayanad,4,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6156532705973846,Wayanad,5,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Wayanad,6,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Wayanad,7,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Wayanad,8,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Wayanad,9,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3205378094831847,Wayanad,10,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6990992715575353,Wayanad,11,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7657249816923046,Wayanad,12,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

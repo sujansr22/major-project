@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4486540406699645,Chittoor,1,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4113451714559007,Chittoor,2,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3613960105270637,Chittoor,3,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3143384812745131,Chittoor,4,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2431280928856797,Chittoor,5,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4853814358578242,Chittoor,6,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Chittoor,7,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Chittoor,8,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4889501531046815,Chittoor,9,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5418417973130337,Chittoor,10,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,,Chittoor,11,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5845122102109784,Chittoor,12,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.405036492507634,Sivaganga,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3933012559789919,Sivaganga,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3159529682834034,Sivaganga,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2917718834190567,Sivaganga,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2895256193765771,Sivaganga,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3977787220254693,Sivaganga,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Sivaganga,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.4132276173970048,Sivaganga,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4105895063896474,Sivaganga,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4716013583684563,Sivaganga,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5002714767852439,Sivaganga,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5158486756973545,Sivaganga,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

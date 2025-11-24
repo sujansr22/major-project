@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Nainital,1,Uttarakhand,16.378858546801986,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nainital,2,Uttarakhand,20.530880457547937,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nainital,3,Uttarakhand,26.652760324364955,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nainital,4,Uttarakhand,32.82474356908865,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nainital,5,Uttarakhand,35.10954567423876,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nainital,6,Uttarakhand,34.86309677246119,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nainital,7,Uttarakhand,29.84450083239353,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nainital,8,Uttarakhand,29.24198217066753,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nainital,9,Uttarakhand,28.866579399602596,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nainital,10,Uttarakhand,28.89443773159336,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nainital,11,Uttarakhand,23.87727565651683,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nainital,12,Uttarakhand,19.226837978626275,"{""type"":""MultiPoint"",""coordinates"":[]}"

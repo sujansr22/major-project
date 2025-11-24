@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Wayanad,1,52.28318204885342,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Wayanad,2,5.320957285544037,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Wayanad,3,8.5117252732818,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Wayanad,4,21.71766990803028,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Wayanad,5,276.2497083202909,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Wayanad,6,487.3698624066486,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Wayanad,7,690.5351177009061,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Wayanad,8,344.02883038429854,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Wayanad,9,90.32180921126138,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Wayanad,10,291.31407832589304,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Wayanad,11,75.30803052240174,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Wayanad,12,60.8042493876866,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

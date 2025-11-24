@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.587014558674936,Chikmagalur,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5687667961606897,Chikmagalur,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.48881185507913,Chikmagalur,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.510237845946243,Chikmagalur,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5549682882086812,Chikmagalur,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Chikmagalur,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Chikmagalur,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Chikmagalur,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Chikmagalur,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6125645430113421,Chikmagalur,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6646818039605236,Chikmagalur,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5649020504489174,Chikmagalur,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

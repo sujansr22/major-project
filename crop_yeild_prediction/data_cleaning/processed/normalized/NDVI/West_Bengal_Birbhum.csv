@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2782862965744366,Birbhum,1,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3866187542067778,Birbhum,2,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4566750073417302,Birbhum,3,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4570465271659054,Birbhum,4,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3877462685466555,Birbhum,5,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4371275943257643,Birbhum,6,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Birbhum,7,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Birbhum,8,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6758346556432503,Birbhum,9,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5270275486507736,Birbhum,10,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4907001175454277,Birbhum,11,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3211628595550385,Birbhum,12,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

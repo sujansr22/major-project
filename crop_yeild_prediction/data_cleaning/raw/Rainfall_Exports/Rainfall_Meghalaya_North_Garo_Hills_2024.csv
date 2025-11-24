@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,North_Garo_Hills,1,6.291927931452802,Meghalaya,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,North_Garo_Hills,2,12.025125815400363,Meghalaya,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,North_Garo_Hills,3,88.77486349351489,Meghalaya,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,North_Garo_Hills,4,83.44507031205177,Meghalaya,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,North_Garo_Hills,5,461.9057297883916,Meghalaya,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,North_Garo_Hills,6,730.3796819468115,Meghalaya,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,North_Garo_Hills,7,597.3484746630256,Meghalaya,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,North_Garo_Hills,8,322.7788158766483,Meghalaya,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,North_Garo_Hills,9,255.14281424586216,Meghalaya,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,North_Garo_Hills,10,219.7456466325895,Meghalaya,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,North_Garo_Hills,11,0.5521789760595113,Meghalaya,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,North_Garo_Hills,12,0.0,Meghalaya,"{""type"":""MultiPoint"",""coordinates"":[]}"

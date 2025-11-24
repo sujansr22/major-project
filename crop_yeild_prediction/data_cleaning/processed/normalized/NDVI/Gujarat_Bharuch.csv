@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4074547881644116,Bharuch,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3526562388982365,Bharuch,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2926271065389167,Bharuch,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2576314831249066,Bharuch,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2342830267347402,Bharuch,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Bharuch,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bharuch,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bharuch,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4165779506055498,Bharuch,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4691353202072976,Bharuch,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4334911651795827,Bharuch,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4069936203483304,Bharuch,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

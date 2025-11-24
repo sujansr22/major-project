@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Anuppur,1,Madhya_Pradesh,24.634195067964452,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Anuppur,2,Madhya_Pradesh,28.032387411674552,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Anuppur,3,Madhya_Pradesh,32.355645733420346,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Anuppur,4,Madhya_Pradesh,37.08454269417405,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Anuppur,5,Madhya_Pradesh,40.32462044893441,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Anuppur,6,Madhya_Pradesh,37.72803711796588,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Anuppur,7,Madhya_Pradesh,31.286151706915625,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Anuppur,8,Madhya_Pradesh,29.997008995714964,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Anuppur,9,Madhya_Pradesh,31.0404040977326,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Anuppur,10,Madhya_Pradesh,32.21582621527284,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Anuppur,11,Madhya_Pradesh,28.27070575214961,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Anuppur,12,Madhya_Pradesh,26.61890802803713,"{""type"":""MultiPoint"",""coordinates"":[]}"

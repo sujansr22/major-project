@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3378406196923119,Murshidabad,1,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4620615154010782,Murshidabad,2,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.427990139041485,Murshidabad,3,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4191995967400079,Murshidabad,4,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3876225806066121,Murshidabad,5,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5018997626423456,Murshidabad,6,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Murshidabad,7,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Murshidabad,8,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4904430005431995,Murshidabad,9,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4659919304520301,Murshidabad,10,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4295553583316454,Murshidabad,11,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.41591522814354315,Murshidabad,12,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.25771165751694985,Durg,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3159563594808462,Durg,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3192319769278247,Durg,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.31532369846462444,Durg,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.26595353447557346,Durg,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2296823310297322,Durg,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Durg,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Durg,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Durg,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.659015300355495,Durg,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.38449388241315396,Durg,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2822272122840177,Durg,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

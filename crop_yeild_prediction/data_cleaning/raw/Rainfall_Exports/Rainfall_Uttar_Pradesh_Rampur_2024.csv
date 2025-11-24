@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Rampur,1,23.997617880731013,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Rampur,2,30.173451331232005,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Rampur,3,29.383538092397835,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Rampur,4,5.967878532797981,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Rampur,5,17.843903215294553,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Rampur,6,142.47552680230274,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Rampur,7,413.8066315605829,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Rampur,8,273.0194384877148,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Rampur,9,379.7664043431319,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Rampur,10,21.223185359022718,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Rampur,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Rampur,12,11.360846416359339,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

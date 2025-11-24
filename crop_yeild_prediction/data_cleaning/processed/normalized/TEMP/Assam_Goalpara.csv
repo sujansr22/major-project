@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Goalpara,1,Assam,23.503271524743123,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Goalpara,2,Assam,25.9637474902563,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Goalpara,3,Assam,29.696462737687504,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Goalpara,4,Assam,33.69614089996457,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Goalpara,5,Assam,32.10124306129681,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Goalpara,6,Assam,30.990988543758128,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Goalpara,7,Assam,32.37044407700485,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Goalpara,8,Assam,31.900372032597147,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Goalpara,9,Assam,32.89682295972601,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Goalpara,10,Assam,30.52175504901382,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Goalpara,11,Assam,28.633146332821557,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Goalpara,12,Assam,25.04888685484824,"{""type"":""MultiPoint"",""coordinates"":[]}"

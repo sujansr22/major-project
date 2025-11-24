@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ludhiana,1,Punjab,16.680460860011134,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ludhiana,2,Punjab,23.22689002272692,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ludhiana,3,Punjab,29.307183817221283,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ludhiana,4,Punjab,34.819013861922606,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ludhiana,5,Punjab,40.93433572643399,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ludhiana,6,Punjab,41.46215740280852,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ludhiana,7,Punjab,36.05029876130703,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ludhiana,8,Punjab,33.85869869508284,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ludhiana,9,Punjab,33.877062356075335,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ludhiana,10,Punjab,34.039749552234326,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ludhiana,11,Punjab,28.919375084661574,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ludhiana,12,Punjab,22.12995891091345,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dehradun,1,Uttarakhand,15.742467198986947,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dehradun,2,Uttarakhand,18.88416229906081,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dehradun,3,Uttarakhand,24.81334200991946,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dehradun,4,Uttarakhand,29.883442963171404,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dehradun,5,Uttarakhand,34.02109113932956,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dehradun,6,Uttarakhand,33.89012100320095,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dehradun,7,Uttarakhand,28.970088641879773,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dehradun,8,Uttarakhand,27.92336170811496,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dehradun,9,Uttarakhand,27.990530796018135,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dehradun,10,Uttarakhand,27.330435470822056,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dehradun,11,Uttarakhand,22.9625171479827,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dehradun,12,Uttarakhand,17.95147384712792,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Visakhapatnam,1,1.666539061242968,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Visakhapatnam,2,7.078191000340166,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Visakhapatnam,3,10.767672355863366,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Visakhapatnam,4,16.95535458975203,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Visakhapatnam,5,113.16953390527357,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Visakhapatnam,6,189.83458209027776,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Visakhapatnam,7,300.56882524885776,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Visakhapatnam,8,433.546633749017,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Visakhapatnam,9,254.47670382942022,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Visakhapatnam,10,80.4125250606447,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Visakhapatnam,11,21.94892479312402,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Visakhapatnam,12,11.947668431452135,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

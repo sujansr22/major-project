@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3452430542755156,Kanpur_Dehat,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6526926336773808,Kanpur_Dehat,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5647169413241142,Kanpur_Dehat,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2410527993463939,Kanpur_Dehat,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2447364707556657,Kanpur_Dehat,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2054270810267075,Kanpur_Dehat,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kanpur_Dehat,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kanpur_Dehat,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Kanpur_Dehat,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5262395968729897,Kanpur_Dehat,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3241637876697227,Kanpur_Dehat,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3966187154328724,Kanpur_Dehat,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dharmapuri,1,Tamil_Nadu,31.1160540906018,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dharmapuri,2,Tamil_Nadu,34.11378634212308,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dharmapuri,3,Tamil_Nadu,36.67878972278567,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dharmapuri,4,Tamil_Nadu,37.76936849222449,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dharmapuri,5,Tamil_Nadu,36.15298850574715,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dharmapuri,6,Tamil_Nadu,33.880056795131864,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dharmapuri,7,Tamil_Nadu,32.13856930358354,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dharmapuri,8,Tamil_Nadu,32.41188370520624,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dharmapuri,9,Tamil_Nadu,33.61521974306966,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dharmapuri,10,Tamil_Nadu,31.226120351588936,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dharmapuri,11,Tamil_Nadu,29.883737660581495,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dharmapuri,12,Tamil_Nadu,29.996132521974328,"{""type"":""MultiPoint"",""coordinates"":[]}"

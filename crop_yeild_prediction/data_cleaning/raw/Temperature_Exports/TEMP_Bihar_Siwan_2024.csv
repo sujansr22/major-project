@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Siwan,1,Bihar,21.473914577296206,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Siwan,2,Bihar,25.671281340556884,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Siwan,3,Bihar,31.55811767670405,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Siwan,4,Bihar,38.97430767292427,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Siwan,5,Bihar,38.30568728738818,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Siwan,6,Bihar,38.15358699760614,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Siwan,7,Bihar,34.131636638528406,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Siwan,8,Bihar,33.19250094494139,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Siwan,9,Bihar,33.39644450044097,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Siwan,10,Bihar,33.83185838478015,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Siwan,11,Bihar,30.40270379236488,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Siwan,12,Bihar,25.21099911805468,"{""type"":""MultiPoint"",""coordinates"":[]}"

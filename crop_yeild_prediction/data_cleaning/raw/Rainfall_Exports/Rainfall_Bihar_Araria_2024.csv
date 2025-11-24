@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Araria,1,7.3701767300508125,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Araria,2,6.546849265406855,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Araria,3,64.32593860740994,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Araria,4,17.661224715321485,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Araria,5,102.5170150252317,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Araria,6,375.5922584846498,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Araria,7,395.0417207218238,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Araria,8,310.38060273205906,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Araria,9,354.1813698471711,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Araria,10,54.473249278049046,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Araria,11,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Araria,12,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

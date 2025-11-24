@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7078607464830726,Mon,1,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6936565380273064,Mon,2,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5639052758143538,Mon,3,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5686912473481733,Mon,4,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.7487847652592897,Mon,5,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Mon,6,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.6259414383922146,Mon,7,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.06579550372132281,Mon,8,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6562704590188381,Mon,9,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6989020613789384,Mon,10,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.8110656756286018,Mon,11,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7696812596400031,Mon,12,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"

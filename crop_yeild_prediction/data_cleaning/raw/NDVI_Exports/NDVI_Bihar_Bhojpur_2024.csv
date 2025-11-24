@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4486321021391411,Bhojpur,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6257659367495895,Bhojpur,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5957059807002495,Bhojpur,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.22953961549250954,Bhojpur,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.20386222131745263,Bhojpur,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1924945644635893,Bhojpur,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bhojpur,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bhojpur,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5451695361377085,Bhojpur,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5903937098783171,Bhojpur,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.38331584892372633,Bhojpur,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.284764569307276,Bhojpur,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

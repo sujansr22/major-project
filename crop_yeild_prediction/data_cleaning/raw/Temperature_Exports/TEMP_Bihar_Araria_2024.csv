@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Araria,1,Bihar,23.285741282250203,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Araria,2,Bihar,26.81553579598575,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Araria,3,Bihar,31.7034851107,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Araria,4,Bihar,36.87529589624235,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Araria,5,Bihar,35.157629647311566,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Araria,6,Bihar,33.24188498339002,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Araria,7,Bihar,33.242354438940936,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Araria,8,Bihar,33.074904020210454,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Araria,9,Bihar,33.543579797497564,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Araria,10,Bihar,32.714364146326886,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Araria,11,Bihar,30.599498716954106,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Araria,12,Bihar,26.410548825366504,"{""type"":""MultiPoint"",""coordinates"":[]}"

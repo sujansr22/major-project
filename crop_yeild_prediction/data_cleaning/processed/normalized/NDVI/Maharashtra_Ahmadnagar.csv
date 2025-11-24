@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4265372250113532,Ahmadnagar,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3549204948380465,Ahmadnagar,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.296899348217483,Ahmadnagar,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2524674450833192,Ahmadnagar,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2332536028332344,Ahmadnagar,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2008476402475162,Ahmadnagar,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Ahmadnagar,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Ahmadnagar,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4636027341249304,Ahmadnagar,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5356090639814258,Ahmadnagar,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4518373258176652,Ahmadnagar,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3492988580267028,Ahmadnagar,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

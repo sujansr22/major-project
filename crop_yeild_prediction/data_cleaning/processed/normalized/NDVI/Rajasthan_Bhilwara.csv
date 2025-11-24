@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3956965258905379,Bhilwara,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.357869845160609,Bhilwara,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2821579649746462,Bhilwara,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2083790245275786,Bhilwara,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1900306079352033,Bhilwara,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.16811395776036,Bhilwara,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3664772804233768,Bhilwara,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bhilwara,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4644759550984415,Bhilwara,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4097105828126107,Bhilwara,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3525209489984822,Bhilwara,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3704777858729766,Bhilwara,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

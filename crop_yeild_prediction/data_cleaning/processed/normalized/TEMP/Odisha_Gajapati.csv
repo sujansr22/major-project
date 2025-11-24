@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Gajapati,1,Odisha,25.85041625572894,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Gajapati,2,Odisha,28.37813424609849,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Gajapati,3,Odisha,30.32097522770781,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Gajapati,4,Odisha,33.5195799733132,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Gajapati,5,Odisha,32.695328363404286,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Gajapati,6,Odisha,32.143081742762654,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Gajapati,7,Odisha,28.866680686894465,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Gajapati,8,Odisha,29.34583889307884,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Gajapati,9,Odisha,29.816452979056645,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Gajapati,10,Odisha,30.295628589661767,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Gajapati,11,Odisha,26.80072083309158,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Gajapati,12,Odisha,26.21160874862213,"{""type"":""MultiPoint"",""coordinates"":[]}"

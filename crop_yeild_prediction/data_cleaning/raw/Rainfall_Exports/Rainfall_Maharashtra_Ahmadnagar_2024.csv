@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Ahmadnagar,1,0.7006365353827166,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ahmadnagar,2,0.4742642538631166,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ahmadnagar,3,0.1010268514040478,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ahmadnagar,4,9.163279059145053,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ahmadnagar,5,18.928817078037543,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ahmadnagar,6,172.52077571718195,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ahmadnagar,7,123.78241500911612,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ahmadnagar,8,151.6428654434405,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ahmadnagar,9,202.23835361183075,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ahmadnagar,10,103.47470760479807,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ahmadnagar,11,6.7334598286704415,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ahmadnagar,12,5.333684661950618,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

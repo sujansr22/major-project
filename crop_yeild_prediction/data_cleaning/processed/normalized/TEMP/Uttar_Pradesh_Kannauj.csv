@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kannauj,1,Uttar_Pradesh,20.08266355265632,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kannauj,2,Uttar_Pradesh,25.93568763254677,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kannauj,3,Uttar_Pradesh,32.62757241416338,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kannauj,4,Uttar_Pradesh,39.59313307025314,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kannauj,5,Uttar_Pradesh,42.35866151244262,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kannauj,6,Uttar_Pradesh,41.60476497275241,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kannauj,7,Uttar_Pradesh,35.05400660384956,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kannauj,8,Uttar_Pradesh,32.92347319535047,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kannauj,9,Uttar_Pradesh,33.36079031435398,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kannauj,10,Uttar_Pradesh,34.99221228960297,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kannauj,11,Uttar_Pradesh,30.612370137714414,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kannauj,12,Uttar_Pradesh,24.833408499100702,"{""type"":""MultiPoint"",""coordinates"":[]}"

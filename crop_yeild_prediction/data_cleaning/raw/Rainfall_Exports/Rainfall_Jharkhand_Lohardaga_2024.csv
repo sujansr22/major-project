@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Lohardaga,1,13.208041211960563,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Lohardaga,2,33.548881063173305,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Lohardaga,3,50.78610689439704,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Lohardaga,4,11.61317485993504,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Lohardaga,5,28.234345464470675,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Lohardaga,6,128.91515421282148,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Lohardaga,7,269.24936703080124,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Lohardaga,8,419.35286142206627,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Lohardaga,9,271.5913096205107,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Lohardaga,10,52.045374491315215,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Lohardaga,11,0.0015823067116777203,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Lohardaga,12,0.0,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

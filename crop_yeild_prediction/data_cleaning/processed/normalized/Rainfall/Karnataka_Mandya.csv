@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Mandya,1,11.737325970705127,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mandya,2,0.1122856254792484,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mandya,3,0.0032875665748732,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mandya,4,18.083622980483888,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mandya,5,245.61627431490376,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mandya,6,140.62087264163125,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mandya,7,95.18023140520928,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mandya,8,126.2333187243059,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mandya,9,51.25571224779821,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mandya,10,347.90606407489133,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mandya,11,32.276034694201925,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mandya,12,42.33697588363845,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

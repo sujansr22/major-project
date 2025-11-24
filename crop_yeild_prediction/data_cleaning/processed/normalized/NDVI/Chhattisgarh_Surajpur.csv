@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4338822492098977,Surajpur,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4493162639608372,Surajpur,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3726767410942909,Surajpur,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3282358101826497,Surajpur,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3313549470914644,Surajpur,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3205787874364049,Surajpur,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Surajpur,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Surajpur,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Surajpur,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6067516573704373,Surajpur,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.523053727801833,Surajpur,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4682894592789954,Surajpur,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kangra,1,25.23307855649768,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kangra,2,62.96782306906056,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kangra,3,104.28688515716304,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kangra,4,48.31654995591759,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kangra,5,27.411579493375218,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kangra,6,81.0874374728842,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kangra,7,537.9623317494716,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kangra,8,546.3905527891975,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kangra,9,235.6089238032257,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kangra,10,13.396039445605572,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kangra,11,3.95685637552723,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kangra,12,32.376531239956655,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

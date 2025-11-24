@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Shajapur,1,Madhya_Pradesh,25.89975923606253,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Shajapur,2,Madhya_Pradesh,30.18859624863756,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Shajapur,3,Madhya_Pradesh,34.847152315726085,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Shajapur,4,Madhya_Pradesh,38.44026288819116,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Shajapur,5,Madhya_Pradesh,41.98015812334272,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Shajapur,6,Madhya_Pradesh,37.55385954352458,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Shajapur,7,Madhya_Pradesh,30.60946462559581,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Shajapur,8,Madhya_Pradesh,29.4109889216053,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Shajapur,9,Madhya_Pradesh,30.639081843470887,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Shajapur,10,Madhya_Pradesh,33.4932390883506,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Shajapur,11,Madhya_Pradesh,30.134782255047078,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Shajapur,12,Madhya_Pradesh,27.004180833238422,"{""type"":""MultiPoint"",""coordinates"":[]}"

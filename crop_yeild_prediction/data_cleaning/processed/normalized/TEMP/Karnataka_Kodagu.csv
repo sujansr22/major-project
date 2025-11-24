@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kodagu,1,Karnataka,27.62306238466576,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kodagu,2,Karnataka,29.77361003631171,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kodagu,3,Karnataka,31.3702869218406,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kodagu,4,Karnataka,31.708266861122706,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kodagu,5,Karnataka,29.39012887671887,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kodagu,6,Karnataka,25.29296535508066,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kodagu,7,Karnataka,23.29247127805228,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kodagu,8,Karnataka,24.937326626584937,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kodagu,9,Karnataka,25.53011786415859,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kodagu,10,Karnataka,26.302837966545656,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kodagu,11,Karnataka,26.640765819394023,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kodagu,12,Karnataka,26.541838799928588,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Tuensang,1,Nagaland,17.22366030524359,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tuensang,2,Nagaland,17.63195109819629,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tuensang,3,Nagaland,21.70939815178408,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tuensang,4,Nagaland,24.610031676221883,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tuensang,5,Nagaland,24.81939841357104,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tuensang,6,Nagaland,25.951990889813874,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tuensang,7,Nagaland,26.20763632555826,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tuensang,8,Nagaland,25.756875834445918,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tuensang,9,Nagaland,26.59257572187753,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tuensang,10,Nagaland,23.980918348647876,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tuensang,11,Nagaland,21.885753553757958,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tuensang,12,Nagaland,19.416584203774967,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Malappuram,1,56.50042869873038,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Malappuram,2,4.581328848733191,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Malappuram,3,6.641759787293565,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Malappuram,4,10.31582137303588,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Malappuram,5,389.61328853078135,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Malappuram,6,658.2278958716548,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Malappuram,7,941.196007611987,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Malappuram,8,262.1219422534502,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Malappuram,9,102.5141125297292,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Malappuram,10,424.19000965042295,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Malappuram,11,71.3617101676239,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Malappuram,12,71.912521424666,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

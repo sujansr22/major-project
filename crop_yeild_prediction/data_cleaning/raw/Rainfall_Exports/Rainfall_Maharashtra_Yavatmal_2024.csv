@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Yavatmal,1,8.268743452515006,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Yavatmal,2,10.549092385292317,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Yavatmal,3,12.889271307699937,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Yavatmal,4,27.750869014259443,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Yavatmal,5,15.999220885057484,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Yavatmal,6,206.58734989430215,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Yavatmal,7,434.0375020896536,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Yavatmal,8,262.13096877898874,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Yavatmal,9,197.63414387037614,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Yavatmal,10,42.3755262667257,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Yavatmal,11,4.582745841437558,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Yavatmal,12,3.9353588136607383,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

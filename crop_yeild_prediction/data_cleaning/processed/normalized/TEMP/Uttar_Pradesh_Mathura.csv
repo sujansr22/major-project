@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Mathura,1,Uttar_Pradesh,19.384715217427004,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mathura,2,Uttar_Pradesh,25.161802828933308,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mathura,3,Uttar_Pradesh,31.981211085738675,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mathura,4,Uttar_Pradesh,37.716444612376975,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mathura,5,Uttar_Pradesh,41.66031607826385,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mathura,6,Uttar_Pradesh,40.84990389512246,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mathura,7,Uttar_Pradesh,35.30566936636492,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mathura,8,Uttar_Pradesh,32.80541144387311,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mathura,9,Uttar_Pradesh,33.09075257511786,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mathura,10,Uttar_Pradesh,35.34965418672273,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mathura,11,Uttar_Pradesh,30.463652642473413,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mathura,12,Uttar_Pradesh,23.61447651591068,"{""type"":""MultiPoint"",""coordinates"":[]}"

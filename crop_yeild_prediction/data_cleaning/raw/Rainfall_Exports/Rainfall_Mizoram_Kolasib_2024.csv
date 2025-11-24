@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kolasib,1,6.690787515604051,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kolasib,2,62.165323667724586,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kolasib,3,193.27384790777566,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kolasib,4,194.4081691465766,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kolasib,5,618.609830964394,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kolasib,6,576.8973907987054,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kolasib,7,507.79903900836626,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kolasib,8,781.516985807296,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kolasib,9,279.326707860431,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kolasib,10,263.07220992934947,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kolasib,11,26.897528263333207,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kolasib,12,8.20810526298115,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"

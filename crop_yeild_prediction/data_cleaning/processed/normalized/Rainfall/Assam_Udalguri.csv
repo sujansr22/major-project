@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Udalguri,1,7.332610549850496,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Udalguri,2,13.32925281078072,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Udalguri,3,118.25799006320854,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Udalguri,4,77.79579880515824,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Udalguri,5,388.9259065295202,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Udalguri,6,532.5193046795524,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Udalguri,7,220.96097179729225,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Udalguri,8,237.1719078146754,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Udalguri,9,118.13850724587796,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Udalguri,10,148.34573197483107,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Udalguri,11,6.745469279203054,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Udalguri,12,2.344112777295908,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

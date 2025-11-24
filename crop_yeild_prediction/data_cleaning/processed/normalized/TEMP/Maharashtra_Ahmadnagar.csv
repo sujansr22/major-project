@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ahmadnagar,1,Maharashtra,30.70802401906321,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ahmadnagar,2,Maharashtra,33.62457166247588,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ahmadnagar,3,Maharashtra,36.69937357464477,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ahmadnagar,4,Maharashtra,39.47099036606047,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ahmadnagar,5,Maharashtra,39.74879466113094,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ahmadnagar,6,Maharashtra,33.39243976960413,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ahmadnagar,7,Maharashtra,29.423544675749973,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ahmadnagar,8,Maharashtra,29.98888149815802,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ahmadnagar,9,Maharashtra,29.95678286357525,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ahmadnagar,10,Maharashtra,31.91791452254257,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ahmadnagar,11,Maharashtra,30.133964753523195,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ahmadnagar,12,Maharashtra,30.75648609730423,"{""type"":""MultiPoint"",""coordinates"":[]}"

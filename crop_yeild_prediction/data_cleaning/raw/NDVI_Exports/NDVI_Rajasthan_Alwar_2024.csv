@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3868054549300385,Alwar,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.527567872551436,Alwar,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.42285878444414016,Alwar,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.19016391185331183,Alwar,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.17357626866851328,Alwar,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.14715203078953,Alwar,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Alwar,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.616870468769295,Alwar,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5177546709193133,Alwar,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.37415653326338033,Alwar,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.33126767450105804,Alwar,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4688939663231302,Alwar,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

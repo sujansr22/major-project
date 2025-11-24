@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Erode,1,21.96532171821633,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Erode,2,3.007239258268948,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Erode,3,4.039992767447873,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Erode,4,8.324879078793344,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Erode,5,279.13382157893113,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Erode,6,58.99674238097749,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Erode,7,20.242403972913014,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Erode,8,120.16163082266362,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Erode,9,31.143160949586186,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Erode,10,287.67508121253013,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Erode,11,117.9884901079681,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Erode,12,81.71436179249041,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3795422840289091,Jamui,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4783008035353763,Jamui,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4018892587776347,Jamui,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2818243090988751,Jamui,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2811900811264461,Jamui,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3194898396440192,Jamui,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Jamui,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Jamui,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5906695185828422,Jamui,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.416106175752885,Jamui,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4286465333446262,Jamui,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3999811449695006,Jamui,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

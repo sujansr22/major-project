@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.48679745507653477,Lohardaga,1,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4616621232386025,Lohardaga,2,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.45087260990044914,Lohardaga,3,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4048364715622054,Lohardaga,4,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3797496247324221,Lohardaga,5,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.38811683763244054,Lohardaga,6,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Lohardaga,7,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Lohardaga,8,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Lohardaga,9,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4882189614460812,Lohardaga,10,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5230446663539501,Lohardaga,11,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4932290711616108,Lohardaga,12,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

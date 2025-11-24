@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Shimla,1,Himachal_Pradesh,10.435556969817107,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Shimla,2,Himachal_Pradesh,9.28767853603063,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Shimla,3,Himachal_Pradesh,15.428303894667653,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Shimla,4,Himachal_Pradesh,19.502608269256847,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Shimla,5,Himachal_Pradesh,24.262794604012555,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Shimla,6,Himachal_Pradesh,25.913124810900467,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Shimla,7,Himachal_Pradesh,23.46051706329748,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Shimla,8,Himachal_Pradesh,22.12475560517062,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Shimla,9,Himachal_Pradesh,22.535298229506814,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Shimla,10,Himachal_Pradesh,19.874205260357435,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Shimla,11,Himachal_Pradesh,16.156777848490854,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Shimla,12,Himachal_Pradesh,10.949130403029763,"{""type"":""MultiPoint"",""coordinates"":[]}"

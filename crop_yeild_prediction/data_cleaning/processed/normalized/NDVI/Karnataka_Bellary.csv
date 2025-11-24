@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2795650943708543,Bellary,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2585468232357998,Bellary,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2222847031501551,Bellary,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.203427649655715,Bellary,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2230907440213394,Bellary,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Bellary,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bellary,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.2935557909370194,Bellary,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Bellary,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.552672893844198,Bellary,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5148258205456698,Bellary,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3169803548975979,Bellary,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

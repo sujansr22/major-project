@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ramanagara,1,Karnataka,31.055827273200613,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ramanagara,2,Karnataka,33.801452696252824,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ramanagara,3,Karnataka,36.46626342919624,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ramanagara,4,Karnataka,37.73324539632401,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ramanagara,5,Karnataka,34.656891195306926,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ramanagara,6,Karnataka,30.891865248103848,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ramanagara,7,Karnataka,28.93592689657565,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ramanagara,8,Karnataka,30.0172900359269,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ramanagara,9,Karnataka,30.63035909540586,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ramanagara,10,Karnataka,29.90132946873321,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ramanagara,11,Karnataka,29.14881024697571,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ramanagara,12,Karnataka,29.19198847562352,"{""type"":""MultiPoint"",""coordinates"":[]}"

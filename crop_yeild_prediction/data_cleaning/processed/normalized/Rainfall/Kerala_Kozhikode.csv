@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kozhikode,1,63.90393036580621,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kozhikode,2,6.795987829792167,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kozhikode,3,3.4108147820480146,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kozhikode,4,17.636690124315212,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kozhikode,5,435.06249998886335,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kozhikode,6,746.8894375316329,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kozhikode,7,1191.9112182639644,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kozhikode,8,432.17685714354405,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kozhikode,9,137.4079303908804,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kozhikode,10,352.6377092847108,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kozhikode,11,88.36342295407245,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kozhikode,12,72.45693231774699,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

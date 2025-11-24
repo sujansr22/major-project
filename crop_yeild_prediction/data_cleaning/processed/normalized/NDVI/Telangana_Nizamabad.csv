@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.377451492121339,Nizamabad,1,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4283372772638956,Nizamabad,2,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4154818912691,Nizamabad,3,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3061072150511252,Nizamabad,4,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2364468383982571,Nizamabad,5,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2600919974981726,Nizamabad,6,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Nizamabad,7,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Nizamabad,8,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Nizamabad,9,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5389610926382568,Nizamabad,10,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3997811198520836,Nizamabad,11,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3574734029480833,Nizamabad,12,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"

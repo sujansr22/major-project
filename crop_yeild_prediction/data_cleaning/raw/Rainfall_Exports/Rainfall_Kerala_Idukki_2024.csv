@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Idukki,1,51.7327971722901,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Idukki,2,2.3997422893564475,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Idukki,3,23.53620297288499,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Idukki,4,55.715328438123976,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Idukki,5,392.52663316213807,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Idukki,6,381.2346780368121,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Idukki,7,469.9605474583542,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Idukki,8,331.2035622160755,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Idukki,9,84.66552964269252,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Idukki,10,360.51255539176947,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Idukki,11,207.79366636811235,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Idukki,12,109.04839746626243,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

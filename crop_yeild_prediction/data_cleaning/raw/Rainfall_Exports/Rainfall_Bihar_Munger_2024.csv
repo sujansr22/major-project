@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Munger,1,1.3884623032816779,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Munger,2,11.111330489124981,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Munger,3,23.82198054355691,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Munger,4,8.268451302009158,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Munger,5,73.37993469933448,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Munger,6,124.9502515292709,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Munger,7,248.47456259247988,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Munger,8,257.7795540200246,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Munger,9,283.9546645058362,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Munger,10,32.17566959119499,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Munger,11,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Munger,12,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

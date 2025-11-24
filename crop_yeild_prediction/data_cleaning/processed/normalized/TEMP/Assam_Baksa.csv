@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Baksa,1,Assam,24.046435070691995,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Baksa,2,Assam,26.269161495030552,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Baksa,3,Assam,30.268251598152187,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Baksa,4,Assam,32.50981755401054,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Baksa,5,Assam,32.66078811068079,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Baksa,6,Assam,31.626631981708726,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Baksa,7,Assam,33.007332835611955,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Baksa,8,Assam,32.758585693621384,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Baksa,9,Assam,33.79032243012456,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Baksa,10,Assam,31.001994773925617,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Baksa,11,Assam,29.3304138864262,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Baksa,12,Assam,25.55698987448089,"{""type"":""MultiPoint"",""coordinates"":[]}"

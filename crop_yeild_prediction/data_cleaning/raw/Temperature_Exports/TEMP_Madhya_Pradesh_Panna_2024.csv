@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Panna,1,Madhya_Pradesh,23.226426097321003,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Panna,2,Madhya_Pradesh,27.939982721244064,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Panna,3,Madhya_Pradesh,33.870395731507315,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Panna,4,Madhya_Pradesh,38.9100712748682,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Panna,5,Madhya_Pradesh,42.17093089297571,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Panna,6,Madhya_Pradesh,39.817225159788485,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Panna,7,Madhya_Pradesh,32.89934404722858,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Panna,8,Madhya_Pradesh,30.697325792542927,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Panna,9,Madhya_Pradesh,32.07786239390764,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Panna,10,Madhya_Pradesh,33.82837795678714,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Panna,11,Madhya_Pradesh,29.593800446367833,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Panna,12,Madhya_Pradesh,26.042040173107544,"{""type"":""MultiPoint"",""coordinates"":[]}"

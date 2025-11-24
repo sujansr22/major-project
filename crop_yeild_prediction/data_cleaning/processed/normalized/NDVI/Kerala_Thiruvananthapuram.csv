@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6526627872982264,Thiruvananthapuram,1,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.587767570408924,Thiruvananthapuram,2,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5627098537890749,Thiruvananthapuram,3,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3873080505582468,Thiruvananthapuram,4,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,,Thiruvananthapuram,5,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Thiruvananthapuram,6,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.4169672967279333,Thiruvananthapuram,7,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Thiruvananthapuram,8,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5333954875092458,Thiruvananthapuram,9,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Thiruvananthapuram,10,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,,Thiruvananthapuram,11,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7228436577853115,Thiruvananthapuram,12,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

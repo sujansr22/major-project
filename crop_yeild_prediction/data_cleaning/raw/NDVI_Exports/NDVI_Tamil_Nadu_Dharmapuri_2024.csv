@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4742678996190609,Dharmapuri,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.35128110763777637,Dharmapuri,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3145485182314883,Dharmapuri,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2802621428416426,Dharmapuri,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1988796214465741,Dharmapuri,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5310642692213011,Dharmapuri,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Dharmapuri,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Dharmapuri,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5486466040940361,Dharmapuri,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Dharmapuri,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,,Dharmapuri,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.612039948395915,Dharmapuri,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

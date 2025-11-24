@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kolar,1,Karnataka,29.539668232665644,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kolar,2,Karnataka,32.450514943302686,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kolar,3,Karnataka,35.63141842777787,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kolar,4,Karnataka,36.87149983931933,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kolar,5,Karnataka,35.101342066200445,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kolar,6,Karnataka,31.426039450931192,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kolar,7,Karnataka,29.748465882136905,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kolar,8,Karnataka,30.304292469432443,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kolar,9,Karnataka,30.67026336327607,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kolar,10,Karnataka,29.738985722374405,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kolar,11,Karnataka,28.184894486357443,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kolar,12,Karnataka,28.28519289332333,"{""type"":""MultiPoint"",""coordinates"":[]}"

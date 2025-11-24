@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Jashpur,1,13.993967628986738,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jashpur,2,31.19030554836802,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jashpur,3,58.68368462786109,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jashpur,4,14.181608158236841,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jashpur,5,20.443760843235946,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jashpur,6,183.87345967626385,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jashpur,7,279.6520914102306,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jashpur,8,552.1812189287353,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jashpur,9,270.53338625154186,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jashpur,10,43.893831988949934,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jashpur,11,0.07526218057426373,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jashpur,12,0.010676813054130468,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

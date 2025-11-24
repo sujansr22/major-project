@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Hathras,1,Uttar_Pradesh,19.39636724362045,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hathras,2,Uttar_Pradesh,25.200249709242662,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hathras,3,Uttar_Pradesh,32.03819525210373,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hathras,4,Uttar_Pradesh,38.13337894232743,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hathras,5,Uttar_Pradesh,42.067274406512965,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hathras,6,Uttar_Pradesh,41.0913662174181,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hathras,7,Uttar_Pradesh,35.323092973934465,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hathras,8,Uttar_Pradesh,32.82471095299992,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hathras,9,Uttar_Pradesh,33.10624273106657,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hathras,10,Uttar_Pradesh,35.45270575357459,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hathras,11,Uttar_Pradesh,30.435749469795446,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hathras,12,Uttar_Pradesh,23.861531093931724,"{""type"":""MultiPoint"",""coordinates"":[]}"

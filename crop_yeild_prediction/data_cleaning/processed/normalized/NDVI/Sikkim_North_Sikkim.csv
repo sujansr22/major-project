@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2530981651141362,North_Sikkim,1,Sikkim,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.1132911164860578,North_Sikkim,2,Sikkim,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.004955688092653,North_Sikkim,3,Sikkim,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.0155157077398081,North_Sikkim,4,Sikkim,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2782973090749073,North_Sikkim,5,Sikkim,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.0877486905159429,North_Sikkim,6,Sikkim,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,North_Sikkim,7,Sikkim,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.1783150709578783,North_Sikkim,8,Sikkim,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.0063462305433883,North_Sikkim,9,Sikkim,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.0431398578734944,North_Sikkim,10,Sikkim,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2891581664242594,North_Sikkim,11,Sikkim,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2060281934901357,North_Sikkim,12,Sikkim,"{""type"":""MultiPoint"",""coordinates"":[]}"

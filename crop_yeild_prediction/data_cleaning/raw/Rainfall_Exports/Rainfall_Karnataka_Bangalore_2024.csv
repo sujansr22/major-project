@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Bangalore,1,1.404395357627792,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bangalore,2,0.0,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bangalore,3,0.056408682381636016,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bangalore,4,10.265448293633133,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bangalore,5,160.74397062451868,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bangalore,6,165.06396212097127,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bangalore,7,111.64594335672057,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bangalore,8,183.50136310584725,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bangalore,9,63.713288785614544,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bangalore,10,317.015066697492,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bangalore,11,26.28682107004559,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bangalore,12,51.297204066991874,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bikaner,1,Rajasthan,20.13150234953172,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bikaner,2,Rajasthan,26.178839888008355,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bikaner,3,Rajasthan,32.5905451814133,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bikaner,4,Rajasthan,37.83743389383716,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bikaner,5,Rajasthan,44.36230761673976,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bikaner,6,Rajasthan,42.576477871831784,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bikaner,7,Rajasthan,41.393209280241,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bikaner,8,Rajasthan,35.35085651483395,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bikaner,9,Rajasthan,37.59655408834891,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bikaner,10,Rajasthan,37.884367427467396,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bikaner,11,Rajasthan,32.337591075054,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bikaner,12,Rajasthan,23.662835238064037,"{""type"":""MultiPoint"",""coordinates"":[]}"

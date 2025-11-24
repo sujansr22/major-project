@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Bharatpur,1,10.256440119747856,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bharatpur,2,8.311763531815842,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bharatpur,3,9.764464076582852,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bharatpur,4,2.6584965790324415,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bharatpur,5,6.865108290021135,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bharatpur,6,75.11051311907066,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bharatpur,7,297.7442298323712,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bharatpur,8,391.2875814410678,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bharatpur,9,278.86138839811474,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bharatpur,10,10.741193012282785,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bharatpur,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bharatpur,12,1.2925521592095828,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3903339709101541,Satara,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3234363905562012,Satara,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2665005948565144,Satara,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2648071849532403,Satara,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2774998475379799,Satara,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3313152521895981,Satara,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Satara,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Satara,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6124402637325708,Satara,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5305732515196676,Satara,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4881460726700581,Satara,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4281550611274894,Satara,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

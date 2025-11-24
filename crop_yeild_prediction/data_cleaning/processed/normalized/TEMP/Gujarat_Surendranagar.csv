@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Surendranagar,1,Gujarat,29.57998810567177,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Surendranagar,2,Gujarat,32.99932264930516,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Surendranagar,3,Gujarat,36.83801489921127,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Surendranagar,4,Gujarat,40.76300863903848,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Surendranagar,5,Gujarat,43.210172154751504,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Surendranagar,6,Gujarat,39.8179078502567,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Surendranagar,7,Gujarat,33.854327657443385,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Surendranagar,8,Gujarat,32.451908726680884,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Surendranagar,9,Gujarat,33.43561287091528,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Surendranagar,10,Gujarat,36.31861900588462,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Surendranagar,11,Gujarat,34.11426881181923,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Surendranagar,12,Gujarat,28.94883936396648,"{""type"":""MultiPoint"",""coordinates"":[]}"

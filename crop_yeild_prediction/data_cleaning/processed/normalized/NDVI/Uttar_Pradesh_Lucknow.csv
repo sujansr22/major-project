@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3519880596160781,Lucknow,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5520861192605562,Lucknow,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5006356662733495,Lucknow,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3447648309784664,Lucknow,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3016485919573022,Lucknow,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2963894957157271,Lucknow,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Lucknow,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5729415812309955,Lucknow,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.676500343132905,Lucknow,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5047298540995125,Lucknow,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3426034544076169,Lucknow,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3691595533012263,Lucknow,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

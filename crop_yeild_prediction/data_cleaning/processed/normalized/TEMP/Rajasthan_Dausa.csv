@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dausa,1,Rajasthan,20.3465334078837,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dausa,2,Rajasthan,25.813363153480577,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dausa,3,Rajasthan,32.39839250768803,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dausa,4,Rajasthan,37.93561333209085,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dausa,5,Rajasthan,42.30889323766038,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dausa,6,Rajasthan,40.62023887180443,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dausa,7,Rajasthan,34.90764141272949,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dausa,8,Rajasthan,31.652983567856392,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dausa,9,Rajasthan,32.71047277358436,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dausa,10,Rajasthan,35.483021153666975,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dausa,11,Rajasthan,30.813852390271197,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dausa,12,Rajasthan,23.666278383499527,"{""type"":""MultiPoint"",""coordinates"":[]}"

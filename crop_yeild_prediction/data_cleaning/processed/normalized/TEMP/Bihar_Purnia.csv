@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Purnia,1,Bihar,23.345661221517016,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Purnia,2,Bihar,26.900424860403028,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Purnia,3,Bihar,31.71337876738461,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Purnia,4,Bihar,37.721199667048175,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Purnia,5,Bihar,35.52340894114382,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Purnia,6,Bihar,33.60722782922346,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Purnia,7,Bihar,33.49813755072315,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Purnia,8,Bihar,32.994183747788995,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Purnia,9,Bihar,33.59109874102591,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Purnia,10,Bihar,32.85216071862102,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Purnia,11,Bihar,30.74598723684668,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Purnia,12,Bihar,26.52446849096521,"{""type"":""MultiPoint"",""coordinates"":[]}"

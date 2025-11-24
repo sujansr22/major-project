@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kohima,1,9.377758037843826,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kohima,2,29.78528208827076,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kohima,3,65.68819543202503,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kohima,4,78.46669541130593,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kohima,5,265.13555593734384,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kohima,6,343.4560245080631,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kohima,7,356.14649145844953,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kohima,8,390.7596446591948,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kohima,9,295.734687174183,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kohima,10,212.7049462703349,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kohima,11,40.70638045964422,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kohima,12,1.72172677623417,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"

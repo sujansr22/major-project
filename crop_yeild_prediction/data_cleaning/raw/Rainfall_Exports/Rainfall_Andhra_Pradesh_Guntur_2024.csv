@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Guntur,1,0.08296063724825231,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Guntur,2,0.8977829168928954,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Guntur,3,0.12398108851187621,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Guntur,4,4.4213747263937755,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Guntur,5,125.22237531211752,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Guntur,6,166.0480646916426,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Guntur,7,181.74146557944792,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Guntur,8,208.4093426106591,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Guntur,9,218.4548733434984,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Guntur,10,166.96096573809876,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Guntur,11,22.70767432283312,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Guntur,12,12.386100788444967,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3039192770018505,Mahasamund,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.361853495481487,Mahasamund,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.391939079573737,Mahasamund,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4237029404831485,Mahasamund,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3428878829629956,Mahasamund,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2075413114774539,Mahasamund,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Mahasamund,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Mahasamund,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Mahasamund,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7165701846895367,Mahasamund,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4868762020857995,Mahasamund,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3742520336843276,Mahasamund,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Sultanpur,1,9.198642109739941,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sultanpur,2,14.779561819216134,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sultanpur,3,21.13770324035909,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sultanpur,4,3.0335658190282917,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sultanpur,5,13.79516845669109,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sultanpur,6,111.23913443588759,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sultanpur,7,319.6250953502751,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sultanpur,8,275.92995908217364,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sultanpur,9,239.01317193727792,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sultanpur,10,28.47735304271303,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sultanpur,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sultanpur,12,3.033507014846898,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

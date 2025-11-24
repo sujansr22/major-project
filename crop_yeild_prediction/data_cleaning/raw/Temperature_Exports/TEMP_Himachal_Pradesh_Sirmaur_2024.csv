@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sirmaur,1,Himachal_Pradesh,14.606292969722514,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sirmaur,2,Himachal_Pradesh,18.06226324760136,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sirmaur,3,Himachal_Pradesh,23.51826033667198,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sirmaur,4,Himachal_Pradesh,28.35101595265911,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sirmaur,5,Himachal_Pradesh,33.166721565773614,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sirmaur,6,Himachal_Pradesh,33.45317233851046,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sirmaur,7,Himachal_Pradesh,28.611457954306076,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sirmaur,8,Himachal_Pradesh,27.33366911159202,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sirmaur,9,Himachal_Pradesh,27.614022253289182,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sirmaur,10,Himachal_Pradesh,26.89925311680105,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sirmaur,11,Himachal_Pradesh,22.396809468180884,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sirmaur,12,Himachal_Pradesh,17.401815500699012,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Vellore,1,30.952989784457728,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Vellore,2,1.3092236859239088,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Vellore,3,0.9819663553399702,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Vellore,4,3.2330428916697165,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Vellore,5,106.79679684305827,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Vellore,6,281.8733159346269,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Vellore,7,139.24419821069898,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Vellore,8,137.3574425749052,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Vellore,9,83.1294005179038,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Vellore,10,322.6690301325683,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Vellore,11,129.4196242555591,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Vellore,12,178.4836566952824,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

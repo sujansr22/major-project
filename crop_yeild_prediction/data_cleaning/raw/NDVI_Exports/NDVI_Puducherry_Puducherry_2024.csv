@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,,Puducherry,1,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3856851401147926,Puducherry,2,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3920100183862446,Puducherry,3,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.42591474755505787,Puducherry,4,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,,Puducherry,5,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Puducherry,6,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Puducherry,7,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.548998069574689,Puducherry,8,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5299962579995718,Puducherry,9,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5700042517425168,Puducherry,10,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,,Puducherry,11,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,,Puducherry,12,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"

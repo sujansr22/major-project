@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kancheepuram,1,75.63718996989607,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kancheepuram,2,0.0,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kancheepuram,3,0.0687267166304741,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kancheepuram,4,2.0012268414861007,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kancheepuram,5,45.77086965839783,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kancheepuram,6,124.77234793969332,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kancheepuram,7,105.31325353717553,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kancheepuram,8,94.19882927559998,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kancheepuram,9,99.7590327803549,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kancheepuram,10,291.2654192455521,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kancheepuram,11,363.06948430377946,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kancheepuram,12,340.54666154505617,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

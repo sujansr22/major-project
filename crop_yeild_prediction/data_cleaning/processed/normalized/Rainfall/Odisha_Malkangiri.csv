@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Malkangiri,1,2.258393800881189,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Malkangiri,2,7.487883182062197,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Malkangiri,3,10.672521036980095,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Malkangiri,4,14.86350379183646,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Malkangiri,5,104.55843890048143,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Malkangiri,6,186.71485057100492,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Malkangiri,7,329.3224559974076,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Malkangiri,8,572.4678503925106,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Malkangiri,9,233.2813602750942,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Malkangiri,10,97.95762123576314,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Malkangiri,11,17.1029759549759,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Malkangiri,12,27.684126889667237,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

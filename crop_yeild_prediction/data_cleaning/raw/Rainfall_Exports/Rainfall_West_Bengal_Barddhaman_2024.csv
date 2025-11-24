@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Barddhaman,1,9.264195334093722,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Barddhaman,2,18.164002555801133,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Barddhaman,3,33.37104590677627,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Barddhaman,4,10.15317415726398,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Barddhaman,5,116.18494431852787,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Barddhaman,6,127.93493205713149,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Barddhaman,7,246.4530384060056,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Barddhaman,8,417.86719650872726,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Barddhaman,9,309.8093453892683,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Barddhaman,10,259.3749417721033,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Barddhaman,11,5.442109215268802,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Barddhaman,12,1.6804658313068215,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

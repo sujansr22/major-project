@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4155550172982312,Osmanabad,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.27961067644860516,Osmanabad,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.20885532667679196,Osmanabad,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.1989392567998283,Osmanabad,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.18003494293884123,Osmanabad,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.17286565857701178,Osmanabad,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Osmanabad,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Osmanabad,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Osmanabad,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4598229531522871,Osmanabad,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.42969893079025856,Osmanabad,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4269112644629469,Osmanabad,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

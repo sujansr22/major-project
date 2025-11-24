@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Mokokchung,1,13.195023354575746,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mokokchung,2,46.13960596558187,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mokokchung,3,129.11975147052686,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mokokchung,4,191.92139654867177,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mokokchung,5,316.3895668665177,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mokokchung,6,430.81971455515645,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mokokchung,7,418.71506051656496,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mokokchung,8,430.6900390130257,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mokokchung,9,284.8336431784466,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mokokchung,10,183.3136157615168,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mokokchung,11,21.203346195480453,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mokokchung,12,4.426407692046392,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"

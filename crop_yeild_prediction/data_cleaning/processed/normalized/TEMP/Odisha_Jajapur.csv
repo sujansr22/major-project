@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jajapur,1,Odisha,26.9090162123069,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jajapur,2,Odisha,30.675581091668853,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jajapur,3,Odisha,34.100152680957066,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jajapur,4,Odisha,38.51759045342229,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jajapur,5,Odisha,37.1375735781586,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jajapur,6,Odisha,36.58650179801915,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jajapur,7,Odisha,32.40002410751954,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jajapur,8,Odisha,31.99537738312876,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jajapur,9,Odisha,32.83816421238725,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jajapur,10,Odisha,32.58162002531289,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jajapur,11,Odisha,29.6779376017036,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jajapur,12,Odisha,28.14902464993873,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4500519926651901,Perambalur,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4346307925699754,Perambalur,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.329576475199644,Perambalur,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2983053863758523,Perambalur,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,,Perambalur,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4467530930792533,Perambalur,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Perambalur,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.3835938253637527,Perambalur,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.397041188499186,Perambalur,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.657959226129016,Perambalur,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6633497397105764,Perambalur,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,,Perambalur,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

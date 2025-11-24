@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Giridih,1,7.235696475129466,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Giridih,2,22.239160970987175,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Giridih,3,23.066955923721924,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Giridih,4,8.541740123294673,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Giridih,5,83.582612854243,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Giridih,6,137.15651593964557,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Giridih,7,295.93663256059585,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Giridih,8,319.24594462549646,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Giridih,9,308.37910332995085,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Giridih,10,71.32371372536724,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Giridih,11,0.0,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Giridih,12,0.029416698128303012,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

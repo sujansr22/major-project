@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4252440192649,Nawada,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5964586573167576,Nawada,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.518414019976943,Nawada,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3031692026729182,Nawada,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2548073428136034,Nawada,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3541004610151371,Nawada,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Nawada,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Nawada,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6811383083814895,Nawada,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5505187111057129,Nawada,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4353054332423615,Nawada,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3483561236587202,Nawada,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dharwad,1,Karnataka,31.262220213802532,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dharwad,2,Karnataka,33.979214268566494,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dharwad,3,Karnataka,36.51727507661023,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dharwad,4,Karnataka,37.134263482693854,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dharwad,5,Karnataka,34.460286952960615,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dharwad,6,Karnataka,28.90961687825682,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dharwad,7,Karnataka,26.655043565447023,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dharwad,8,Karnataka,27.988153305184085,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dharwad,9,Karnataka,28.733743804103767,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dharwad,10,Karnataka,30.35839464505105,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dharwad,11,Karnataka,29.451150212531594,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dharwad,12,Karnataka,30.060501602813027,"{""type"":""MultiPoint"",""coordinates"":[]}"

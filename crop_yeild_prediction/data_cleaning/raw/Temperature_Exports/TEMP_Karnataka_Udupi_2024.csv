@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Udupi,1,Karnataka,31.884754731075695,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Udupi,2,Karnataka,32.892715077191234,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Udupi,3,Karnataka,33.504313994023924,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Udupi,4,Karnataka,33.900502676792854,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Udupi,5,Karnataka,33.075526020916335,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Udupi,6,Karnataka,29.659099539342627,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Udupi,7,Karnataka,27.95887699203188,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Udupi,8,Karnataka,29.146215139442226,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Udupi,9,Karnataka,29.477391994521906,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Udupi,10,Karnataka,30.423535545318735,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Udupi,11,Karnataka,32.11561877490041,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Udupi,12,Karnataka,32.07367094123505,"{""type"":""MultiPoint"",""coordinates"":[]}"

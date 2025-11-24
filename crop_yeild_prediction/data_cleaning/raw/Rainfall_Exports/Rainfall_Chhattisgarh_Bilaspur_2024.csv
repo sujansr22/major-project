@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Bilaspur,1,13.684367473117591,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bilaspur,2,18.223419331053492,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bilaspur,3,52.43801509202938,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bilaspur,4,23.38439717079668,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bilaspur,5,20.71068558255881,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bilaspur,6,280.55503425766534,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bilaspur,7,303.5601255710521,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bilaspur,8,479.02301006868566,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bilaspur,9,308.23842532650315,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bilaspur,10,27.49505847099926,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bilaspur,11,0.15020511389355745,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bilaspur,12,6.525528202818139,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

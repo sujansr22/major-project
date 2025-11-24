@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Hassan,1,Karnataka,29.73696231987828,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hassan,2,Karnataka,31.92425937527971,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hassan,3,Karnataka,34.261368477579886,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hassan,4,Karnataka,34.804975387093904,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hassan,5,Karnataka,31.958012172200846,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hassan,6,Karnataka,27.424155553566617,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hassan,7,Karnataka,25.128979683164758,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hassan,8,Karnataka,26.817223664190458,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hassan,9,Karnataka,27.635646648169693,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hassan,10,Karnataka,28.084941376532708,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hassan,11,Karnataka,27.756361764969114,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hassan,12,Karnataka,28.220197798263673,"{""type"":""MultiPoint"",""coordinates"":[]}"

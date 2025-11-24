@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Ballia,1,6.975076978862566,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ballia,2,15.525791933243362,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ballia,3,27.778448026024048,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ballia,4,6.436261651132513,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ballia,5,15.566619818589418,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ballia,6,83.93414805088452,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ballia,7,265.7762647549477,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ballia,8,203.0613343238922,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ballia,9,180.10532883894246,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ballia,10,35.01846981087723,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ballia,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ballia,12,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Chandel,1,Manipur,19.78757534026075,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chandel,2,Manipur,22.485305742850493,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chandel,3,Manipur,26.77153792499061,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chandel,4,Manipur,31.57578380698585,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chandel,5,Manipur,29.281186843846694,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chandel,6,Manipur,28.401103500080474,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chandel,7,Manipur,27.724350329976915,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chandel,8,Manipur,27.08150340707885,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chandel,9,Manipur,28.1870906587019,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chandel,10,Manipur,26.60404914778315,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chandel,11,Manipur,24.061656502065706,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chandel,12,Manipur,21.41885071450288,"{""type"":""MultiPoint"",""coordinates"":[]}"

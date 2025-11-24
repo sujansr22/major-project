@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Ludhiana,1,18.72540489430797,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ludhiana,2,39.29966556293825,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ludhiana,3,40.49367005851547,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ludhiana,4,10.117181212202562,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ludhiana,5,13.198680017021644,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ludhiana,6,27.959288965640887,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ludhiana,7,222.89170284178664,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ludhiana,8,298.1201335968716,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ludhiana,9,83.52724873608929,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ludhiana,10,9.347739525580856,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ludhiana,11,2.9572450341723124,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ludhiana,12,20.656918304518847,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

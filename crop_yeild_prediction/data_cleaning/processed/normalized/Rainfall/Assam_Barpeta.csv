@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Barpeta,1,6.379372835786375,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Barpeta,2,15.212047775253822,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Barpeta,3,75.92448878791761,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Barpeta,4,78.21219574371989,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Barpeta,5,394.9690932227323,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Barpeta,6,580.285701872767,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Barpeta,7,369.3696679564008,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Barpeta,8,170.7065170951366,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Barpeta,9,151.77485988218277,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Barpeta,10,161.11294386199563,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Barpeta,11,5.645591061394656,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Barpeta,12,0.0,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

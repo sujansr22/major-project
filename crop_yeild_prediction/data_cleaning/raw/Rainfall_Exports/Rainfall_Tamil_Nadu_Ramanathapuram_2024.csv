@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Ramanathapuram,1,34.57761051679504,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ramanathapuram,2,3.3643455625949867,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ramanathapuram,3,6.5289761301851685,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ramanathapuram,4,21.04594576241127,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ramanathapuram,5,104.33708762813549,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ramanathapuram,6,38.77925577372136,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ramanathapuram,7,0.737553404760455,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ramanathapuram,8,19.589605182738314,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ramanathapuram,9,12.19837012216061,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ramanathapuram,10,231.95930818069155,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ramanathapuram,11,349.3605488203775,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ramanathapuram,12,81.69045324940666,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

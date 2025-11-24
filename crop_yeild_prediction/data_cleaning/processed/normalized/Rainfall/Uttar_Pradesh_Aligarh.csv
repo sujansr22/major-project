@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Aligarh,1,17.464741572679767,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Aligarh,2,17.661116313555034,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Aligarh,3,18.341917676908512,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Aligarh,4,10.870413332831866,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Aligarh,5,4.560089377849326,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Aligarh,6,73.07719741403211,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Aligarh,7,289.149469896174,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Aligarh,8,283.04418520445233,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Aligarh,9,423.93763414124834,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Aligarh,10,13.754783548300226,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Aligarh,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Aligarh,12,7.162462955863242,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

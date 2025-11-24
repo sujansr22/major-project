@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jharsuguda,1,Odisha,27.894773585938776,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jharsuguda,2,Odisha,31.3398428516673,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jharsuguda,3,Odisha,35.39570716749712,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jharsuguda,4,Odisha,39.375078026611206,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jharsuguda,5,Odisha,41.99807534359088,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jharsuguda,6,Odisha,39.23198543503258,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jharsuguda,7,Odisha,32.056307835514446,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jharsuguda,8,Odisha,31.178746646224617,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jharsuguda,9,Odisha,32.2933581558342,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jharsuguda,10,Odisha,33.54458194163062,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jharsuguda,11,Odisha,30.156825275146478,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jharsuguda,12,Odisha,29.079962218693534,"{""type"":""MultiPoint"",""coordinates"":[]}"

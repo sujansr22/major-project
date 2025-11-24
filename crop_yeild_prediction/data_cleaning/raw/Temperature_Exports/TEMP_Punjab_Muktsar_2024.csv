@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Muktsar,1,Punjab,16.494090975269863,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Muktsar,2,Punjab,24.01658520351919,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Muktsar,3,Punjab,29.88404292934544,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Muktsar,4,Punjab,35.05529649119156,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Muktsar,5,Punjab,41.784762578256604,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Muktsar,6,Punjab,41.68034276919235,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Muktsar,7,Punjab,37.51836144678549,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Muktsar,8,Punjab,34.58616859751657,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Muktsar,9,Punjab,34.97464381538719,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Muktsar,10,Punjab,35.6320410158281,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Muktsar,11,Punjab,30.08079410969445,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Muktsar,12,Punjab,22.013856361405182,"{""type"":""MultiPoint"",""coordinates"":[]}"

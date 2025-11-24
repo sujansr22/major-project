@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Thane,1,Maharashtra,30.806996199835744,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Thane,2,Maharashtra,32.184355294477925,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Thane,3,Maharashtra,34.150148248166026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Thane,4,Maharashtra,37.896574284163194,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Thane,5,Maharashtra,37.68363702167346,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Thane,6,Maharashtra,33.66155291693925,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Thane,7,Maharashtra,30.393570344798782,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Thane,8,Maharashtra,30.566605882598605,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Thane,9,Maharashtra,30.13211765197177,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Thane,10,Maharashtra,33.134982391180266,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Thane,11,Maharashtra,32.06976015813137,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Thane,12,Maharashtra,31.712601790114,"{""type"":""MultiPoint"",""coordinates"":[]}"

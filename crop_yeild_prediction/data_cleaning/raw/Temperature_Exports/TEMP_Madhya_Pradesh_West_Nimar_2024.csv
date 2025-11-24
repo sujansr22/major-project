@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,West_Nimar,1,Madhya_Pradesh,30.14293286855318,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,West_Nimar,2,Madhya_Pradesh,33.88843691257287,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,West_Nimar,3,Madhya_Pradesh,37.38316852362676,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,West_Nimar,4,Madhya_Pradesh,40.42331559198256,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,West_Nimar,5,Madhya_Pradesh,42.470021678538274,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,West_Nimar,6,Madhya_Pradesh,37.775338322037946,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,West_Nimar,7,Madhya_Pradesh,31.069009773347677,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,West_Nimar,8,Madhya_Pradesh,30.71199233688883,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,West_Nimar,9,Madhya_Pradesh,30.850668721686464,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,West_Nimar,10,Madhya_Pradesh,34.34604852823612,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,West_Nimar,11,Madhya_Pradesh,31.50387404841303,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,West_Nimar,12,Madhya_Pradesh,30.598736739000532,"{""type"":""MultiPoint"",""coordinates"":[]}"

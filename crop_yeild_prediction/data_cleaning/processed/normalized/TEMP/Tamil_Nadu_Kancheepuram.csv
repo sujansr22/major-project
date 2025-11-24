@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kancheepuram,1,Tamil_Nadu,31.171150595542294,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kancheepuram,2,Tamil_Nadu,33.17345283488608,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kancheepuram,3,Tamil_Nadu,35.055665186000525,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kancheepuram,4,Tamil_Nadu,36.607316849456886,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kancheepuram,5,Tamil_Nadu,38.03584784517213,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kancheepuram,6,Tamil_Nadu,36.62445326729304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kancheepuram,7,Tamil_Nadu,34.98758599001533,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kancheepuram,8,Tamil_Nadu,35.12612655109611,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kancheepuram,9,Tamil_Nadu,35.567629754838364,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kancheepuram,10,Tamil_Nadu,33.480592790597115,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kancheepuram,11,Tamil_Nadu,30.628486444697792,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kancheepuram,12,Tamil_Nadu,30.49728500858263,"{""type"":""MultiPoint"",""coordinates"":[]}"

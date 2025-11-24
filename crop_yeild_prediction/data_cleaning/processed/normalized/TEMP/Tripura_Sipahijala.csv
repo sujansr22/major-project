@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sipahijala,1,Tripura,23.59296752519597,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sipahijala,2,Tripura,27.696091825307956,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sipahijala,3,Tripura,30.97503919372901,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sipahijala,4,Tripura,35.04530235162376,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sipahijala,5,Tripura,33.174798432250846,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sipahijala,6,Tripura,32.23558230683092,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sipahijala,7,Tripura,31.91086226203809,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sipahijala,8,Tripura,30.725582306830923,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sipahijala,9,Tripura,32.67089585666294,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sipahijala,10,Tripura,31.39236842105264,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sipahijala,11,Tripura,29.70723964165735,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sipahijala,12,Tripura,25.912469204927213,"{""type"":""MultiPoint"",""coordinates"":[]}"

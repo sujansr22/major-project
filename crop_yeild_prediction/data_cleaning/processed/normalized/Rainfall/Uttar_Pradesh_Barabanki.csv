@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Barabanki,1,18.575029816406275,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Barabanki,2,16.66459970073988,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Barabanki,3,26.97340035724901,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Barabanki,4,4.128618002574038,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Barabanki,5,8.746841808494473,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Barabanki,6,122.25622497251484,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Barabanki,7,341.94689002501497,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Barabanki,8,297.7509577714952,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Barabanki,9,276.43988355388274,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Barabanki,10,22.117055187294422,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Barabanki,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Barabanki,12,7.206961413017534,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

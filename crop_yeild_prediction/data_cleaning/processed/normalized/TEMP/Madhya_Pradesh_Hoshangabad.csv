@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Hoshangabad,1,Madhya_Pradesh,26.126686839684677,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hoshangabad,2,Madhya_Pradesh,29.872923740834004,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hoshangabad,3,Madhya_Pradesh,34.413843733613014,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hoshangabad,4,Madhya_Pradesh,37.53025007092074,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hoshangabad,5,Madhya_Pradesh,41.043095755929386,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hoshangabad,6,Madhya_Pradesh,37.61273393107361,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hoshangabad,7,Madhya_Pradesh,30.0561778434929,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hoshangabad,8,Madhya_Pradesh,29.594530934348864,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hoshangabad,9,Madhya_Pradesh,30.49819646341777,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hoshangabad,10,Madhya_Pradesh,32.83335768996016,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hoshangabad,11,Madhya_Pradesh,29.245911095446445,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hoshangabad,12,Madhya_Pradesh,27.52651491055385,"{""type"":""MultiPoint"",""coordinates"":[]}"

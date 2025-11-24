@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Cuddalore,1,Tamil_Nadu,30.866701377763537,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Cuddalore,2,Tamil_Nadu,32.759500160205064,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Cuddalore,3,Tamil_Nadu,34.774296699775704,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Cuddalore,4,Tamil_Nadu,36.035224287087466,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Cuddalore,5,Tamil_Nadu,36.61746555591157,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Cuddalore,6,Tamil_Nadu,36.433292214033976,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Cuddalore,7,Tamil_Nadu,35.59603973085548,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Cuddalore,8,Tamil_Nadu,34.63300064082026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Cuddalore,9,Tamil_Nadu,35.73755687279718,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Cuddalore,10,Tamil_Nadu,32.998941044537,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Cuddalore,11,Tamil_Nadu,30.421116629285496,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Cuddalore,12,Tamil_Nadu,30.188857737904506,"{""type"":""MultiPoint"",""coordinates"":[]}"

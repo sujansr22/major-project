@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Hisar,1,Haryana,18.243476098225035,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hisar,2,Haryana,24.901706895648978,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hisar,3,Haryana,31.054101000052356,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hisar,4,Haryana,37.126627048536555,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hisar,5,Haryana,42.27217131787005,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hisar,6,Haryana,41.8990130373318,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hisar,7,Haryana,36.5830894287659,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hisar,8,Haryana,34.00526074663594,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hisar,9,Haryana,34.08548876904548,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hisar,10,Haryana,35.28328446515523,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hisar,11,Haryana,30.413262474475108,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hisar,12,Haryana,23.226358709880095,"{""type"":""MultiPoint"",""coordinates"":[]}"

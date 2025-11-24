@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Nalbari,1,5.932321774538146,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nalbari,2,15.77769519971764,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nalbari,3,77.40571144100902,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nalbari,4,74.99471723481828,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nalbari,5,369.5217622000916,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nalbari,6,545.4804793436125,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nalbari,7,248.8213395709674,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nalbari,8,141.78570827307234,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nalbari,9,121.3317561170523,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nalbari,10,136.67401645172902,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nalbari,11,4.892213406305107,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nalbari,12,0.0,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

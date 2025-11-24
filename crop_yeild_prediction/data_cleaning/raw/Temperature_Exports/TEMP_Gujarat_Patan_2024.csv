@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Patan,1,Gujarat,28.927889014657904,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Patan,2,Gujarat,32.99470945772417,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Patan,3,Gujarat,36.85777458599269,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Patan,4,Gujarat,41.15869629319609,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Patan,5,Gujarat,44.21548734436079,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Patan,6,Gujarat,40.44388905270567,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Patan,7,Gujarat,34.6895967887683,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Patan,8,Gujarat,33.04255072243202,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Patan,9,Gujarat,34.04350191665635,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Patan,10,Gujarat,37.862594287127486,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Patan,11,Gujarat,34.809431090734385,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Patan,12,Gujarat,29.150997327144204,"{""type"":""MultiPoint"",""coordinates"":[]}"

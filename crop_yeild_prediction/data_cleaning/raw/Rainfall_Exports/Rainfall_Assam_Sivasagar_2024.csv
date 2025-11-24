@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Sivasagar,1,13.17249637940918,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sivasagar,2,64.74409458327656,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sivasagar,3,144.64772749282977,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sivasagar,4,191.02953037116282,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sivasagar,5,337.22900295148764,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sivasagar,6,458.3299126370584,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sivasagar,7,435.9047830132183,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sivasagar,8,404.4152904262487,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sivasagar,9,276.86878924821866,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sivasagar,10,180.42250156459343,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sivasagar,11,14.159118004041988,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sivasagar,12,6.601441366112873,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

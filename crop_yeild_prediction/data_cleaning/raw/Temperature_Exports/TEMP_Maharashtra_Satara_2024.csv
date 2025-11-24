@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Satara,1,Maharashtra,30.16426201568003,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Satara,2,Maharashtra,32.572395750482876,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Satara,3,Maharashtra,34.99956879900012,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Satara,4,Maharashtra,37.59940745369844,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Satara,5,Maharashtra,36.2266935575503,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Satara,6,Maharashtra,30.11422508805817,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Satara,7,Maharashtra,26.57670548801272,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Satara,8,Maharashtra,27.253733098511503,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Satara,9,Maharashtra,27.927820134075677,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Satara,10,Maharashtra,29.83271673673446,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Satara,11,Maharashtra,28.921239631860026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Satara,12,Maharashtra,30.292780365867515,"{""type"":""MultiPoint"",""coordinates"":[]}"

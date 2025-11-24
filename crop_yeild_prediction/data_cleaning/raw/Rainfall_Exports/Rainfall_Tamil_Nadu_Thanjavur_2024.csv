@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Thanjavur,1,40.767328776691805,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Thanjavur,2,0.1733169263139982,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Thanjavur,3,4.986451001781584,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Thanjavur,4,7.503385240711605,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Thanjavur,5,158.67114972124543,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Thanjavur,6,103.83302318085673,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Thanjavur,7,34.76052392309875,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Thanjavur,8,161.80191092829264,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Thanjavur,9,29.725395225016065,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Thanjavur,10,263.39357914449056,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Thanjavur,11,464.6570071777863,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Thanjavur,12,193.2569464000063,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

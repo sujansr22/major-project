@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4390729234796038,Udaipur,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3848992124358581,Udaipur,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3021367390771768,Udaipur,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2400193376311853,Udaipur,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2560072708342667,Udaipur,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.24826387294515886,Udaipur,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Udaipur,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Udaipur,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.632288124979123,Udaipur,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5991175864166509,Udaipur,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5132537151351545,Udaipur,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.45863180230612,Udaipur,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

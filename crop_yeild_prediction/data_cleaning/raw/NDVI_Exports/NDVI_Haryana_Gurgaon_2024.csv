@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,,Gurgaon,1,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5073839290044421,Gurgaon,2,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4526709498334002,Gurgaon,3,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.21841526153597418,Gurgaon,4,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.18300690003849848,Gurgaon,5,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1849579517334314,Gurgaon,6,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Gurgaon,7,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.3942163128237611,Gurgaon,8,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5122615951804662,Gurgaon,9,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3451821092910097,Gurgaon,10,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.22592346004246755,Gurgaon,11,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3719495241512234,Gurgaon,12,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4804269019086419,Mungeli,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5020232515763408,Mungeli,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4263739476186346,Mungeli,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.41987666861386935,Mungeli,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3904425301829927,Mungeli,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.35652386764797145,Mungeli,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Mungeli,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Mungeli,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Mungeli,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6934903348877134,Mungeli,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5238395590142985,Mungeli,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.46320426273826093,Mungeli,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

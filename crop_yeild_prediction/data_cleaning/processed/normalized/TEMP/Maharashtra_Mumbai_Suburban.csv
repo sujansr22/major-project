@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Mumbai_Suburban,1,Maharashtra,30.303263707571794,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mumbai_Suburban,2,Maharashtra,30.76067595010153,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mumbai_Suburban,3,Maharashtra,31.76127067014795,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mumbai_Suburban,4,Maharashtra,34.04892660284305,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mumbai_Suburban,5,Maharashtra,34.373049028140414,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mumbai_Suburban,6,Maharashtra,33.02275892080068,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mumbai_Suburban,7,Maharashtra,30.61048738033072,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mumbai_Suburban,8,Maharashtra,30.868131708732232,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mumbai_Suburban,9,Maharashtra,30.57695097185959,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mumbai_Suburban,10,Maharashtra,33.030446765303154,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mumbai_Suburban,11,Maharashtra,32.646040034812884,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mumbai_Suburban,12,Maharashtra,31.23633594429939,"{""type"":""MultiPoint"",""coordinates"":[]}"

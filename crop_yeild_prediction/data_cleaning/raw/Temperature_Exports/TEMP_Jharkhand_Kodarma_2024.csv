@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kodarma,1,Jharkhand,22.20799053356283,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kodarma,2,Jharkhand,26.58858864027539,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kodarma,3,Jharkhand,31.755283993115306,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kodarma,4,Jharkhand,39.35188898450947,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kodarma,5,Jharkhand,38.973481067125654,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kodarma,6,Jharkhand,38.78635972461273,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kodarma,7,Jharkhand,32.832164371772805,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kodarma,8,Jharkhand,31.444505163511188,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kodarma,9,Jharkhand,31.818498278829605,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kodarma,10,Jharkhand,31.87647590361445,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kodarma,11,Jharkhand,28.631179001721176,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kodarma,12,Jharkhand,25.452074010327028,"{""type"":""MultiPoint"",""coordinates"":[]}"

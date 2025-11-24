@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Pratapgarh,1,Uttar_Pradesh,20.929743760500063,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pratapgarh,2,Uttar_Pradesh,26.36068169090828,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pratapgarh,3,Uttar_Pradesh,32.77281560745261,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pratapgarh,4,Uttar_Pradesh,40.463537709433794,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pratapgarh,5,Uttar_Pradesh,41.87735163687549,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pratapgarh,6,Uttar_Pradesh,41.39193594769263,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pratapgarh,7,Uttar_Pradesh,34.808392486870204,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pratapgarh,8,Uttar_Pradesh,32.77490881021932,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pratapgarh,9,Uttar_Pradesh,33.368205415386484,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pratapgarh,10,Uttar_Pradesh,34.744432504427074,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pratapgarh,11,Uttar_Pradesh,30.683096971439785,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pratapgarh,12,Uttar_Pradesh,25.293166442160707,"{""type"":""MultiPoint"",""coordinates"":[]}"

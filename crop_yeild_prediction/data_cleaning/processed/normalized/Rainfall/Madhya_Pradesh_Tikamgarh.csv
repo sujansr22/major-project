@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Tikamgarh,1,17.343533555583274,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tikamgarh,2,12.175992098421595,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tikamgarh,3,11.762567202325169,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tikamgarh,4,0.7378384252405443,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tikamgarh,5,5.417311083410691,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tikamgarh,6,132.19978757806237,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tikamgarh,7,396.3425503936652,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tikamgarh,8,372.4538617951258,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tikamgarh,9,343.2584931819183,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tikamgarh,10,10.303201502049635,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tikamgarh,11,0.1132074073886701,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tikamgarh,12,10.14079809131344,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.394796670216563,Ahmadabad,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.39370117034288604,Ahmadabad,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2997341636691888,Ahmadabad,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.24143351553974263,Ahmadabad,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.18383331260484906,Ahmadabad,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1662269971492102,Ahmadabad,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Ahmadabad,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.34253387671013186,Ahmadabad,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.31511669295106487,Ahmadabad,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4356730234396096,Ahmadabad,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.37536164466950117,Ahmadabad,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.33282255099876834,Ahmadabad,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4743217008271207,Katihar,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4937178808659994,Katihar,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5488357375611281,Katihar,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4866939387840888,Katihar,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3781196550862037,Katihar,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4042477706047425,Katihar,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Katihar,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Katihar,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4810460220465098,Katihar,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.337414998068191,Katihar,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3104773600532718,Katihar,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.317666832692246,Katihar,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

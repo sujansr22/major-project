@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dumka,1,Jharkhand,23.90466323589332,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dumka,2,Jharkhand,28.252315771999456,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dumka,3,Jharkhand,32.93452605526463,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dumka,4,Jharkhand,40.92885018788766,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dumka,5,Jharkhand,38.05730196338831,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dumka,6,Jharkhand,37.776066583161025,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dumka,7,Jharkhand,33.36373541795571,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dumka,8,Jharkhand,32.361031042965166,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dumka,9,Jharkhand,32.985723556132385,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dumka,10,Jharkhand,32.863528666073066,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dumka,11,Jharkhand,30.362654875269754,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dumka,12,Jharkhand,26.567431296500313,"{""type"":""MultiPoint"",""coordinates"":[]}"

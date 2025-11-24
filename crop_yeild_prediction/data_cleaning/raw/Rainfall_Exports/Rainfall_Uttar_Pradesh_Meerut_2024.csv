@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Meerut,1,18.770654591516266,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Meerut,2,27.39090315207141,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Meerut,3,20.214948266160107,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Meerut,4,9.64559915852828,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Meerut,5,6.627080695129092,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Meerut,6,83.99826976748865,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Meerut,7,363.29082948826084,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Meerut,8,209.7269538474411,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Meerut,9,278.6402060351556,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Meerut,10,16.298667358781376,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Meerut,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Meerut,12,28.226621813350285,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

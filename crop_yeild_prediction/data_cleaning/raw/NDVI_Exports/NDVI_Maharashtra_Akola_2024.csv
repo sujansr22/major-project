@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4646850235071093,Akola,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3821317427243817,Akola,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2757650466163917,Akola,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.22965586980338584,Akola,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.17962850385399157,Akola,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.17213474383771318,Akola,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Akola,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Akola,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5963334307094951,Akola,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5661949260503196,Akola,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5284613636568244,Akola,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5064071291664465,Akola,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

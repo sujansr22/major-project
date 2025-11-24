@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.714849604830882,Barnala,1,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7752655853999584,Barnala,2,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.75946161166631,Barnala,3,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.29883021563709006,Barnala,4,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.17340471364856883,Barnala,5,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.19820150569508915,Barnala,6,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3586423130718672,Barnala,7,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6744083357073309,Barnala,8,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7073298071101337,Barnala,9,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6086834869416596,Barnala,10,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.1825230877366187,Barnala,11,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3523478765009478,Barnala,12,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

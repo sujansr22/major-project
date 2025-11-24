@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Devbhumi_Dwarka,1,Gujarat,27.803415714322075,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Devbhumi_Dwarka,2,Gujarat,29.2773257145766,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Devbhumi_Dwarka,3,Gujarat,30.852750133625193,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Devbhumi_Dwarka,4,Gujarat,33.14992746061241,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Devbhumi_Dwarka,5,Gujarat,34.53454401995468,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Devbhumi_Dwarka,6,Gujarat,34.452910483850474,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Devbhumi_Dwarka,7,Gujarat,31.556859426302548,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Devbhumi_Dwarka,8,Gujarat,30.616060474942135,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Devbhumi_Dwarka,9,Gujarat,31.442660795642553,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Devbhumi_Dwarka,10,Gujarat,33.63658403115378,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Devbhumi_Dwarka,11,Gujarat,32.88514596960982,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Devbhumi_Dwarka,12,Gujarat,27.324844103947676,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3266969427872113,Kancheepuram,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4343253450257734,Kancheepuram,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4092033763729084,Kancheepuram,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3132172378734615,Kancheepuram,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,,Kancheepuram,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Kancheepuram,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.5516392007339054,Kancheepuram,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.524935562744805,Kancheepuram,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.487600833960968,Kancheepuram,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5432364995540915,Kancheepuram,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3610665678413039,Kancheepuram,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,,Kancheepuram,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

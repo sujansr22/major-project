@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bellary,1,Karnataka,32.078868132339686,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bellary,2,Karnataka,34.58677747421723,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bellary,3,Karnataka,37.78107880018883,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bellary,4,Karnataka,38.42486089456595,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bellary,5,Karnataka,35.87019567736122,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bellary,6,Karnataka,30.719177954828307,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bellary,7,Karnataka,28.919773712291367,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bellary,8,Karnataka,30.07202729184249,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bellary,9,Karnataka,29.937059261060483,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bellary,10,Karnataka,30.75322695999201,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bellary,11,Karnataka,29.63443878645709,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bellary,12,Karnataka,30.46844487991877,"{""type"":""MultiPoint"",""coordinates"":[]}"

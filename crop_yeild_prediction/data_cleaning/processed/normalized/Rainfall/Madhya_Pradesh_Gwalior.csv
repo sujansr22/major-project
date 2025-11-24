@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Gwalior,1,14.274025569158349,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Gwalior,2,2.943967488606892,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Gwalior,3,11.76594598431708,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Gwalior,4,0.7277358186360727,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Gwalior,5,1.961919598827672,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Gwalior,6,93.07104640902745,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Gwalior,7,280.87318934188426,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Gwalior,8,345.75731092738107,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Gwalior,9,314.1845299255329,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Gwalior,10,12.88131483619004,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Gwalior,11,0.0,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Gwalior,12,1.9604791571289244,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

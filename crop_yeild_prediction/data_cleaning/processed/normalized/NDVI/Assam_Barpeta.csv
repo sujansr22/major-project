@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2993360735766291,Barpeta,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2707356654325678,Barpeta,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2828387421105492,Barpeta,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3054660504276276,Barpeta,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4117675071823908,Barpeta,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Barpeta,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Barpeta,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Barpeta,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.3202502542793823,Barpeta,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4273540216120619,Barpeta,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.394123508215742,Barpeta,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3257954227142876,Barpeta,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

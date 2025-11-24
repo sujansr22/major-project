@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Osmanabad,1,Maharashtra,31.583602771362585,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Osmanabad,2,Maharashtra,34.94654208103562,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Osmanabad,3,Maharashtra,38.63610469591992,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Osmanabad,4,Maharashtra,39.818398768283295,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Osmanabad,5,Maharashtra,39.67943630107931,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Osmanabad,6,Maharashtra,33.5567461626683,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Osmanabad,7,Maharashtra,29.860328981477103,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Osmanabad,8,Maharashtra,30.516021743570413,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Osmanabad,9,Maharashtra,30.0530510125528,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Osmanabad,10,Maharashtra,31.862217404282724,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Osmanabad,11,Maharashtra,30.972679140940425,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Osmanabad,12,Maharashtra,31.73815729525063,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4592046572585193,East_Nimar,1,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.32075954496936915,East_Nimar,2,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2025244057958617,East_Nimar,3,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.19904437280271609,East_Nimar,4,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.17666398148509513,East_Nimar,5,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.16527740146988207,East_Nimar,6,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,East_Nimar,7,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,East_Nimar,8,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,East_Nimar,9,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.41935026200431536,East_Nimar,10,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.346572323616801,East_Nimar,11,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.37581575187263866,East_Nimar,12,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

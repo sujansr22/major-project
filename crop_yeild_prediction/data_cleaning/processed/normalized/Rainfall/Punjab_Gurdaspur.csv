@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Gurdaspur,1,20.400144161403944,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Gurdaspur,2,37.84810982975705,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Gurdaspur,3,97.21980829028612,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Gurdaspur,4,26.644535991041334,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Gurdaspur,5,28.843428226270557,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Gurdaspur,6,41.477527863503525,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Gurdaspur,7,372.143051920988,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Gurdaspur,8,322.7139880438453,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Gurdaspur,9,136.35897657276567,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Gurdaspur,10,15.032238527832032,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Gurdaspur,11,0.0,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Gurdaspur,12,19.141323432563595,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

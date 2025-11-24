@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Buxar,1,6.301184402091434,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Buxar,2,20.39578295794534,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Buxar,3,23.470233762808483,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Buxar,4,3.6588612190288026,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Buxar,5,16.34640670922678,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Buxar,6,84.23567101236091,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Buxar,7,222.16537704818305,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Buxar,8,238.50822467648973,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Buxar,9,201.9116678269831,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Buxar,10,35.12924084008731,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Buxar,11,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Buxar,12,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

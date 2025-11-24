@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.44134799815349984,Gondiya,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.36152300695056144,Gondiya,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3833851692989298,Gondiya,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3906405752710261,Gondiya,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.38796770122738927,Gondiya,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3546446303677465,Gondiya,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Gondiya,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Gondiya,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5982293086531776,Gondiya,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6921460564633285,Gondiya,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5025621044882556,Gondiya,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.42653934130653326,Gondiya,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

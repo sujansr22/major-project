@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Barmer,1,1.4869151188530008,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Barmer,2,1.021254674174266,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Barmer,3,0.2931046740611121,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Barmer,4,3.571382005162585,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Barmer,5,5.192234174243369,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Barmer,6,40.42568775964928,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Barmer,7,152.9455007982991,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Barmer,8,300.6642205195027,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Barmer,9,66.21356146169299,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Barmer,10,7.31328915934596,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Barmer,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Barmer,12,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

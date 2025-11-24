@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Alipurduar,1,5.811727482146408,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Alipurduar,2,10.83627751757465,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Alipurduar,3,109.01233482776969,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Alipurduar,4,87.35967610162375,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Alipurduar,5,304.41520313625296,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Alipurduar,6,780.6624946347386,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Alipurduar,7,531.7175509918139,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Alipurduar,8,294.0788532253301,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Alipurduar,9,304.61077868497057,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Alipurduar,10,101.5444883861924,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Alipurduar,11,3.0139583093606923,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Alipurduar,12,0.0,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5849745049468432,Dimapur,1,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5561117880222389,Dimapur,2,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5045221281969352,Dimapur,3,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4984016596968705,Dimapur,4,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5872403873928314,Dimapur,5,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Dimapur,6,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Dimapur,7,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.4629134886736434,Dimapur,8,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.8067922793112686,Dimapur,9,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6582326455063059,Dimapur,10,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7424082999141225,Dimapur,11,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6622670180236717,Dimapur,12,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"

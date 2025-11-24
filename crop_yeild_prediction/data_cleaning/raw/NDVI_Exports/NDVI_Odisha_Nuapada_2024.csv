@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.46502873542161494,Nuapada,1,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.40213124122092164,Nuapada,2,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3185525958704994,Nuapada,3,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3987148005641293,Nuapada,4,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3753894661995519,Nuapada,5,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.29511191312499574,Nuapada,6,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Nuapada,7,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Nuapada,8,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Nuapada,9,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6566307746826813,Nuapada,10,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5495375616600042,Nuapada,11,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5009182113329432,Nuapada,12,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

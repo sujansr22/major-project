@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Narmada,1,Gujarat,30.820689577210022,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Narmada,2,Gujarat,34.08504634863214,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Narmada,3,Gujarat,36.72841284196245,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Narmada,4,Gujarat,40.247680307483606,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Narmada,5,Gujarat,41.316504634863215,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Narmada,6,Gujarat,36.27999095636445,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Narmada,7,Gujarat,31.191410807144443,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Narmada,8,Gujarat,30.531021930816173,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Narmada,9,Gujarat,30.838218403798315,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Narmada,10,Gujarat,35.01114628080487,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Narmada,11,Gujarat,33.05521591679853,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Narmada,12,Gujarat,31.56542618132489,"{""type"":""MultiPoint"",""coordinates"":[]}"

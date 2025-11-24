@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bilaspur,1,Himachal_Pradesh,16.281698926703974,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bilaspur,2,Himachal_Pradesh,20.181148518484537,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bilaspur,3,Himachal_Pradesh,25.788803779469777,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bilaspur,4,Himachal_Pradesh,30.937721309971568,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bilaspur,5,Himachal_Pradesh,36.49974772956609,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bilaspur,6,Himachal_Pradesh,37.03897807540593,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bilaspur,7,Himachal_Pradesh,32.6040821942941,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bilaspur,8,Himachal_Pradesh,30.50260985230713,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bilaspur,9,Himachal_Pradesh,30.929001926428786,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bilaspur,10,Himachal_Pradesh,30.11211356756262,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bilaspur,11,Himachal_Pradesh,25.69364737180075,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bilaspur,12,Himachal_Pradesh,19.45106412255756,"{""type"":""MultiPoint"",""coordinates"":[]}"

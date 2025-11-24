@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5330223439491355,Panipat,1,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6839821184131992,Panipat,2,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.669605985954314,Panipat,3,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3256130057907818,Panipat,4,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1873369831252992,Panipat,5,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1874355899682343,Panipat,6,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Panipat,7,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6719230213234552,Panipat,8,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.3999128952226205,Panipat,9,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5081590424051904,Panipat,10,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2072107461658998,Panipat,11,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3365518249676175,Panipat,12,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"

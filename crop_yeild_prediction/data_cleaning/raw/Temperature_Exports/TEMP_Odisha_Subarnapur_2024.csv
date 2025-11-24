@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Subarnapur,1,Odisha,28.567249685021864,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Subarnapur,2,Odisha,32.03574693050718,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Subarnapur,3,Odisha,35.251500778181274,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Subarnapur,4,Odisha,38.181859729736416,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Subarnapur,5,Odisha,41.49615109068898,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Subarnapur,6,Odisha,39.15554485041626,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Subarnapur,7,Odisha,31.92680896267199,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Subarnapur,8,Odisha,31.50389337681267,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Subarnapur,9,Odisha,32.697235603646334,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Subarnapur,10,Odisha,33.78685985325724,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Subarnapur,11,Odisha,29.91424442303417,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Subarnapur,12,Odisha,29.482813310605497,"{""type"":""MultiPoint"",""coordinates"":[]}"

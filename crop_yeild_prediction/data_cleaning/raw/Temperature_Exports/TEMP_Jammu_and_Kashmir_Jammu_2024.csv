@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jammu,1,Jammu_and_Kashmir,15.520585495022797,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jammu,2,Jammu_and_Kashmir,20.20878487716373,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jammu,3,Jammu_and_Kashmir,26.57239493944001,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jammu,4,Jammu_and_Kashmir,30.960699749914188,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jammu,5,Jammu_and_Kashmir,38.56593684107292,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jammu,6,Jammu_and_Kashmir,40.78391114598145,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jammu,7,Jammu_and_Kashmir,35.408064041582904,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jammu,8,Jammu_and_Kashmir,32.909584171039086,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jammu,9,Jammu_and_Kashmir,33.86910704653559,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jammu,10,Jammu_and_Kashmir,32.04191144020007,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jammu,11,Jammu_and_Kashmir,26.028686313931253,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jammu,12,Jammu_and_Kashmir,18.517515814249986,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.41290342951514947,Dausa,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4897169571135779,Dausa,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.37754973792101637,Dausa,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.190809004751887,Dausa,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.17824199280161193,Dausa,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.142277261283476,Dausa,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Dausa,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6491092632493081,Dausa,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4892889917795222,Dausa,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3213314663930913,Dausa,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3182917666024732,Dausa,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4477839061783273,Dausa,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

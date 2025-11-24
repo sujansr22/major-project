@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sant_Ravi_Das_Nagar,1,Uttar_Pradesh,21.30685445483564,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sant_Ravi_Das_Nagar,2,Uttar_Pradesh,27.005583244665964,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sant_Ravi_Das_Nagar,3,Uttar_Pradesh,33.203147225177794,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sant_Ravi_Das_Nagar,4,Uttar_Pradesh,40.49225513804112,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sant_Ravi_Das_Nagar,5,Uttar_Pradesh,41.61037128297027,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sant_Ravi_Das_Nagar,6,Uttar_Pradesh,41.047101976815824,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sant_Ravi_Das_Nagar,7,Uttar_Pradesh,35.05680125441005,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sant_Ravi_Das_Nagar,8,Uttar_Pradesh,32.9136697093577,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sant_Ravi_Das_Nagar,9,Uttar_Pradesh,33.61042168337348,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sant_Ravi_Das_Nagar,10,Uttar_Pradesh,35.111362490899936,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sant_Ravi_Das_Nagar,11,Uttar_Pradesh,31.30426723413789,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sant_Ravi_Das_Nagar,12,Uttar_Pradesh,25.62855462843703,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6045017644720853,Nicobar_Islands,1,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5507138781866768,Nicobar_Islands,2,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6573977688145296,Nicobar_Islands,3,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4273190647220283,Nicobar_Islands,4,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5851137366506004,Nicobar_Islands,5,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.6585942884893985,Nicobar_Islands,6,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Nicobar_Islands,7,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6076903648328768,Nicobar_Islands,8,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.622861544497369,Nicobar_Islands,9,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5748280657346626,Nicobar_Islands,10,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5708263980167385,Nicobar_Islands,11,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6218445529470013,Nicobar_Islands,12,Andaman_and_Nicobar,"{""type"":""MultiPoint"",""coordinates"":[]}"

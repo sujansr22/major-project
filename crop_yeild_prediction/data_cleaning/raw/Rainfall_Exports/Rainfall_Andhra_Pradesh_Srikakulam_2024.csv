@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Srikakulam,1,2.1535719681050276,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Srikakulam,2,9.273345698720028,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Srikakulam,3,16.14645535533786,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Srikakulam,4,13.139991472839535,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Srikakulam,5,100.89867986221495,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Srikakulam,6,150.05941627210467,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Srikakulam,7,251.5251785860663,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Srikakulam,8,284.91252589038544,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Srikakulam,9,270.87543647963435,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Srikakulam,10,66.03880037412901,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Srikakulam,11,29.686158805661425,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Srikakulam,12,14.245373671679667,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

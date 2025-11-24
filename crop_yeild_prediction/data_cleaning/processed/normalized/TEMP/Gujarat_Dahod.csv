@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dahod,1,Gujarat,28.397680566342103,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dahod,2,Gujarat,32.13624171097439,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dahod,3,Gujarat,35.38901218710798,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dahod,4,Gujarat,38.88921679909196,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dahod,5,Gujarat,40.86981002449373,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dahod,6,Gujarat,37.17742397992713,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dahod,7,Gujarat,31.36524284604816,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dahod,8,Gujarat,29.9094689049525,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dahod,9,Gujarat,30.78521566401818,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dahod,10,Gujarat,34.35029721010816,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dahod,11,Gujarat,32.19170798733498,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dahod,12,Gujarat,29.656402712228942,"{""type"":""MultiPoint"",""coordinates"":[]}"

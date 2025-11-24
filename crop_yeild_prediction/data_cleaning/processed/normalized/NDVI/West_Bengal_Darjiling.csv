@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6207299917102349,Darjiling,1,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4539304406478446,Darjiling,2,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4515069709218058,Darjiling,3,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4499416620740594,Darjiling,4,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6025417041301534,Darjiling,5,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Darjiling,6,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Darjiling,7,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.2971701041356552,Darjiling,8,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7413281248378356,Darjiling,9,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5392256589828965,Darjiling,10,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6373678787795666,Darjiling,11,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6279574476082562,Darjiling,12,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

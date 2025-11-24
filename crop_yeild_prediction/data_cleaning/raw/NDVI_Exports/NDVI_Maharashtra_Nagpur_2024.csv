@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4635833513509203,Nagpur,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4102486555710938,Nagpur,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3027369069324921,Nagpur,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3062250913176512,Nagpur,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3131675022806831,Nagpur,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.26359509182812596,Nagpur,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Nagpur,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Nagpur,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4042291092928179,Nagpur,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6228413830761911,Nagpur,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5155351483264469,Nagpur,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.44458523302344927,Nagpur,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

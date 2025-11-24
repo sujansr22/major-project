@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4404655064104956,Surat,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.354946435794841,Surat,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3387467242068789,Surat,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3717826363906137,Surat,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3962579249172672,Surat,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2092106715904287,Surat,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Surat,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Surat,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.3583442621983989,Surat,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5628580943274238,Surat,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4892224731255675,Surat,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4192911907837995,Surat,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

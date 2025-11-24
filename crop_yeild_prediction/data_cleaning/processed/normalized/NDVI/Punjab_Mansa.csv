@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7000884392864495,Mansa,1,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7465504610877445,Mansa,2,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.7566625327821316,Mansa,3,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2572657009368362,Mansa,4,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1524634742172512,Mansa,5,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1924777877089784,Mansa,6,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3301853985357601,Mansa,7,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6280977987208792,Mansa,8,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6371797518830461,Mansa,9,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5646867723804003,Mansa,10,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.1669909067178143,Mansa,11,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3158051901638837,Mansa,12,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

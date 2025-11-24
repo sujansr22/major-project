@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Yanam,1,Puducherry,28.66042884990253,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Yanam,2,Puducherry,30.277192982456135,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Yanam,3,Puducherry,33.26881091617933,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Yanam,4,Puducherry,34.9391812865497,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Yanam,5,Puducherry,35.6869395711501,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Yanam,6,Puducherry,34.31423001949317,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Yanam,7,Puducherry,31.496101364522417,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Yanam,8,Puducherry,32.343079922027286,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Yanam,9,Puducherry,32.214035087719296,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Yanam,10,Puducherry,32.15497076023392,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Yanam,11,Puducherry,29.64775828460039,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Yanam,12,Puducherry,28.966471734892785,"{""type"":""MultiPoint"",""coordinates"":[]}"

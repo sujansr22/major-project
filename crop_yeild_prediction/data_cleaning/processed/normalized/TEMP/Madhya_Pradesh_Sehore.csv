@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sehore,1,Madhya_Pradesh,26.25541106573895,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sehore,2,Madhya_Pradesh,30.29869608650692,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sehore,3,Madhya_Pradesh,34.95553462205783,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sehore,4,Madhya_Pradesh,38.3214085420354,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sehore,5,Madhya_Pradesh,41.62252931176498,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sehore,6,Madhya_Pradesh,37.44641599046601,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sehore,7,Madhya_Pradesh,30.213885627157826,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sehore,8,Madhya_Pradesh,29.38662612383671,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sehore,9,Madhya_Pradesh,30.4580092535796,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sehore,10,Madhya_Pradesh,33.18661998983503,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sehore,11,Madhya_Pradesh,29.85755971888745,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sehore,12,Madhya_Pradesh,27.30675178324189,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Varanasi,1,Uttar_Pradesh,21.242078792958928,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Varanasi,2,Uttar_Pradesh,27.0687743722439,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Varanasi,3,Uttar_Pradesh,33.22707460184408,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Varanasi,4,Uttar_Pradesh,40.47662451255513,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Varanasi,5,Uttar_Pradesh,41.35893436349722,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Varanasi,6,Uttar_Pradesh,40.735544298261615,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Varanasi,7,Uttar_Pradesh,35.09020736907323,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Varanasi,8,Uttar_Pradesh,33.153802981158215,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Varanasi,9,Uttar_Pradesh,33.62208535296476,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Varanasi,10,Uttar_Pradesh,34.998421954152846,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Varanasi,11,Uttar_Pradesh,31.275276066912067,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Varanasi,12,Uttar_Pradesh,25.489001056889826,"{""type"":""MultiPoint"",""coordinates"":[]}"

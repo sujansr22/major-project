@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kodagu,1,31.719310081310866,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kodagu,2,3.626038691975629,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kodagu,3,2.7912594429934634,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kodagu,4,27.693036272671538,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kodagu,5,270.6419273828077,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kodagu,6,564.0578645702291,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kodagu,7,995.753997957755,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kodagu,8,688.1324280881059,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kodagu,9,138.6739205518036,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kodagu,10,299.8550913200616,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kodagu,11,41.628293457173726,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kodagu,12,68.5731600011688,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5821678519051826,Shimoga,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5417285427469741,Shimoga,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5014679580314514,Shimoga,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5147945690674328,Shimoga,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5432713296045,Shimoga,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4313388572902328,Shimoga,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Shimoga,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Shimoga,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Shimoga,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5116914378687408,Shimoga,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6528668562386176,Shimoga,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5760312442592519,Shimoga,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

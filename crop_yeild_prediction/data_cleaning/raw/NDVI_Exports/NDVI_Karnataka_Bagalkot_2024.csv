@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.34176218314416734,Bagalkot,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.285565281829197,Bagalkot,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.26622393910711034,Bagalkot,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.26533762344360073,Bagalkot,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2949087516160719,Bagalkot,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4415588988195239,Bagalkot,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bagalkot,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.4438631961858725,Bagalkot,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Bagalkot,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5076623337313807,Bagalkot,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5012599092768127,Bagalkot,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.38140868983913584,Bagalkot,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3619762406166701,Tumkur,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3233406062241543,Tumkur,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2832102009760286,Tumkur,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2831812828370537,Tumkur,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2915333700456786,Tumkur,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3674342149338473,Tumkur,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Tumkur,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Tumkur,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4781188864929918,Tumkur,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4802639016384241,Tumkur,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.552837699269915,Tumkur,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4999999293749054,Tumkur,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

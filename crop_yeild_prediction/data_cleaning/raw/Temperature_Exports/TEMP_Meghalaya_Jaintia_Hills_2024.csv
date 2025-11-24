@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jaintia_Hills,1,Meghalaya,19.04234710450934,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jaintia_Hills,2,Meghalaya,20.813328706848175,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jaintia_Hills,3,Meghalaya,24.624501668487717,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jaintia_Hills,4,Meghalaya,27.478182677258367,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jaintia_Hills,5,Meghalaya,26.73396184626286,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jaintia_Hills,6,Meghalaya,26.681431060449437,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jaintia_Hills,7,Meghalaya,27.789702625284228,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jaintia_Hills,8,Meghalaya,26.97248914744705,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jaintia_Hills,9,Meghalaya,28.42961196586244,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jaintia_Hills,10,Meghalaya,26.18309659510379,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jaintia_Hills,11,Meghalaya,24.55982488261524,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jaintia_Hills,12,Meghalaya,21.379360954434038,"{""type"":""MultiPoint"",""coordinates"":[]}"

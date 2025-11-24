@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5373906057192277,Patiala,1,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7354212333459361,Patiala,2,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.7320378625741575,Patiala,3,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.392916077199653,Patiala,4,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1970368586909411,Patiala,5,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1767749143964772,Patiala,6,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.285240100509163,Patiala,7,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6886396722424152,Patiala,8,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7421519600160196,Patiala,9,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4342417682367052,Patiala,10,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2150184282613671,Patiala,11,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3992901119108881,Patiala,12,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

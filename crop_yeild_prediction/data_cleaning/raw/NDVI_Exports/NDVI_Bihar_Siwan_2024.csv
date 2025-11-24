@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.48028689713826284,Siwan,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6363320488380396,Siwan,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.534477150021411,Siwan,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.26001830537468756,Siwan,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.23446551216506895,Siwan,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2190091433290689,Siwan,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Siwan,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Siwan,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Siwan,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5199521956363296,Siwan,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2488365892941929,Siwan,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.32243160885287847,Siwan,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

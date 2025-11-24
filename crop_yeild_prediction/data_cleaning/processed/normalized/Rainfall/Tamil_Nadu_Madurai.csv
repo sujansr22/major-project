@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Madurai,1,22.71579300727549,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Madurai,2,0.8340603086980053,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Madurai,3,10.159421107384786,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Madurai,4,15.611628925479303,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Madurai,5,197.10672542596976,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Madurai,6,163.92058070762107,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Madurai,7,102.66450949919408,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Madurai,8,261.01561682791936,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Madurai,9,44.977738247278126,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Madurai,10,273.36812450997195,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Madurai,11,196.55662440682607,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Madurai,12,91.96283263739308,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

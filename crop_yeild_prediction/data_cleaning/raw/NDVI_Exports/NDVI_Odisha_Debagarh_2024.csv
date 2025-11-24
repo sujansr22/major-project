@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4152547089888916,Debagarh,1,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4312527435752284,Debagarh,2,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.42831699921406463,Debagarh,3,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3998042212245428,Debagarh,4,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.37139815781381186,Debagarh,5,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5141644891120375,Debagarh,6,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Debagarh,7,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Debagarh,8,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Debagarh,9,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5286846569591088,Debagarh,10,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5633979007760971,Debagarh,11,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4962183903449884,Debagarh,12,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

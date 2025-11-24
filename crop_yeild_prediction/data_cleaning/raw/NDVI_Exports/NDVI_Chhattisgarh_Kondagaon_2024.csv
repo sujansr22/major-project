@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.43983836484214833,Kondagaon,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4097642984077607,Kondagaon,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3895943239177549,Kondagaon,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4324445519715431,Kondagaon,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4557529997964422,Kondagaon,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Kondagaon,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kondagaon,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kondagaon,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Kondagaon,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6106238844770815,Kondagaon,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5251636264997754,Kondagaon,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.48815053130296354,Kondagaon,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

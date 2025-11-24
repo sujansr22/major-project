@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Chhindwara,1,Madhya_Pradesh,26.411166445275533,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chhindwara,2,Madhya_Pradesh,30.009283722115747,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chhindwara,3,Madhya_Pradesh,33.70446246072552,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chhindwara,4,Madhya_Pradesh,35.42425482689829,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chhindwara,5,Madhya_Pradesh,38.84563336650114,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chhindwara,6,Madhya_Pradesh,35.759574634949715,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chhindwara,7,Madhya_Pradesh,28.812514398592242,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chhindwara,8,Madhya_Pradesh,28.44598040320958,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chhindwara,9,Madhya_Pradesh,29.395666942792854,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chhindwara,10,Madhya_Pradesh,30.75626651242814,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chhindwara,11,Madhya_Pradesh,27.59037953463751,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chhindwara,12,Madhya_Pradesh,27.552413326601737,"{""type"":""MultiPoint"",""coordinates"":[]}"

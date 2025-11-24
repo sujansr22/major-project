@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Nagaon,1,Assam,24.355518704853985,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nagaon,2,Assam,26.08419292279152,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nagaon,3,Assam,30.35814244357625,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nagaon,4,Assam,32.937176424295224,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nagaon,5,Assam,32.411588296467016,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nagaon,6,Assam,32.33075831248772,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nagaon,7,Assam,34.05667388065994,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nagaon,8,Assam,33.202032097585644,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nagaon,9,Assam,34.2828452176846,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nagaon,10,Assam,30.7700385058602,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nagaon,11,Assam,29.23819528373478,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nagaon,12,Assam,25.625158098878547,"{""type"":""MultiPoint"",""coordinates"":[]}"

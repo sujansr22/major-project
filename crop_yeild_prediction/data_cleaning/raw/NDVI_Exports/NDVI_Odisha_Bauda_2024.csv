@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.46125077599981557,Bauda,1,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4584745705785057,Bauda,2,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4251704294313703,Bauda,3,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.45690920473278285,Bauda,4,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.41865841061769327,Bauda,5,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.46184981775433837,Bauda,6,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bauda,7,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bauda,8,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6803413502354846,Bauda,9,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7006575331860748,Bauda,10,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6481321233005761,Bauda,11,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5398842161262245,Bauda,12,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

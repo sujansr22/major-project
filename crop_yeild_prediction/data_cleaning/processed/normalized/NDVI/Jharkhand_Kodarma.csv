@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5202801701230894,Kodarma,1,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5377460696271427,Kodarma,2,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4176746151772549,Kodarma,3,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3176895330799351,Kodarma,4,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2844475062381194,Kodarma,5,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3985073916336022,Kodarma,6,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kodarma,7,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kodarma,8,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7358621649483845,Kodarma,9,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5412441623354076,Kodarma,10,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5308023849795976,Kodarma,11,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5327563659379865,Kodarma,12,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

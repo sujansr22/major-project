@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,North_and_Middle_Andaman,1,Andaman_and_Nicobar,29.416441686156777,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,North_and_Middle_Andaman,2,Andaman_and_Nicobar,30.886337268190267,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,North_and_Middle_Andaman,3,Andaman_and_Nicobar,31.68312554096609,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,North_and_Middle_Andaman,4,Andaman_and_Nicobar,33.30847866521792,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,North_and_Middle_Andaman,5,Andaman_and_Nicobar,32.50506252186882,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,North_and_Middle_Andaman,6,Andaman_and_Nicobar,30.278024345776323,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,North_and_Middle_Andaman,7,Andaman_and_Nicobar,29.783910056905015,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,North_and_Middle_Andaman,8,Andaman_and_Nicobar,29.932723154269706,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,North_and_Middle_Andaman,9,Andaman_and_Nicobar,30.08852507320305,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,North_and_Middle_Andaman,10,Andaman_and_Nicobar,30.39518977551058,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,North_and_Middle_Andaman,11,Andaman_and_Nicobar,30.735039870352274,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,North_and_Middle_Andaman,12,Andaman_and_Nicobar,30.2888142023167,"{""type"":""MultiPoint"",""coordinates"":[]}"

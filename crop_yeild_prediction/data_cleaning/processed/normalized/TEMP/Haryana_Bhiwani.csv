@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bhiwani,1,Haryana,18.68511411525168,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bhiwani,2,Haryana,25.07692835835032,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bhiwani,3,Haryana,31.347630096122,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bhiwani,4,Haryana,37.21273616175012,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bhiwani,5,Haryana,42.155659595624826,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bhiwani,6,Haryana,41.34785856337895,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bhiwani,7,Haryana,36.6422060703632,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bhiwani,8,Haryana,33.76159500923342,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bhiwani,9,Haryana,33.92464960462147,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bhiwani,10,Haryana,35.70715469482458,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bhiwani,11,Haryana,30.74528741891189,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bhiwani,12,Haryana,23.382900468772217,"{""type"":""MultiPoint"",""coordinates"":[]}"

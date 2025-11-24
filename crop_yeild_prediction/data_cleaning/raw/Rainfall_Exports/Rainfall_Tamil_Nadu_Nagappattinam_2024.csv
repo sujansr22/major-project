@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Nagappattinam,1,78.02745104688063,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nagappattinam,2,0.9799697212704407,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nagappattinam,3,3.6757480389745774,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nagappattinam,4,7.910349262500235,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nagappattinam,5,125.23017204901771,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nagappattinam,6,37.91221863663766,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nagappattinam,7,18.76507645338451,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nagappattinam,8,95.7769780761038,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nagappattinam,9,45.92279098768849,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nagappattinam,10,303.03682335599603,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nagappattinam,11,746.2678912315077,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nagappattinam,12,281.264008405201,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

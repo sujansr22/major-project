@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7156909939048451,Fatehabad,1,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7505923715681493,Fatehabad,2,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.7502048218654601,Fatehabad,3,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2593243912951539,Fatehabad,4,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.148178569781973,Fatehabad,5,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.15355860591520518,Fatehabad,6,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3380423369390457,Fatehabad,7,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6062418696110776,Fatehabad,8,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.630686827234843,Fatehabad,9,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5110711748610698,Fatehabad,10,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.17838785826418402,Fatehabad,11,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.34228733455827487,Fatehabad,12,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,South_Goa,1,Goa,31.70087085811384,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,South_Goa,2,Goa,32.46104199538778,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,South_Goa,3,Goa,32.91946838208518,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,South_Goa,4,Goa,33.625667556742314,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,South_Goa,5,Goa,33.29765748270422,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,South_Goa,6,Goa,29.55213011287777,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,South_Goa,7,Goa,27.93240684549096,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,South_Goa,8,Goa,28.79536654933849,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,South_Goa,9,Goa,28.94029615244568,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,South_Goa,10,Goa,30.29510559533923,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,South_Goa,11,Goa,31.380510377472984,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,South_Goa,12,Goa,31.522384391309608,"{""type"":""MultiPoint"",""coordinates"":[]}"

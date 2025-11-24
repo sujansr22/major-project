@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Bhopal,1,13.799442666459692,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bhopal,2,6.264155981054996,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bhopal,3,8.1985545293568,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bhopal,4,5.963788581350539,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bhopal,5,4.374542037100611,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bhopal,6,163.11846702687492,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bhopal,7,591.4500107174132,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bhopal,8,464.9186014195794,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bhopal,9,229.0396422887212,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bhopal,10,20.203674034068943,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bhopal,11,0.0,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bhopal,12,10.043751107762697,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

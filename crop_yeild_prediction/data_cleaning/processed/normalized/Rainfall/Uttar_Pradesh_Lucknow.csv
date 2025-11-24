@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Lucknow,1,19.83094790390557,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Lucknow,2,16.037162649071856,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Lucknow,3,19.859767478801125,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Lucknow,4,3.9388611628582937,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Lucknow,5,9.619578470766314,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Lucknow,6,116.73006192738043,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Lucknow,7,328.7837438534155,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Lucknow,8,334.7459055106006,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Lucknow,9,278.74072569122626,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Lucknow,10,20.857893556136904,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Lucknow,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Lucknow,12,6.68858245675658,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

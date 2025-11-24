@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,North_Goa,1,Goa,32.35034212753952,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,North_Goa,2,Goa,32.99062852708803,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,North_Goa,3,Goa,33.30020809819415,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,North_Goa,4,Goa,34.09794370767494,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,North_Goa,5,Goa,33.82446388261852,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,North_Goa,6,Goa,30.27184325620769,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,North_Goa,7,Goa,28.573317579006776,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,North_Goa,8,Goa,29.410066309255086,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,North_Goa,9,Goa,29.56382265801356,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,North_Goa,10,Goa,30.921698645598195,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,North_Goa,11,Goa,32.19284001128669,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,North_Goa,12,Goa,32.504641647855536,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ambedkar_Nagar,1,Uttar_Pradesh,21.227892974977728,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ambedkar_Nagar,2,Uttar_Pradesh,26.0736098066132,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ambedkar_Nagar,3,Uttar_Pradesh,32.005873853045316,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ambedkar_Nagar,4,Uttar_Pradesh,39.68702887556293,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ambedkar_Nagar,5,Uttar_Pradesh,40.28424246802975,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ambedkar_Nagar,6,Uttar_Pradesh,39.05181224863328,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ambedkar_Nagar,7,Uttar_Pradesh,34.17019483177997,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ambedkar_Nagar,8,Uttar_Pradesh,32.79446571779496,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ambedkar_Nagar,9,Uttar_Pradesh,32.880752835777756,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ambedkar_Nagar,10,Uttar_Pradesh,34.45285263588853,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ambedkar_Nagar,11,Uttar_Pradesh,30.500647833730703,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ambedkar_Nagar,12,Uttar_Pradesh,25.05480577029598,"{""type"":""MultiPoint"",""coordinates"":[]}"

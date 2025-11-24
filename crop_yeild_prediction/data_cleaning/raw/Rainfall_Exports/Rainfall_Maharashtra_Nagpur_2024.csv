@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Nagpur,1,9.003189069373255,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nagpur,2,13.13705990077109,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nagpur,3,20.7829632035663,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nagpur,4,36.13549153553036,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nagpur,5,22.7799706790304,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nagpur,6,169.1725452843623,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nagpur,7,397.09945098144726,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nagpur,8,277.12804863391,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nagpur,9,237.54720631011688,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nagpur,10,46.02107388834388,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nagpur,11,3.9231654019943094,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nagpur,12,6.23287147720954,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Adilabad,1,Telangana,31.500325454111305,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Adilabad,2,Telangana,34.39178540599116,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Adilabad,3,Telangana,37.8129840027917,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Adilabad,4,Telangana,39.70143662644409,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Adilabad,5,Telangana,40.8022601796242,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Adilabad,6,Telangana,37.32043051040463,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Adilabad,7,Telangana,30.72610575421969,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Adilabad,8,Telangana,31.265650632725407,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Adilabad,9,Telangana,31.20970705456684,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Adilabad,10,Telangana,32.890753944202615,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Adilabad,11,Telangana,30.223401840321788,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Adilabad,12,Telangana,31.22244090583505,"{""type"":""MultiPoint"",""coordinates"":[]}"

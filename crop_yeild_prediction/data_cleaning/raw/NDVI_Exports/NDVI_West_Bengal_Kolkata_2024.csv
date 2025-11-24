@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.21453649565814642,Kolkata,1,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.26476666822839867,Kolkata,2,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.28454808618418803,Kolkata,3,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.29290433287957646,Kolkata,4,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.28478427541869794,Kolkata,5,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3186916683776887,Kolkata,6,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kolkata,7,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kolkata,8,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,-0.02753483932828952,Kolkata,9,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.09394040808681682,Kolkata,10,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2173469620590046,Kolkata,11,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2561075048154251,Kolkata,12,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

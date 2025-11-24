@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6384884016157639,Ernakulam,1,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.593514102473088,Ernakulam,2,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5072333803984076,Ernakulam,3,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5432859365885644,Ernakulam,4,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5859209229111743,Ernakulam,5,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Ernakulam,6,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Ernakulam,7,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Ernakulam,8,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7281625775351579,Ernakulam,9,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Ernakulam,10,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6495060481438171,Ernakulam,11,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6312204982556298,Ernakulam,12,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

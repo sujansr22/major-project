@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Satara,1,0.04061585719350757,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Satara,2,0.0,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Satara,3,0.18869273485387014,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Satara,4,13.185597424557363,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Satara,5,91.18962666029829,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Satara,6,238.68546482574038,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Satara,7,400.94521901676404,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Satara,8,241.6800600128482,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Satara,9,205.95340468410166,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Satara,10,160.20925816414413,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Satara,11,15.952229500504702,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Satara,12,6.184698600103493,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

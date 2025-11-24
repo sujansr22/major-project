@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5522006374484549,Virudunagar,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.470568025316099,Virudunagar,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3816119894743969,Virudunagar,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3776297961372654,Virudunagar,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3425975426658064,Virudunagar,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Virudunagar,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Virudunagar,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Virudunagar,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.3334940316354872,Virudunagar,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3386817918338051,Virudunagar,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,,Virudunagar,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4711603064623141,Virudunagar,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

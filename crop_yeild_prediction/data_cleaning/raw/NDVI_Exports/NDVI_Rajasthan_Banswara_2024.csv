@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5056290588349251,Banswara,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.43383553145261966,Banswara,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2988381377234873,Banswara,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2264709760492542,Banswara,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2036645859857629,Banswara,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.17585374559034686,Banswara,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Banswara,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Banswara,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6600619504783822,Banswara,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5156772044364719,Banswara,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.39632081797892155,Banswara,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3855304188220368,Banswara,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

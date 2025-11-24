@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Korba,1,Chhattisgarh,25.8320001047495,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Korba,2,Chhattisgarh,29.34296388760378,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Korba,3,Chhattisgarh,33.618675966096085,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Korba,4,Chhattisgarh,37.992252900252296,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Korba,5,Chhattisgarh,40.85337686257736,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Korba,6,Chhattisgarh,38.32812349968137,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Korba,7,Chhattisgarh,31.67207901605287,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Korba,8,Chhattisgarh,30.35055560890023,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Korba,9,Chhattisgarh,31.32996709119318,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Korba,10,Chhattisgarh,32.526224914672795,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Korba,11,Chhattisgarh,28.30077252769317,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Korba,12,Chhattisgarh,27.33407938267619,"{""type"":""MultiPoint"",""coordinates"":[]}"

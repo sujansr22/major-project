@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bhind,1,Madhya_Pradesh,20.650777033372982,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bhind,2,Madhya_Pradesh,26.672349884165044,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bhind,3,Madhya_Pradesh,33.09929998121596,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bhind,4,Madhya_Pradesh,39.561606662075015,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bhind,5,Madhya_Pradesh,43.028938701396285,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bhind,6,Madhya_Pradesh,41.26386074760505,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bhind,7,Madhya_Pradesh,35.072507670152156,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bhind,8,Madhya_Pradesh,32.52457454135619,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bhind,9,Madhya_Pradesh,33.000018784046084,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bhind,10,Madhya_Pradesh,35.21532778160415,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bhind,11,Madhya_Pradesh,31.128128482875184,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bhind,12,Madhya_Pradesh,24.987971949157842,"{""type"":""MultiPoint"",""coordinates"":[]}"

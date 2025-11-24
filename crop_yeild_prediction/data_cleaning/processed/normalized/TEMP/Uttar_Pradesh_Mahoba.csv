@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Mahoba,1,Uttar_Pradesh,22.07428986603498,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mahoba,2,Uttar_Pradesh,27.616828234170026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mahoba,3,Uttar_Pradesh,34.306801759659216,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mahoba,4,Uttar_Pradesh,40.6605211298445,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mahoba,5,Uttar_Pradesh,44.1455819415968,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mahoba,6,Uttar_Pradesh,42.26562294723011,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mahoba,7,Uttar_Pradesh,34.67702689252938,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mahoba,8,Uttar_Pradesh,32.12009076975135,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mahoba,9,Uttar_Pradesh,33.485900830065475,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mahoba,10,Uttar_Pradesh,35.27416645102214,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mahoba,11,Uttar_Pradesh,30.51962696817084,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mahoba,12,Uttar_Pradesh,25.50944124848217,"{""type"":""MultiPoint"",""coordinates"":[]}"

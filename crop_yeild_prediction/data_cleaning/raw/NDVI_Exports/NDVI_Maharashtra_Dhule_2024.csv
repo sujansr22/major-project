@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3561833508889,Dhule,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3159725568766785,Dhule,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2539405129645836,Dhule,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.19709204112106143,Dhule,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1673965941360237,Dhule,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.13009720614431966,Dhule,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Dhule,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Dhule,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Dhule,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5492230647589263,Dhule,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.45947207780159627,Dhule,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3474428396502265,Dhule,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

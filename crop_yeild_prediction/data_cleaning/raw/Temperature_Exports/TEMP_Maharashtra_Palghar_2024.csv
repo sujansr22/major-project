@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Palghar,1,Maharashtra,29.92512568921892,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Palghar,2,Maharashtra,31.297183456536423,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Palghar,3,Maharashtra,32.91715782146055,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Palghar,4,Maharashtra,36.40474138407312,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Palghar,5,Maharashtra,36.497293952553036,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Palghar,6,Maharashtra,33.512713671672145,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Palghar,7,Maharashtra,30.571233467033544,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Palghar,8,Maharashtra,30.52227047214949,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Palghar,9,Maharashtra,30.02168263334109,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Palghar,10,Maharashtra,32.94630114584371,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Palghar,11,Maharashtra,32.31872244505588,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Palghar,12,Maharashtra,30.710258450182884,"{""type"":""MultiPoint"",""coordinates"":[]}"

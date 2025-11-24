@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Sangli,1,0.0,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sangli,2,0.0,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sangli,3,0.5894243302679418,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sangli,4,26.832178784183785,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sangli,5,87.51538428249084,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sangli,6,130.21643178684718,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sangli,7,188.18583781436763,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sangli,8,184.8828865937806,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sangli,9,181.41909732969197,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sangli,10,120.62229547004516,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sangli,11,11.461729136643086,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sangli,12,2.786882314922132,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

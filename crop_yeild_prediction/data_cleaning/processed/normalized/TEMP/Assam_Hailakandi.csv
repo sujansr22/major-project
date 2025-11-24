@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Hailakandi,1,Assam,24.3951661760314,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hailakandi,2,Assam,26.847233243739066,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hailakandi,3,Assam,30.260975297580934,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hailakandi,4,Assam,34.00129698365973,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hailakandi,5,Assam,32.574559494859,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hailakandi,6,Assam,32.09131788898843,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hailakandi,7,Assam,33.13074363240753,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hailakandi,8,Assam,31.867485814241224,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hailakandi,9,Assam,33.8177737958104,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hailakandi,10,Assam,31.86258799436836,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hailakandi,11,Assam,29.87986262212552,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hailakandi,12,Assam,26.617948717948707,"{""type"":""MultiPoint"",""coordinates"":[]}"

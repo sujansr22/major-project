@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Chhatarpur,1,15.36984224131569,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chhatarpur,2,16.87495922224579,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chhatarpur,3,11.369417012455633,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chhatarpur,4,2.4255081167215433,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chhatarpur,5,6.599483631200828,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chhatarpur,6,118.57323738948806,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chhatarpur,7,391.9433090721769,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chhatarpur,8,448.74536697785356,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chhatarpur,9,309.8302809955355,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chhatarpur,10,11.563112096123163,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chhatarpur,11,0.2214819313167504,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chhatarpur,12,11.759511922133939,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

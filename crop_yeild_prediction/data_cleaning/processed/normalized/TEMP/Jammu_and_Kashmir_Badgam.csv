@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Badgam,1,Jammu_and_Kashmir,4.499086798475043,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Badgam,2,Jammu_and_Kashmir,2.889906020037237,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Badgam,3,Jammu_and_Kashmir,8.933362886780746,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Badgam,4,Jammu_and_Kashmir,13.98459526553773,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Badgam,5,Jammu_and_Kashmir,21.28126163666992,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Badgam,6,Jammu_and_Kashmir,24.0603732600408,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Badgam,7,Jammu_and_Kashmir,26.533726394183883,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Badgam,8,Jammu_and_Kashmir,24.264487099920217,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Badgam,9,Jammu_and_Kashmir,24.336497029878547,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Badgam,10,Jammu_and_Kashmir,20.111286461565744,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Badgam,11,Jammu_and_Kashmir,13.151675680468134,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Badgam,12,Jammu_and_Kashmir,3.384471141058605,"{""type"":""MultiPoint"",""coordinates"":[]}"

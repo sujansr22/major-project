@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Ranchi,1,11.29873932056887,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ranchi,2,35.14798890412547,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ranchi,3,55.27149543070566,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ranchi,4,12.416454424545952,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ranchi,5,52.13721105497198,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ranchi,6,138.68788417888464,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ranchi,7,271.8412942707314,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ranchi,8,468.3857393835995,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ranchi,9,295.7435440292478,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ranchi,10,82.22138118945183,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ranchi,11,1.5371095416993024,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ranchi,12,0.0,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

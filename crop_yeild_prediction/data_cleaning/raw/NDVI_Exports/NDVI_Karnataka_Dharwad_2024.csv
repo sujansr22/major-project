@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.35898975652873777,Dharwad,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.28441714427045417,Dharwad,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.24932973048528542,Dharwad,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.25486177311413905,Dharwad,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.25925879369328764,Dharwad,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Dharwad,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Dharwad,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Dharwad,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Dharwad,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4976881279609018,Dharwad,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.46800735911618746,Dharwad,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.51012016293154,Dharwad,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

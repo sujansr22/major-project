@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3533501032793476,Bemetara,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.48896463059044026,Bemetara,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.41399288801422124,Bemetara,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3595702769013386,Bemetara,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.26442327614317174,Bemetara,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.18556963702742205,Bemetara,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bemetara,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bemetara,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Bemetara,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.651217704198301,Bemetara,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.394912608278391,Bemetara,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.295320045122805,Bemetara,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

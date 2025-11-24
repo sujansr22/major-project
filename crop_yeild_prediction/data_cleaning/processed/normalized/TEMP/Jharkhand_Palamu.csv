@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Palamu,1,Jharkhand,23.228299568717304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Palamu,2,Jharkhand,27.345920731005,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Palamu,3,Jharkhand,32.53978423066586,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Palamu,4,Jharkhand,39.67021973662321,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Palamu,5,Jharkhand,41.55967186680148,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Palamu,6,Jharkhand,40.28947516605025,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Palamu,7,Jharkhand,33.79834781607137,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Palamu,8,Jharkhand,31.977301987483845,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Palamu,9,Jharkhand,32.40229974788519,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Palamu,10,Jharkhand,33.198926272411995,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Palamu,11,Jharkhand,29.53036639834142,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Palamu,12,Jharkhand,26.595747322079895,"{""type"":""MultiPoint"",""coordinates"":[]}"

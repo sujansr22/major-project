@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Hingoli,1,Maharashtra,30.62889547217655,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hingoli,2,Maharashtra,34.43148262053903,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hingoli,3,Maharashtra,38.104064622221124,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hingoli,4,Maharashtra,38.823338312642015,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hingoli,5,Maharashtra,40.85601596726209,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hingoli,6,Maharashtra,36.10282063191194,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hingoli,7,Maharashtra,30.236891656101353,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hingoli,8,Maharashtra,30.359647515157604,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hingoli,9,Maharashtra,30.410327253555618,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hingoli,10,Maharashtra,32.86872701254034,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hingoli,11,Maharashtra,30.697660143353875,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hingoli,12,Maharashtra,31.18597592357808,"{""type"":""MultiPoint"",""coordinates"":[]}"

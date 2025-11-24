@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kangra,1,Himachal_Pradesh,11.473260080064652,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kangra,2,Himachal_Pradesh,14.139772252305807,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kangra,3,Himachal_Pradesh,19.657182133137685,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kangra,4,Himachal_Pradesh,24.450354346432853,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kangra,5,Himachal_Pradesh,30.757824879485078,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kangra,6,Himachal_Pradesh,32.797934294976,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kangra,7,Himachal_Pradesh,29.41752412620865,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kangra,8,Himachal_Pradesh,27.444643006418175,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kangra,9,Himachal_Pradesh,27.70976194235717,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kangra,10,Himachal_Pradesh,25.944613284043736,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kangra,11,Himachal_Pradesh,21.03283672199365,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kangra,12,Himachal_Pradesh,14.251105765211827,"{""type"":""MultiPoint"",""coordinates"":[]}"

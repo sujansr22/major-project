@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ratlam,1,Madhya_Pradesh,26.204019179744662,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ratlam,2,Madhya_Pradesh,30.364678096779176,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ratlam,3,Madhya_Pradesh,34.51106166787631,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ratlam,4,Madhya_Pradesh,37.59656501719276,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ratlam,5,Madhya_Pradesh,40.82965721560554,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ratlam,6,Madhya_Pradesh,36.99452330243792,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ratlam,7,Madhya_Pradesh,30.952582483610364,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ratlam,8,Madhya_Pradesh,29.014286054231565,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ratlam,9,Madhya_Pradesh,30.542241840874738,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ratlam,10,Madhya_Pradesh,33.35340107320902,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ratlam,11,Madhya_Pradesh,30.81895249086821,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ratlam,12,Madhya_Pradesh,27.528507858698102,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6259197954778912,Hisar,1,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6730427646188986,Hisar,2,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.638384473218534,Hisar,3,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2522507052201033,Hisar,4,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1518827257596367,Hisar,5,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1479797721518994,Hisar,6,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.2625766947704085,Hisar,7,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5310028907723164,Hisar,8,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5083745134300752,Hisar,9,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4471009120386761,Hisar,10,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.1919206688872856,Hisar,11,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3133102630723152,Hisar,12,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"

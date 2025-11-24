@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Latehar,1,Jharkhand,22.983400163611257,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Latehar,2,Jharkhand,26.73659125350356,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Latehar,3,Jharkhand,32.03287513243122,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Latehar,4,Jharkhand,38.43634449555433,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Latehar,5,Jharkhand,40.07125538106671,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Latehar,6,Jharkhand,37.75631579653198,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Latehar,7,Jharkhand,31.62144246114234,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Latehar,8,Jharkhand,30.314529215336528,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Latehar,9,Jharkhand,30.955902745182183,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Latehar,10,Jharkhand,31.365240656054294,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Latehar,11,Jharkhand,27.38943500476082,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Latehar,12,Jharkhand,25.53783979508362,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4451811814247245,Bid,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.309861144643596,Bid,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2430757855779365,Bid,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.228272941705891,Bid,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1866124588532732,Bid,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1626891390067951,Bid,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bid,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bid,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.593421668271135,Bid,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5193139928250382,Bid,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4801241945268881,Bid,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4291045024479645,Bid,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

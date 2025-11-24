@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Gulbarga,1,Karnataka,31.611746568638114,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Gulbarga,2,Karnataka,34.224654688621584,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Gulbarga,3,Karnataka,37.84078372087966,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Gulbarga,4,Karnataka,39.84366475975032,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Gulbarga,5,Karnataka,39.31085528462357,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Gulbarga,6,Karnataka,33.70780458094968,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Gulbarga,7,Karnataka,30.44498836273464,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Gulbarga,8,Karnataka,31.369897548561102,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Gulbarga,9,Karnataka,30.557728449307195,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Gulbarga,10,Karnataka,31.784851978335094,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Gulbarga,11,Karnataka,30.5339655884976,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Gulbarga,12,Karnataka,31.503055597850885,"{""type"":""MultiPoint"",""coordinates"":[]}"

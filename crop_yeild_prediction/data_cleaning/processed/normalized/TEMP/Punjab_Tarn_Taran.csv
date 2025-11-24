@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Tarn_Taran,1,Punjab,15.66637119744787,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tarn_Taran,2,Punjab,23.430121909536265,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tarn_Taran,3,Punjab,28.84141961945993,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tarn_Taran,4,Punjab,33.81117466104589,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tarn_Taran,5,Punjab,40.88414948159959,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tarn_Taran,6,Punjab,42.08690896661728,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tarn_Taran,7,Punjab,37.14244730545742,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tarn_Taran,8,Punjab,34.24923778056281,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tarn_Taran,9,Punjab,34.621515324142614,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tarn_Taran,10,Punjab,34.14958869773268,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tarn_Taran,11,Punjab,28.368766093198115,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tarn_Taran,12,Punjab,21.007772587444443,"{""type"":""MultiPoint"",""coordinates"":[]}"

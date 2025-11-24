@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Daman,1,Daman_and_Diu,30.572036474164133,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Daman,2,Daman_and_Diu,32.10344478216819,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Daman,3,Daman_and_Diu,33.603748733535966,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Daman,4,Daman_and_Diu,35.82340425531915,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Daman,5,Daman_and_Diu,36.05815602836879,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Daman,6,Daman_and_Diu,34.07497467071936,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Daman,7,Daman_and_Diu,31.171225937183387,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Daman,8,Daman_and_Diu,31.11914893617021,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Daman,9,Daman_and_Diu,31.05734549138804,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Daman,10,Daman_and_Diu,33.75552178318135,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Daman,11,Daman_and_Diu,33.26068895643364,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Daman,12,Daman_and_Diu,30.691388044579536,"{""type"":""MultiPoint"",""coordinates"":[]}"

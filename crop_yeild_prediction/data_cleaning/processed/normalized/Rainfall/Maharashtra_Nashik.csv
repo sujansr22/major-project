@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Nashik,1,1.0229438036363232,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nashik,2,1.179126870606911,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nashik,3,0.0,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nashik,4,2.9328994839211693,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nashik,5,3.620719870288261,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nashik,6,190.55047496186825,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nashik,7,231.6102653891905,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nashik,8,240.82090958333265,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nashik,9,228.1276193710292,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nashik,10,113.92226865652798,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nashik,11,1.5462438302935897,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nashik,12,4.163365733448015,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

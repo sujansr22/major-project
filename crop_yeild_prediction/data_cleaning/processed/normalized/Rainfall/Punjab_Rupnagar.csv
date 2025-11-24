@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Rupnagar,1,29.936436227491036,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Rupnagar,2,51.75075551172616,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Rupnagar,3,65.3059971588939,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Rupnagar,4,12.053731538709918,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Rupnagar,5,17.529257448303944,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Rupnagar,6,47.30700602775072,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Rupnagar,7,281.03333329581454,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Rupnagar,8,418.78735216066366,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Rupnagar,9,146.5374633048125,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Rupnagar,10,11.73556764203446,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Rupnagar,11,2.118708167330474,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Rupnagar,12,30.937262631009578,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

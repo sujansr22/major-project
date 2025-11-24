@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ramgarh,1,Jharkhand,23.99382984159427,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ramgarh,2,Jharkhand,27.807392267075432,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ramgarh,3,Jharkhand,32.637029466871034,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ramgarh,4,Jharkhand,39.590022994379126,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ramgarh,5,Jharkhand,39.58145545903592,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ramgarh,6,Jharkhand,38.718114460909554,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ramgarh,7,Jharkhand,32.0992037131664,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ramgarh,8,Jharkhand,31.22128257537046,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ramgarh,9,Jharkhand,31.753381025378964,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ramgarh,10,Jharkhand,32.184427695452214,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ramgarh,11,Jharkhand,28.447070345767344,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ramgarh,12,Jharkhand,26.27205331289387,"{""type"":""MultiPoint"",""coordinates"":[]}"

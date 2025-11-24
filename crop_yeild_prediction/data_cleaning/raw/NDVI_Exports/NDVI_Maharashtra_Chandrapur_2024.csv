@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4448224458049536,Chandrapur,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.37344091379285643,Chandrapur,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.29457048917073636,Chandrapur,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2867869109534673,Chandrapur,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2972353696917518,Chandrapur,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3148071976762003,Chandrapur,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Chandrapur,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Chandrapur,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5593423439019424,Chandrapur,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6311986701568719,Chandrapur,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5518144392548756,Chandrapur,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.49476360089562027,Chandrapur,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

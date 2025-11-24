@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Anantapur,1,Andhra_Pradesh,32.90979876525759,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Anantapur,2,Andhra_Pradesh,35.8046593461835,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Anantapur,3,Andhra_Pradesh,39.353998146315476,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Anantapur,4,Andhra_Pradesh,40.24326342743144,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Anantapur,5,Andhra_Pradesh,38.21570447869055,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Anantapur,6,Andhra_Pradesh,33.29188368914656,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Anantapur,7,Andhra_Pradesh,31.907813437642385,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Anantapur,8,Andhra_Pradesh,32.452556356724344,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Anantapur,9,Andhra_Pradesh,32.18664027522507,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Anantapur,10,Andhra_Pradesh,32.01688392478441,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Anantapur,11,Andhra_Pradesh,31.267809667436474,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Anantapur,12,Andhra_Pradesh,31.29055594828538,"{""type"":""MultiPoint"",""coordinates"":[]}"

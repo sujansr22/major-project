@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Hanumangarh,1,Rajasthan,18.49313359986263,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hanumangarh,2,Rajasthan,25.312849206543866,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hanumangarh,3,Rajasthan,31.69975227490125,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hanumangarh,4,Rajasthan,37.275497289740244,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hanumangarh,5,Rajasthan,43.21079014495595,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hanumangarh,6,Rajasthan,42.17239888646341,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hanumangarh,7,Rajasthan,38.99983076206125,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hanumangarh,8,Rajasthan,34.95565414142403,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hanumangarh,9,Rajasthan,35.98338279659559,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hanumangarh,10,Rajasthan,37.30709266390326,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hanumangarh,11,Rajasthan,31.694688626719955,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hanumangarh,12,Rajasthan,23.44175271639155,"{""type"":""MultiPoint"",""coordinates"":[]}"

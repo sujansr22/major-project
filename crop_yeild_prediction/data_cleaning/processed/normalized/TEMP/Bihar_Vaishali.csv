@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Vaishali,1,Bihar,21.66263973328104,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Vaishali,2,Bihar,25.40307063009552,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Vaishali,3,Bihar,30.92708934524976,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Vaishali,4,Bihar,36.66322528226822,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Vaishali,5,Bihar,36.95572801389629,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Vaishali,6,Bihar,37.48731123749753,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Vaishali,7,Bihar,33.94829238225981,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Vaishali,8,Bihar,32.91825007704592,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Vaishali,9,Bihar,33.131614041969016,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Vaishali,10,Bihar,33.239175748746256,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Vaishali,11,Bihar,30.341024850811078,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Vaishali,12,Bihar,25.393082677275647,"{""type"":""MultiPoint"",""coordinates"":[]}"

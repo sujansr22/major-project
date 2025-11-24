@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Bijapur,1,0.0126194786081057,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bijapur,2,0.0,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bijapur,3,0.0867381738239604,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bijapur,4,38.32077062308139,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bijapur,5,74.00909108950844,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bijapur,6,90.60501316681804,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bijapur,7,102.73882735012918,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bijapur,8,90.49050012804562,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bijapur,9,171.68737021135584,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bijapur,10,111.83840171573092,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bijapur,11,8.316319839402984,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bijapur,12,0.8344007331138515,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

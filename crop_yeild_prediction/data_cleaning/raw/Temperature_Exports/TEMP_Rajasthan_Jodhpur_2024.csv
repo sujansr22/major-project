@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jodhpur,1,Rajasthan,22.85982729417757,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jodhpur,2,Rajasthan,27.559672113492418,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jodhpur,3,Rajasthan,33.01547670331608,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jodhpur,4,Rajasthan,37.94954131135021,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jodhpur,5,Rajasthan,43.6230778644788,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jodhpur,6,Rajasthan,41.08024261056012,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jodhpur,7,Rajasthan,38.0719350590862,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jodhpur,8,Rajasthan,33.3205854277015,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jodhpur,9,Rajasthan,35.63426237774014,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jodhpur,10,Rajasthan,36.78911972899675,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jodhpur,11,Rajasthan,32.38810885166295,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jodhpur,12,Rajasthan,24.712819050509594,"{""type"":""MultiPoint"",""coordinates"":[]}"

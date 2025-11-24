@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Chandrapur,1,Maharashtra,31.25881620971424,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chandrapur,2,Maharashtra,33.88472406570161,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chandrapur,3,Maharashtra,37.876506698743206,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chandrapur,4,Maharashtra,39.624764610726274,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chandrapur,5,Maharashtra,41.358336098552456,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chandrapur,6,Maharashtra,38.264923887345006,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chandrapur,7,Maharashtra,30.868674561367147,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chandrapur,8,Maharashtra,31.30057447426274,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chandrapur,9,Maharashtra,31.578948732838377,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chandrapur,10,Maharashtra,33.09120297399312,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chandrapur,11,Maharashtra,29.9791820481978,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chandrapur,12,Maharashtra,30.932667779667362,"{""type"":""MultiPoint"",""coordinates"":[]}"

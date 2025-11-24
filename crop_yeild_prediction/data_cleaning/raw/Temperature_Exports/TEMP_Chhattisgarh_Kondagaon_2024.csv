@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kondagaon,1,Chhattisgarh,29.03550308812684,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kondagaon,2,Chhattisgarh,31.784413025442483,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kondagaon,3,Chhattisgarh,35.14418441187317,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kondagaon,4,Chhattisgarh,37.375775488569346,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kondagaon,5,Chhattisgarh,37.5522435011062,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kondagaon,6,Chhattisgarh,33.98042841998528,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kondagaon,7,Chhattisgarh,28.121851954277297,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kondagaon,8,Chhattisgarh,28.795723866150432,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kondagaon,9,Chhattisgarh,29.443947040929196,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kondagaon,10,Chhattisgarh,30.944065726401174,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kondagaon,11,Chhattisgarh,28.04504056047198,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kondagaon,12,Chhattisgarh,28.570941648230082,"{""type"":""MultiPoint"",""coordinates"":[]}"

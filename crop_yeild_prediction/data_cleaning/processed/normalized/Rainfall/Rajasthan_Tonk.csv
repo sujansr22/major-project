@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Tonk,1,5.117242915151078,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tonk,2,0.4524977357065723,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tonk,3,0.2702608217589858,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tonk,4,1.7905891261759237,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tonk,5,5.293107099016025,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tonk,6,83.92603141754505,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tonk,7,285.5739015841677,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tonk,8,462.7089215957431,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tonk,9,217.49580186438249,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tonk,10,8.253498188353458,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tonk,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tonk,12,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

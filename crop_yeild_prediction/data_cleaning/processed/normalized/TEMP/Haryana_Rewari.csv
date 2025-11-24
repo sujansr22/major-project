@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Rewari,1,Haryana,18.730169491525423,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Rewari,2,Haryana,24.447523662777908,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Rewari,3,Haryana,30.9863878494387,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Rewari,4,Haryana,37.01294298921419,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Rewari,5,Haryana,41.52593880695576,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Rewari,6,Haryana,40.72403697996919,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Rewari,7,Haryana,35.85657935285053,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Rewari,8,Haryana,33.11305745102356,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Rewari,9,Haryana,33.32580673563726,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Rewari,10,Haryana,35.10311688311688,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Rewari,11,Haryana,30.18038740920096,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Rewari,12,Haryana,23.03139775478759,"{""type"":""MultiPoint"",""coordinates"":[]}"

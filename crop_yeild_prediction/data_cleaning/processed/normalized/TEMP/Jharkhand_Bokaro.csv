@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bokaro,1,Jharkhand,24.12307278272829,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bokaro,2,Jharkhand,28.28030819528336,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bokaro,3,Jharkhand,33.07165041963197,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bokaro,4,Jharkhand,40.1631800330921,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bokaro,5,Jharkhand,39.94514482786116,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bokaro,6,Jharkhand,39.05371289595912,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bokaro,7,Jharkhand,32.623284093854,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bokaro,8,Jharkhand,31.693844068337206,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bokaro,9,Jharkhand,32.205693439387574,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bokaro,10,Jharkhand,32.587393098498865,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bokaro,11,Jharkhand,29.029832745250463,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bokaro,12,Jharkhand,26.526882363494973,"{""type"":""MultiPoint"",""coordinates"":[]}"

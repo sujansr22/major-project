@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kapurthala,1,Punjab,16.307929032258066,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kapurthala,2,Punjab,23.31617419354838,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kapurthala,3,Punjab,28.926212903225796,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kapurthala,4,Punjab,34.14653870967743,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kapurthala,5,Punjab,40.890096774193545,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kapurthala,6,Punjab,41.646745161290326,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kapurthala,7,Punjab,36.43866129032257,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kapurthala,8,Punjab,33.95228387096775,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kapurthala,9,Punjab,34.20636129032259,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kapurthala,10,Punjab,33.64345483870968,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kapurthala,11,Punjab,28.34224516129033,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kapurthala,12,Punjab,21.435619354838714,"{""type"":""MultiPoint"",""coordinates"":[]}"

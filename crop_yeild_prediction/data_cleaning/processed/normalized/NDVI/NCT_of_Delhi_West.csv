@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3482134988914307,West,1,NCT_of_Delhi,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3855286269153228,West,2,NCT_of_Delhi,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.376277009740755,West,3,NCT_of_Delhi,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2627620697930826,West,4,NCT_of_Delhi,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2285983343582716,West,5,NCT_of_Delhi,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2285612098267523,West,6,NCT_of_Delhi,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,West,7,NCT_of_Delhi,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.3816902453148,West,8,NCT_of_Delhi,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.3677291030798909,West,9,NCT_of_Delhi,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3717667300779231,West,10,NCT_of_Delhi,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2527112863620676,West,11,NCT_of_Delhi,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3132479312610111,West,12,NCT_of_Delhi,"{""type"":""MultiPoint"",""coordinates"":[]}"

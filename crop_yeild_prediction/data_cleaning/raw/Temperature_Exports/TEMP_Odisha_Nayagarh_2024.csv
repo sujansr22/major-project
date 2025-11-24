@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Nayagarh,1,Odisha,26.976074311223336,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nayagarh,2,Odisha,30.027229411853114,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nayagarh,3,Odisha,33.1806721678616,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nayagarh,4,Odisha,36.851128045572715,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nayagarh,5,Odisha,36.9098886233485,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nayagarh,6,Odisha,35.629583201815684,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nayagarh,7,Odisha,31.230421908583963,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nayagarh,8,Odisha,31.289401932933515,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nayagarh,9,Odisha,32.10807292840931,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nayagarh,10,Odisha,32.1719063293803,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nayagarh,11,Odisha,28.642906314349705,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nayagarh,12,Odisha,27.494020832393907,"{""type"":""MultiPoint"",""coordinates"":[]}"

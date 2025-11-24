@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ernakulam,1,Kerala,32.71206844544382,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ernakulam,2,Kerala,34.02733704445113,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ernakulam,3,Kerala,34.54921710039211,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ernakulam,4,Kerala,34.851687827350744,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ernakulam,5,Kerala,32.98517838045355,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ernakulam,6,Kerala,30.46644363397043,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ernakulam,7,Kerala,29.422157018674408,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ernakulam,8,Kerala,30.025680752461135,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ernakulam,9,Kerala,30.83494392190198,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ernakulam,10,Kerala,31.122834343378948,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ernakulam,11,Kerala,31.481081525763006,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ernakulam,12,Kerala,31.692338278443515,"{""type"":""MultiPoint"",""coordinates"":[]}"

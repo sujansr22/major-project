@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Jamnagar,1,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jamnagar,2,0.7373342644843748,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jamnagar,3,0.04204797701450345,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jamnagar,4,0.23759483977255466,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jamnagar,5,0.49090414957667355,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jamnagar,6,85.32577210608314,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jamnagar,7,363.62389029005715,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jamnagar,8,279.7985989201431,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jamnagar,9,55.03569954165662,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jamnagar,10,46.26889432486025,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jamnagar,11,0.016366798793042845,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jamnagar,12,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

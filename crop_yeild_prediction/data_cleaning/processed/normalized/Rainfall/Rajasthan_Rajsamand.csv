@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Rajsamand,1,1.7873347889310005,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Rajsamand,2,0.4258573927180699,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Rajsamand,3,0.2218841637592503,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Rajsamand,4,2.9408639766519404,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Rajsamand,5,4.161882149621205,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Rajsamand,6,121.2615186009663,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Rajsamand,7,352.4942875892844,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Rajsamand,8,366.0286154363296,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Rajsamand,9,213.44483643587765,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Rajsamand,10,14.486158653012826,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Rajsamand,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Rajsamand,12,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

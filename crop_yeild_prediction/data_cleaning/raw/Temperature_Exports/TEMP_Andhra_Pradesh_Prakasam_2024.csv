@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Prakasam,1,Andhra_Pradesh,31.014358719736304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Prakasam,2,Andhra_Pradesh,33.7492927204929,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Prakasam,3,Andhra_Pradesh,36.23550921422396,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Prakasam,4,Andhra_Pradesh,38.240612502702156,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Prakasam,5,Andhra_Pradesh,39.36005931150025,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Prakasam,6,Andhra_Pradesh,36.45084474978386,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Prakasam,7,Andhra_Pradesh,33.65787194660613,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Prakasam,8,Andhra_Pradesh,34.554876986057096,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Prakasam,9,Andhra_Pradesh,33.13186439418506,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Prakasam,10,Andhra_Pradesh,32.815202118460924,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Prakasam,11,Andhra_Pradesh,30.90061067877217,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Prakasam,12,Andhra_Pradesh,30.4721414964332,"{""type"":""MultiPoint"",""coordinates"":[]}"

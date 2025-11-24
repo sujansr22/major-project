@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4818711941088072,Pudukkottai,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3275600777485142,Pudukkottai,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3030279847051719,Pudukkottai,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2816007052285307,Pudukkottai,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2499125763790621,Pudukkottai,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4184711164070383,Pudukkottai,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Pudukkottai,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.4739736752956614,Pudukkottai,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.3934355506249954,Pudukkottai,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4727381442382163,Pudukkottai,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5006243623538843,Pudukkottai,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5100677002846682,Pudukkottai,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

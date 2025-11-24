@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jalpaiguri,1,West_Bengal,22.826161849710978,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jalpaiguri,2,West_Bengal,25.652505367464904,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jalpaiguri,3,West_Bengal,29.859935590421134,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jalpaiguri,4,West_Bengal,33.7931147811726,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jalpaiguri,5,West_Bengal,33.48595375722544,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jalpaiguri,6,West_Bengal,32.05016184971097,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jalpaiguri,7,West_Bengal,32.84860280759703,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jalpaiguri,8,West_Bengal,32.98131957060281,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jalpaiguri,9,West_Bengal,33.343106523534246,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jalpaiguri,10,West_Bengal,31.799887696118923,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jalpaiguri,11,West_Bengal,29.292863748967797,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jalpaiguri,12,West_Bengal,26.005484723369115,"{""type"":""MultiPoint"",""coordinates"":[]}"

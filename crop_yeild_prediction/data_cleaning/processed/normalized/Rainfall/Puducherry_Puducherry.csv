@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Puducherry,1,100.98092355881444,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Puducherry,2,0.0,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Puducherry,3,0.0,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Puducherry,4,2.784455571216574,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Puducherry,5,74.79444056482242,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Puducherry,6,153.33308799802188,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Puducherry,7,80.39152320262811,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Puducherry,8,132.23708137844227,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Puducherry,9,80.4865274663562,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Puducherry,10,261.0477650305116,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Puducherry,11,303.63680987397584,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Puducherry,12,244.68640481932133,Puducherry,"{""type"":""MultiPoint"",""coordinates"":[]}"

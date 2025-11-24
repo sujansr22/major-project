@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jaunpur,1,Uttar_Pradesh,21.109023920506893,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jaunpur,2,Uttar_Pradesh,26.71080888715217,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jaunpur,3,Uttar_Pradesh,32.81888798950512,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jaunpur,4,Uttar_Pradesh,40.43277974711811,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jaunpur,5,Uttar_Pradesh,41.41891590141515,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jaunpur,6,Uttar_Pradesh,40.74608675021632,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jaunpur,7,Uttar_Pradesh,34.8686102660005,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jaunpur,8,Uttar_Pradesh,32.95905881039439,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jaunpur,9,Uttar_Pradesh,33.440278281742806,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jaunpur,10,Uttar_Pradesh,34.91867446339352,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jaunpur,11,Uttar_Pradesh,31.034088815697675,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jaunpur,12,Uttar_Pradesh,25.39969715577637,"{""type"":""MultiPoint"",""coordinates"":[]}"

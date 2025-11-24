@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Sikar,1,5.368284579192614,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sikar,2,7.683524265825374,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sikar,3,0.937143269639503,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sikar,4,5.286301891651902,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sikar,5,10.423712800321521,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sikar,6,62.06058161539003,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sikar,7,304.5536582641307,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sikar,8,250.959397396475,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sikar,9,116.43461810652902,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sikar,10,12.271370100307125,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sikar,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sikar,12,1.5333599726346956,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

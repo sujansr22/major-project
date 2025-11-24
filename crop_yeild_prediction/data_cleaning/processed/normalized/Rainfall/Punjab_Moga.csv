@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Moga,1,19.206918616927947,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Moga,2,24.498730945040897,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Moga,3,47.89074013366186,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Moga,4,9.117568777297295,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Moga,5,16.807819842660155,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Moga,6,20.11990384038546,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Moga,7,173.21484133890087,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Moga,8,243.4695474512736,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Moga,9,75.67087303754137,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Moga,10,13.37282730246744,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Moga,11,0.0,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Moga,12,7.971838787364971,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

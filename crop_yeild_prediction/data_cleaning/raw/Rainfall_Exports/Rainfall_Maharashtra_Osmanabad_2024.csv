@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Osmanabad,1,0.0,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Osmanabad,2,0.3091580967310793,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Osmanabad,3,0.16050134617240477,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Osmanabad,4,29.343725266148713,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Osmanabad,5,33.763894692555695,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Osmanabad,6,199.40639023659375,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Osmanabad,7,165.2216024469774,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Osmanabad,8,176.93106576290228,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Osmanabad,9,203.9736224937563,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Osmanabad,10,105.49855902460163,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Osmanabad,11,6.3766848663710425,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Osmanabad,12,1.0537857393526615,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

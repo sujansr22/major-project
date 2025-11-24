@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sheohar,1,Bihar,21.955086897090407,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sheohar,2,Bihar,25.325825034173008,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sheohar,3,Bihar,31.093302089435657,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sheohar,4,Bihar,36.90511618824448,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sheohar,5,Bihar,35.86088654559655,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sheohar,6,Bihar,35.46151142355008,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sheohar,7,Bihar,33.70678578402656,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sheohar,8,Bihar,33.157459480570196,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sheohar,9,Bihar,33.24010935364186,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sheohar,10,Bihar,33.29353641866823,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sheohar,11,Bihar,30.178363600859207,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sheohar,12,Bihar,25.12270064440538,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Chhatarpur,1,Madhya_Pradesh,22.78544476850164,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chhatarpur,2,Madhya_Pradesh,27.69843888339152,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chhatarpur,3,Madhya_Pradesh,33.83173272225408,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chhatarpur,4,Madhya_Pradesh,39.49596700692676,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chhatarpur,5,Madhya_Pradesh,43.191717228269376,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chhatarpur,6,Madhya_Pradesh,40.80659926566327,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chhatarpur,7,Madhya_Pradesh,33.59539932816001,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chhatarpur,8,Madhya_Pradesh,31.26926787667308,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chhatarpur,9,Madhya_Pradesh,32.70888430290089,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chhatarpur,10,Madhya_Pradesh,34.43833589396385,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chhatarpur,11,Madhya_Pradesh,29.94868626634032,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chhatarpur,12,Madhya_Pradesh,25.518786130930685,"{""type"":""MultiPoint"",""coordinates"":[]}"

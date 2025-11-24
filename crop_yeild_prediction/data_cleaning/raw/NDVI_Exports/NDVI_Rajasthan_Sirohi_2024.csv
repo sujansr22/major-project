@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.46756299298517123,Sirohi,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.40249712942975235,Sirohi,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3166752570072979,Sirohi,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.26398602121187975,Sirohi,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2522110329032282,Sirohi,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.21454279912308089,Sirohi,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Sirohi,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Sirohi,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5409365424802696,Sirohi,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5200893151015827,Sirohi,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4694491641886664,Sirohi,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4337310781971215,Sirohi,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.372997907535736,South_24_Parganas,1,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.39256828438513025,South_24_Parganas,2,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5069370514588348,South_24_Parganas,3,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.46472272771463824,South_24_Parganas,4,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4119533902683102,South_24_Parganas,5,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.47838423449024087,South_24_Parganas,6,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,South_24_Parganas,7,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,South_24_Parganas,8,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.3525554150903297,South_24_Parganas,9,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5392287253749836,South_24_Parganas,10,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4646901733185541,South_24_Parganas,11,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.45765999291507425,South_24_Parganas,12,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

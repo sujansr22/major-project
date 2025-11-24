@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.533992131246685,Erode,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4725351172568934,Erode,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.404273470197912,Erode,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3676776935649105,Erode,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3479888701978695,Erode,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5580507197830392,Erode,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Erode,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Erode,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5399967976156798,Erode,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5020629179006133,Erode,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,,Erode,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5760481054904583,Erode,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

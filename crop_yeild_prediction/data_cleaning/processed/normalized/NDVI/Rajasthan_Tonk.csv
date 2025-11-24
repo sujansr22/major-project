@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5612690089199497,Tonk,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.500417029244137,Tonk,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.304768731141374,Tonk,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.1884973326563972,Tonk,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1769956251544415,Tonk,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1358310508354535,Tonk,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3549547701106323,Tonk,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.4320834557091255,Tonk,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.3417501554962319,Tonk,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.252645403574502,Tonk,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2904715068711925,Tonk,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4514877032141482,Tonk,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

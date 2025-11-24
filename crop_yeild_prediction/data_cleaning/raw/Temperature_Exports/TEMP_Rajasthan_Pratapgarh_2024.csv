@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Pratapgarh,1,Rajasthan,25.66411097535062,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pratapgarh,2,Rajasthan,29.867868147046323,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pratapgarh,3,Rajasthan,34.296185720357,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pratapgarh,4,Rajasthan,37.67776110284742,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pratapgarh,5,Rajasthan,41.247123353166174,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pratapgarh,6,Rajasthan,37.39888440288992,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pratapgarh,7,Rajasthan,31.448638705907353,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pratapgarh,8,Rajasthan,29.59322141946449,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pratapgarh,9,Rajasthan,31.055928601784963,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pratapgarh,10,Rajasthan,34.072803336166615,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pratapgarh,11,Rajasthan,31.88467647683808,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pratapgarh,12,Rajasthan,27.632003028049297,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Malkangiri,1,Odisha,29.554745304496304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Malkangiri,2,Odisha,32.40769269859338,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Malkangiri,3,Odisha,35.302478860069925,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Malkangiri,4,Odisha,38.57625010163427,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Malkangiri,5,Odisha,38.15858809659321,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Malkangiri,6,Odisha,34.800773436864766,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Malkangiri,7,Odisha,29.600784616635497,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Malkangiri,8,Odisha,30.89004085698024,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Malkangiri,9,Odisha,30.60461927799007,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Malkangiri,10,Odisha,31.72806935523214,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Malkangiri,11,Odisha,29.17414423936905,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Malkangiri,12,Odisha,29.4481736320026,"{""type"":""MultiPoint"",""coordinates"":[]}"

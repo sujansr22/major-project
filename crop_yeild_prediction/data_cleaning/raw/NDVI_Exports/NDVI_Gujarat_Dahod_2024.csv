@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5126086111120872,Dahod,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4164411541583034,Dahod,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.29392320998497756,Dahod,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2616008615451137,Dahod,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2424283855527452,Dahod,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.20276800326463507,Dahod,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Dahod,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Dahod,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5165459607874747,Dahod,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5660092957240801,Dahod,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.46348392139797934,Dahod,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.46548839770704475,Dahod,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

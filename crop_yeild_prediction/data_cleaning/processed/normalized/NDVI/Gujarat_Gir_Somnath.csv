@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5575286385166919,Gir_Somnath,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.393205995862699,Gir_Somnath,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3229656717871106,Gir_Somnath,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3878785693611323,Gir_Somnath,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3585973136070223,Gir_Somnath,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Gir_Somnath,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Gir_Somnath,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Gir_Somnath,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.550732853605746,Gir_Somnath,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5811216014225401,Gir_Somnath,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.447501157498913,Gir_Somnath,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.507211870570084,Gir_Somnath,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

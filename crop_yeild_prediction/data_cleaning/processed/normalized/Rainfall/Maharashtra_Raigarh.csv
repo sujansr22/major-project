@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Raigarh,1,0.0127907855584123,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Raigarh,2,0.7233292930433206,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Raigarh,3,0.0013100737503138,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Raigarh,4,3.904787698723734,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Raigarh,5,19.140738302472304,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Raigarh,6,469.7915189506514,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Raigarh,7,1132.9597669430586,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Raigarh,8,649.8002088483764,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Raigarh,9,383.4845210220057,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Raigarh,10,175.47444378552964,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Raigarh,11,3.7970819805600105,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Raigarh,12,5.854557484557087,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

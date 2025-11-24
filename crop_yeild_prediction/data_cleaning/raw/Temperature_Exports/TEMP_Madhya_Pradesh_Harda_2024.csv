@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Harda,1,Madhya_Pradesh,27.41645492303934,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Harda,2,Madhya_Pradesh,31.377573208614013,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Harda,3,Madhya_Pradesh,35.76774283620118,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Harda,4,Madhya_Pradesh,38.66995741858924,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Harda,5,Madhya_Pradesh,41.591736763114724,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Harda,6,Madhya_Pradesh,37.549204216257735,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Harda,7,Madhya_Pradesh,30.21181285120939,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Harda,8,Madhya_Pradesh,29.77107779833164,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Harda,9,Madhya_Pradesh,30.42606540783916,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Harda,10,Madhya_Pradesh,33.389665282189114,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Harda,11,Madhya_Pradesh,29.90539422707759,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Harda,12,Madhya_Pradesh,28.6422044605773,"{""type"":""MultiPoint"",""coordinates"":[]}"

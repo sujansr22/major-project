@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Birbhum,1,8.566172469702858,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Birbhum,2,16.65084399499276,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Birbhum,3,45.81946846371757,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Birbhum,4,10.054748422465392,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Birbhum,5,105.80055245523008,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Birbhum,6,132.9024689117838,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Birbhum,7,248.39144841271076,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Birbhum,8,323.4785805039962,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Birbhum,9,328.33015670602333,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Birbhum,10,216.84719641741592,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Birbhum,11,1.452141677631913,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Birbhum,12,3.036187905756309,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

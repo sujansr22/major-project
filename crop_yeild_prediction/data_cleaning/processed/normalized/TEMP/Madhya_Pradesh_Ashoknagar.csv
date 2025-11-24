@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ashoknagar,1,Madhya_Pradesh,23.306236018569752,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ashoknagar,2,Madhya_Pradesh,27.5822625261588,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ashoknagar,3,Madhya_Pradesh,33.55561422076828,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ashoknagar,4,Madhya_Pradesh,38.490523897722085,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ashoknagar,5,Madhya_Pradesh,42.6783922257234,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ashoknagar,6,Madhya_Pradesh,39.15472061193564,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ashoknagar,7,Madhya_Pradesh,31.955821085800878,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ashoknagar,8,Madhya_Pradesh,30.18402448704689,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ashoknagar,9,Madhya_Pradesh,31.569741178168528,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ashoknagar,10,Madhya_Pradesh,34.04662761888726,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ashoknagar,11,Madhya_Pradesh,30.360759387102235,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ashoknagar,12,Madhya_Pradesh,25.770639597815887,"{""type"":""MultiPoint"",""coordinates"":[]}"

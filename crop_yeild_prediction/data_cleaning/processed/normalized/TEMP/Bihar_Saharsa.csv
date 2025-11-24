@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Saharsa,1,Bihar,22.514638289368516,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Saharsa,2,Bihar,26.249377164934725,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Saharsa,3,Bihar,31.375346389555023,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Saharsa,4,Bihar,37.581767918998125,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Saharsa,5,Bihar,35.49357513988808,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Saharsa,6,Bihar,34.65567545963229,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Saharsa,7,Bihar,33.51150413002931,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Saharsa,8,Bihar,32.886757260857976,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Saharsa,9,Bihar,33.27624900079935,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Saharsa,10,Bihar,32.9904243272049,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Saharsa,11,Bihar,30.60077937649881,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Saharsa,12,Bihar,26.065287769784184,"{""type"":""MultiPoint"",""coordinates"":[]}"

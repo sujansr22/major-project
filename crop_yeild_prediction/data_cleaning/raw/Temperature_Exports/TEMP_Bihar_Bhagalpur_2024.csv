@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bhagalpur,1,Bihar,22.805668087738294,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bhagalpur,2,Bihar,26.982266793311396,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bhagalpur,3,Bihar,32.08253849042434,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bhagalpur,4,Bihar,38.67324777451348,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bhagalpur,5,Bihar,36.925179474718924,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bhagalpur,6,Bihar,35.72885069912306,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bhagalpur,7,Bihar,33.9199509619845,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bhagalpur,8,Bihar,32.98430341719865,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bhagalpur,9,Bihar,33.677685494024885,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bhagalpur,10,Bihar,33.22878884937378,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bhagalpur,11,Bihar,30.81174703452542,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bhagalpur,12,Bihar,26.49806498641514,"{""type"":""MultiPoint"",""coordinates"":[]}"

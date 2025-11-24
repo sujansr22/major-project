@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6654886710445966,Moga,1,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7318329659123948,Moga,2,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.7378507111123944,Moga,3,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3548515459367744,Moga,4,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1781352383691679,Moga,5,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.16039965046854163,Moga,6,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3633866082148583,Moga,7,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5338027575861846,Moga,8,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7322685748768248,Moga,9,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5735194648908144,Moga,10,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.1696137138775799,Moga,11,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.32300788342694153,Moga,12,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

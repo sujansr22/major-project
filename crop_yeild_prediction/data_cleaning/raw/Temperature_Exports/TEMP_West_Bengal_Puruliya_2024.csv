@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Puruliya,1,West_Bengal,25.003212578777905,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Puruliya,2,West_Bengal,29.149378491684168,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Puruliya,3,West_Bengal,34.11673164601086,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Puruliya,4,West_Bengal,40.952597491950215,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Puruliya,5,West_Bengal,39.72747020888186,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Puruliya,6,West_Bengal,39.10467117393977,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Puruliya,7,West_Bengal,32.82038455540369,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Puruliya,8,West_Bengal,32.10457301690685,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Puruliya,9,West_Bengal,32.55131227696798,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Puruliya,10,West_Bengal,32.75026557440212,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Puruliya,11,West_Bengal,29.425969415369373,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Puruliya,12,West_Bengal,27.05321028538928,"{""type"":""MultiPoint"",""coordinates"":[]}"

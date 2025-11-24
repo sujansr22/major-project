@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,East_Godavari,1,Andhra_Pradesh,28.513737632690223,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,East_Godavari,2,Andhra_Pradesh,30.597581750484157,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,East_Godavari,3,Andhra_Pradesh,33.45297342589049,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,East_Godavari,4,Andhra_Pradesh,36.33483378002698,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,East_Godavari,5,Andhra_Pradesh,35.88725619128478,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,East_Godavari,6,Andhra_Pradesh,34.02780875963445,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,East_Godavari,7,Andhra_Pradesh,30.51328871945975,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,East_Godavari,8,Andhra_Pradesh,31.540850549072484,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,East_Godavari,9,Andhra_Pradesh,31.300503848224047,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,East_Godavari,10,Andhra_Pradesh,31.680743342600174,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,East_Godavari,11,Andhra_Pradesh,29.253532764007065,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,East_Godavari,12,Andhra_Pradesh,28.69781480803274,"{""type"":""MultiPoint"",""coordinates"":[]}"

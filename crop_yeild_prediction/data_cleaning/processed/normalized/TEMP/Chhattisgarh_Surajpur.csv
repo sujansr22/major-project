@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Surajpur,1,Chhattisgarh,23.45611329545575,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Surajpur,2,Chhattisgarh,27.019510472556316,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Surajpur,3,Chhattisgarh,31.99002498234371,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Surajpur,4,Chhattisgarh,37.583891131795056,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Surajpur,5,Chhattisgarh,40.38865253460109,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Surajpur,6,Chhattisgarh,37.97925200543919,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Surajpur,7,Chhattisgarh,31.7221921216018,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Surajpur,8,Chhattisgarh,30.2912129613037,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Surajpur,9,Chhattisgarh,31.003909684084032,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Surajpur,10,Chhattisgarh,31.9188253027923,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Surajpur,11,Chhattisgarh,27.611759621364644,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Surajpur,12,Chhattisgarh,25.69056363118893,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6379640121402309,Theni,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5614542414505326,Theni,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5194403352249456,Theni,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4602821171702994,Theni,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4809389091801682,Theni,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Theni,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Theni,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Theni,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4923124888631705,Theni,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Theni,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,,Theni,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6281158896766268,Theni,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7494169517454587,Chandel,1,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6512509309275314,Chandel,2,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6929360877623187,Chandel,3,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.6592894056701204,Chandel,4,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6059202384927949,Chandel,5,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5649055170204116,Chandel,6,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Chandel,7,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Chandel,8,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.8250413796469345,Chandel,9,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7230905404523762,Chandel,10,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6789348370977609,Chandel,11,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7841351906126509,Chandel,12,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"

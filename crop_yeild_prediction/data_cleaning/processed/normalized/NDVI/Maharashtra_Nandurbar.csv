@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4064612373128746,Nandurbar,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3571674719560538,Nandurbar,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.290695229428757,Nandurbar,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2446231360410243,Nandurbar,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2152100264731788,Nandurbar,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1910366203220806,Nandurbar,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Nandurbar,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Nandurbar,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Nandurbar,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6184630336904365,Nandurbar,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.529391682973259,Nandurbar,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4101133590343156,Nandurbar,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Upper_Siang,1,Arunachal_Pradesh,11.019647777925234,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Upper_Siang,2,Arunachal_Pradesh,10.817492447365757,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Upper_Siang,3,Arunachal_Pradesh,15.231826449442233,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Upper_Siang,4,Arunachal_Pradesh,18.545699877440452,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Upper_Siang,5,Arunachal_Pradesh,21.63788651142457,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Upper_Siang,6,Arunachal_Pradesh,23.40617871835504,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Upper_Siang,7,Arunachal_Pradesh,24.273482642602318,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Upper_Siang,8,Arunachal_Pradesh,24.599061677894785,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Upper_Siang,9,Arunachal_Pradesh,24.427892053926215,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Upper_Siang,10,Arunachal_Pradesh,20.28872530269085,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Upper_Siang,11,Arunachal_Pradesh,17.785465374977555,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Upper_Siang,12,Arunachal_Pradesh,12.871070483446658,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6574659225524755,Kozhikode,1,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6758294825235236,Kozhikode,2,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5487213521873971,Kozhikode,3,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5736722426133157,Kozhikode,4,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,,Kozhikode,5,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Kozhikode,6,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kozhikode,7,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kozhikode,8,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Kozhikode,9,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3985658052936896,Kozhikode,10,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7595053809830447,Kozhikode,11,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7056506079773215,Kozhikode,12,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

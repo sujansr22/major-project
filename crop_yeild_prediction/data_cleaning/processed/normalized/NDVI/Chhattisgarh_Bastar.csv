@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4250740653137782,Bastar,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3680771700827807,Bastar,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3386958379641457,Bastar,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3641344564608766,Bastar,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4212697054636584,Bastar,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Bastar,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bastar,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bastar,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Bastar,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5953865362036871,Bastar,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5552620841500566,Bastar,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5120797123924796,Bastar,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

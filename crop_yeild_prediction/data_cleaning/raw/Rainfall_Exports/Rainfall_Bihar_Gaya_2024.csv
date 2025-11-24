@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Gaya,1,5.843900890116488,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Gaya,2,20.380815642056568,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Gaya,3,19.07610322975247,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Gaya,4,4.629244479242769,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Gaya,5,26.397153095275005,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Gaya,6,99.48462527671849,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Gaya,7,212.61401641494365,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Gaya,8,462.9817010545244,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Gaya,9,231.0110181800468,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Gaya,10,44.36238069833158,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Gaya,11,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Gaya,12,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

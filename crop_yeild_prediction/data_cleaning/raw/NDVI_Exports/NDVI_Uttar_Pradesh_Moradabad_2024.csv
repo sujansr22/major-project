@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.25211443184682475,Moradabad,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5869642926372596,Moradabad,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5180633922466086,Moradabad,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3154637278239643,Moradabad,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.32961367656143514,Moradabad,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3819284501113961,Moradabad,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.4187669880156854,Moradabad,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.7301618324486284,Moradabad,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6143365920478854,Moradabad,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.416823615627988,Moradabad,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.30113007497550215,Moradabad,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3929168839237783,Moradabad,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

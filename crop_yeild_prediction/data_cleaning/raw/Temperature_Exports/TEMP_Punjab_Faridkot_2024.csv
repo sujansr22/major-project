@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Faridkot,1,Punjab,16.034747527329518,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Faridkot,2,Punjab,23.748345355841444,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Faridkot,3,Punjab,29.520547333977834,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Faridkot,4,Punjab,34.617736298059036,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Faridkot,5,Punjab,41.39157804714806,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Faridkot,6,Punjab,41.925321633078,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Faridkot,7,Punjab,37.130523536848365,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Faridkot,8,Punjab,34.42967576411094,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Faridkot,9,Punjab,34.60456979251877,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Faridkot,10,Punjab,34.93680002974642,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Faridkot,11,Punjab,29.511768424183835,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Faridkot,12,Punjab,21.526585855581164,"{""type"":""MultiPoint"",""coordinates"":[]}"

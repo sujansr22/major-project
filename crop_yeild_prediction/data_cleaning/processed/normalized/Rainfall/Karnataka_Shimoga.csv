@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Shimoga,1,7.621512865239842,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Shimoga,2,0.3312176670393182,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Shimoga,3,1.0177101613893225,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Shimoga,4,61.77867121734717,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Shimoga,5,151.76543696182944,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Shimoga,6,544.309309922968,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Shimoga,7,890.7457749019999,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Shimoga,8,650.2392673186406,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Shimoga,9,122.88953269988696,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Shimoga,10,330.7244302419728,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Shimoga,11,22.96185672868801,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Shimoga,12,28.57680591201917,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

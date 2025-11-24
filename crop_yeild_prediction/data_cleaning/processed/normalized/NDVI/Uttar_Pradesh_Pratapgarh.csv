@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4902658333300185,Pratapgarh,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6165119372969436,Pratapgarh,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5507170431608379,Pratapgarh,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3133913441798897,Pratapgarh,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.252005073629429,Pratapgarh,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2702638136916914,Pratapgarh,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Pratapgarh,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Pratapgarh,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7326277048739771,Pratapgarh,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6069234727263577,Pratapgarh,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3735969276523905,Pratapgarh,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3743844556045431,Pratapgarh,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

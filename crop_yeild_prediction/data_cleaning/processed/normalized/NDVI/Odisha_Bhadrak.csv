@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2225475878914055,Bhadrak,1,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2615760681654682,Bhadrak,2,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2993626023891244,Bhadrak,3,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3562186695455279,Bhadrak,4,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3011126301749288,Bhadrak,5,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3624218481629934,Bhadrak,6,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bhadrak,7,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bhadrak,8,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4058408453867653,Bhadrak,9,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7211402175697407,Bhadrak,10,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5989370991282174,Bhadrak,11,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3773150374646906,Bhadrak,12,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.35894621335065935,Amritsar,1,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.698016502689668,Amritsar,2,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6765132248191593,Amritsar,3,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.45832893271814806,Amritsar,4,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2097049953557363,Amritsar,5,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.17028488707992162,Amritsar,6,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3879042145041267,Amritsar,7,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6635886966262283,Amritsar,8,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6741124169422722,Amritsar,9,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3806338313216734,Amritsar,10,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.22044756419097317,Amritsar,11,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.38303559692079825,Amritsar,12,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

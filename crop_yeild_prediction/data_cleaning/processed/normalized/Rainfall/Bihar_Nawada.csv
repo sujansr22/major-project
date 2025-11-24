@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Nawada,1,5.394829635581327,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nawada,2,17.56965477375224,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nawada,3,22.26879888334457,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nawada,4,6.681845986317321,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nawada,5,45.27281357122212,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nawada,6,120.31343106748982,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nawada,7,237.92365397906548,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nawada,8,372.84036771634334,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nawada,9,284.117539352398,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nawada,10,57.08526392126622,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nawada,11,0.00044393913818525146,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nawada,12,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

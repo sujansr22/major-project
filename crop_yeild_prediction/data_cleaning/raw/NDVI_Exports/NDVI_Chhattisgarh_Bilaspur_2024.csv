@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.38240182719225396,Bilaspur,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.38790689314747495,Bilaspur,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3668870375252366,Bilaspur,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.36389937923157417,Bilaspur,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.32928140595943806,Bilaspur,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.29323395041367656,Bilaspur,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bilaspur,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bilaspur,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Bilaspur,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.632933874285233,Bilaspur,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.49104318606555597,Bilaspur,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3969769462968192,Bilaspur,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dakshina_Kannada,1,Karnataka,31.113029615795085,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dakshina_Kannada,2,Karnataka,32.49498265741731,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dakshina_Kannada,3,Karnataka,33.57628201707577,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dakshina_Kannada,4,Karnataka,34.28012806830311,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dakshina_Kannada,5,Karnataka,32.917617395944504,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dakshina_Kannada,6,Karnataka,29.546362059765208,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dakshina_Kannada,7,Karnataka,27.68590314834578,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dakshina_Kannada,8,Karnataka,29.0379909284952,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dakshina_Kannada,9,Karnataka,29.510743062966924,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dakshina_Kannada,10,Karnataka,30.24742929562433,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dakshina_Kannada,11,Karnataka,31.420805763073623,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dakshina_Kannada,12,Karnataka,30.93417155816436,"{""type"":""MultiPoint"",""coordinates"":[]}"

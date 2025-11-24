@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Hugli,1,13.417527350640459,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hugli,2,22.215530597721344,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hugli,3,34.809091753155386,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hugli,4,9.995627374792976,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hugli,5,153.31988384135968,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hugli,6,101.88563726096534,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hugli,7,200.70460704280623,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hugli,8,500.06267241766903,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hugli,9,325.5616154529325,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hugli,10,286.04341653318716,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hugli,11,6.81198720005277,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hugli,12,5.589429218999054,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

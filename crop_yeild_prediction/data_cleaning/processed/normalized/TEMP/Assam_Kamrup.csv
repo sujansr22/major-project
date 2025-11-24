@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kamrup,1,Assam,23.85930513081889,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kamrup,2,Assam,26.051347264695877,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kamrup,3,Assam,29.93356948691809,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kamrup,4,Assam,33.4923054706082,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kamrup,5,Assam,32.20579510703362,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kamrup,6,Assam,31.2144206591913,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kamrup,7,Assam,32.44687563710498,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kamrup,8,Assam,32.21460924226979,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kamrup,9,Assam,33.13631158681617,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kamrup,10,Assam,30.46736833163439,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kamrup,11,Assam,28.522091403329927,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kamrup,12,Assam,25.291654774040094,"{""type"":""MultiPoint"",""coordinates"":[]}"

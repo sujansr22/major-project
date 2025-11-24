@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3702806957017071,Sangli,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3074588886616109,Sangli,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2481477707303186,Sangli,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2407247426230363,Sangli,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2739486652751614,Sangli,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3383926363540428,Sangli,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Sangli,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.4279863591853902,Sangli,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5117880746195146,Sangli,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5364697283449167,Sangli,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4710966439432513,Sangli,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4248531578351123,Sangli,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

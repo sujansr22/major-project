@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2810640578913495,Arwal,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5379707531161255,Arwal,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.574886007157737,Arwal,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2916981964627844,Arwal,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2222508702245871,Arwal,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.21565088400690918,Arwal,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Arwal,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Arwal,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7255079912451476,Arwal,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6481130844163292,Arwal,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.41698723679301747,Arwal,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2718070295866932,Arwal,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

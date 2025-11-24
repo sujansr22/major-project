@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Chirang,1,Assam,23.246980750223543,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chirang,2,Assam,25.974306960982723,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chirang,3,Assam,29.709907281027903,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chirang,4,Assam,32.3576975573022,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chirang,5,Assam,32.07116769426271,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chirang,6,Assam,30.93669223890431,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chirang,7,Assam,32.46501153103967,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chirang,8,Assam,32.21526803784063,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chirang,9,Assam,33.14342260083775,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chirang,10,Assam,30.719513343060196,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chirang,11,Assam,28.946933684755486,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chirang,12,Assam,25.353574622299618,"{""type"":""MultiPoint"",""coordinates"":[]}"

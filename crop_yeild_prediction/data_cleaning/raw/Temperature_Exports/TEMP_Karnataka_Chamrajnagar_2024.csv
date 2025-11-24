@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Chamrajnagar,1,Karnataka,30.487254563127788,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chamrajnagar,2,Karnataka,33.011104870936386,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chamrajnagar,3,Karnataka,35.38341721568203,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chamrajnagar,4,Karnataka,36.09688951290638,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chamrajnagar,5,Karnataka,32.91608489037694,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chamrajnagar,6,Karnataka,29.69855599956798,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chamrajnagar,7,Karnataka,27.98704611729128,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chamrajnagar,8,Karnataka,29.083551139431915,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chamrajnagar,9,Karnataka,29.90497353925911,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chamrajnagar,10,Karnataka,28.900227886380822,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chamrajnagar,11,Karnataka,28.20696511502323,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chamrajnagar,12,Karnataka,28.337333405335347,"{""type"":""MultiPoint"",""coordinates"":[]}"

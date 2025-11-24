@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7187570069607413,Kolasib,1,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6477651753274547,Kolasib,2,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.7277142941854424,Kolasib,3,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.7180252493026839,Kolasib,4,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.7183674427386062,Kolasib,5,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Kolasib,6,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kolasib,7,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kolasib,8,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7885482713176599,Kolasib,9,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6982143898938306,Kolasib,10,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7926357530671386,Kolasib,11,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7481042808311616,Kolasib,12,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kaushambi,1,9.86389319084962,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kaushambi,2,23.559078238451796,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kaushambi,3,15.143629264675477,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kaushambi,4,3.0167645690841893,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kaushambi,5,1.5631973555172718,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kaushambi,6,84.63196529425531,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kaushambi,7,235.15205069535045,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kaushambi,8,315.9250471754669,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kaushambi,9,258.6850392240137,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kaushambi,10,13.956916440291147,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kaushambi,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kaushambi,12,8.295288859787462,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

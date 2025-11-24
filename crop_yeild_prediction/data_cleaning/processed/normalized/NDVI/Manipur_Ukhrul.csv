@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7600574192009566,Ukhrul,1,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7301882244140133,Ukhrul,2,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6747908133190114,Ukhrul,3,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.6442859377892663,Ukhrul,4,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5494631867839834,Ukhrul,5,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Ukhrul,6,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Ukhrul,7,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.7850873804926743,Ukhrul,8,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.8011600746331572,Ukhrul,9,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6963909102568872,Ukhrul,10,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7751276313046448,Ukhrul,11,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7799761622495253,Ukhrul,12,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"

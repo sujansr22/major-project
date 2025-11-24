@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Warangal,1,Telangana,31.1995234629594,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Warangal,2,Telangana,33.981509157577065,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Warangal,3,Telangana,36.97962386949929,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Warangal,4,Telangana,39.93161600756524,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Warangal,5,Telangana,40.16341094829944,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Warangal,6,Telangana,36.16060039958649,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Warangal,7,Telangana,30.82882956383879,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Warangal,8,Telangana,31.70548620221303,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Warangal,9,Telangana,31.581135993843937,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Warangal,10,Telangana,32.74128813339327,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Warangal,11,Telangana,30.277424289482354,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Warangal,12,Telangana,30.834698664491032,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bharatpur,1,Rajasthan,19.67264180024662,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bharatpur,2,Rajasthan,25.517091994010944,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bharatpur,3,Rajasthan,32.22703452527745,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bharatpur,4,Rajasthan,38.083542143737894,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bharatpur,5,Rajasthan,41.71088823322181,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bharatpur,6,Rajasthan,40.74172758499208,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bharatpur,7,Rajasthan,35.31238770477367,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bharatpur,8,Rajasthan,32.53067200986439,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bharatpur,9,Rajasthan,33.0219570195526,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bharatpur,10,Rajasthan,35.5781112383301,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bharatpur,11,Rajasthan,30.696515545182326,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bharatpur,12,Rajasthan,23.78065549586049,"{""type"":""MultiPoint"",""coordinates"":[]}"

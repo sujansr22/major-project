@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bijapur,1,Karnataka,32.0330503452834,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bijapur,2,Karnataka,34.90597066800372,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bijapur,3,Karnataka,38.11929712605693,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bijapur,4,Karnataka,39.88404403218085,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bijapur,5,Karnataka,38.707387697426896,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bijapur,6,Karnataka,32.43144870889075,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bijapur,7,Karnataka,29.600638147548814,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bijapur,8,Karnataka,30.6620934658249,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bijapur,9,Karnataka,30.30114980513709,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bijapur,10,Karnataka,31.360311780659544,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bijapur,11,Karnataka,30.46750575472343,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bijapur,12,Karnataka,31.521947147708335,"{""type"":""MultiPoint"",""coordinates"":[]}"

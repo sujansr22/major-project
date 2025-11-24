@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bhilwara,1,Rajasthan,23.500807191836284,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bhilwara,2,Rajasthan,27.7354235732412,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bhilwara,3,Rajasthan,33.25063873440959,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bhilwara,4,Rajasthan,37.562963122941554,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bhilwara,5,Rajasthan,42.42332217482857,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bhilwara,6,Rajasthan,39.19302251498302,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bhilwara,7,Rajasthan,33.430791533934475,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bhilwara,8,Rajasthan,30.67270395766971,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bhilwara,9,Rajasthan,32.3312666702662,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bhilwara,10,Rajasthan,34.52323902597053,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bhilwara,11,Rajasthan,31.147687489876382,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bhilwara,12,Rajasthan,24.985987257707453,"{""type"":""MultiPoint"",""coordinates"":[]}"

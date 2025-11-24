@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Dungarpur,1,0.2146342232180675,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dungarpur,2,0.2183008873760508,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dungarpur,3,0.4067835921236249,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dungarpur,4,0.4384362148348527,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dungarpur,5,0.6697133008434679,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dungarpur,6,99.14300728625068,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dungarpur,7,349.55266918535733,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dungarpur,8,290.79041167961896,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dungarpur,9,312.83323408634857,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dungarpur,10,10.451155435618965,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dungarpur,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dungarpur,12,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

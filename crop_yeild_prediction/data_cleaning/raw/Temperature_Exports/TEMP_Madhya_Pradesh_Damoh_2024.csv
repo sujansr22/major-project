@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Damoh,1,Madhya_Pradesh,24.347700510652206,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Damoh,2,Madhya_Pradesh,28.587145866204462,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Damoh,3,Madhya_Pradesh,34.18082761408065,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Damoh,4,Madhya_Pradesh,38.576327345929926,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Damoh,5,Madhya_Pradesh,41.56700269705191,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Damoh,6,Madhya_Pradesh,38.959077095267354,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Damoh,7,Madhya_Pradesh,32.04931563279676,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Damoh,8,Madhya_Pradesh,30.188989499374323,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Damoh,9,Madhya_Pradesh,31.69736823696748,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Damoh,10,Madhya_Pradesh,33.887599002013076,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Damoh,11,Madhya_Pradesh,29.82908152558314,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Damoh,12,Madhya_Pradesh,26.375819802734366,"{""type"":""MultiPoint"",""coordinates"":[]}"

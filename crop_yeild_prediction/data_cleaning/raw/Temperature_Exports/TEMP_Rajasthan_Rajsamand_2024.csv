@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Rajsamand,1,Rajasthan,23.439038118110712,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Rajsamand,2,Rajasthan,27.178831208818263,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Rajsamand,3,Rajasthan,32.25532853008189,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Rajsamand,4,Rajasthan,36.02859535685695,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Rajsamand,5,Rajasthan,40.49404643143051,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Rajsamand,6,Rajasthan,37.35572141141693,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Rajsamand,7,Rajasthan,32.08973951598005,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Rajsamand,8,Rajasthan,29.401081347373612,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Rajsamand,9,Rajasthan,30.91475337151302,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Rajsamand,10,Rajasthan,32.70828252971242,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Rajsamand,11,Rajasthan,30.54353100560379,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Rajsamand,12,Rajasthan,24.35914526756571,"{""type"":""MultiPoint"",""coordinates"":[]}"

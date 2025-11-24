@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dakshin_Dinajpur,1,West_Bengal,22.78302249259585,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dakshin_Dinajpur,2,West_Bengal,26.78001814349369,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dakshin_Dinajpur,3,West_Bengal,31.39972784759468,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dakshin_Dinajpur,4,West_Bengal,37.03485151684946,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dakshin_Dinajpur,5,West_Bengal,34.79354838709677,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dakshin_Dinajpur,6,West_Bengal,33.60879158995705,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dakshin_Dinajpur,7,West_Bengal,33.409736118893264,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dakshin_Dinajpur,8,West_Bengal,32.50943995304038,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dakshin_Dinajpur,9,West_Bengal,33.32126257370795,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dakshin_Dinajpur,10,West_Bengal,32.0487793164172,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dakshin_Dinajpur,11,West_Bengal,30.00710798046905,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dakshin_Dinajpur,12,West_Bengal,25.642559833506773,"{""type"":""MultiPoint"",""coordinates"":[]}"

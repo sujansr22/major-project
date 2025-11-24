@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.473817812301556,Alipurduar,1,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4248089931008599,Alipurduar,2,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.44741546935089,Alipurduar,3,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5444093781062482,Alipurduar,4,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5959406439601155,Alipurduar,5,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Alipurduar,6,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Alipurduar,7,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6778723847221924,Alipurduar,8,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Alipurduar,9,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Alipurduar,10,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6649367991790961,Alipurduar,11,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5741952410012655,Alipurduar,12,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

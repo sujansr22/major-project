@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Aizawl,1,9.332659600493173,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Aizawl,2,46.69679989786871,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Aizawl,3,153.2446869178919,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Aizawl,4,127.00242898557045,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Aizawl,5,574.9662209073708,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Aizawl,6,366.0172228198184,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Aizawl,7,337.6944802924406,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Aizawl,8,590.2720175511372,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Aizawl,9,254.28285762626476,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Aizawl,10,204.2360636004812,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Aizawl,11,39.09455078216167,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Aizawl,12,9.585161393451722,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"

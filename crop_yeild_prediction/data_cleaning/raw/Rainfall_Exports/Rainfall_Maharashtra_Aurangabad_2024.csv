@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Aurangabad,1,5.782221035120748,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Aurangabad,2,6.020101884357115,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Aurangabad,3,0.0,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Aurangabad,4,6.959197845931139,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Aurangabad,5,7.618761996810074,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Aurangabad,6,215.88063789955092,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Aurangabad,7,180.3633303196397,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Aurangabad,8,186.76530584719498,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Aurangabad,9,185.84430443909136,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Aurangabad,10,81.98297401927388,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Aurangabad,11,5.261914204431802,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Aurangabad,12,4.52368959258177,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

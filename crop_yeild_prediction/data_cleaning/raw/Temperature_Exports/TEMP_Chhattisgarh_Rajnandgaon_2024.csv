@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Rajnandgaon,1,Chhattisgarh,28.95100852057152,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Rajnandgaon,2,Chhattisgarh,31.95934191412939,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Rajnandgaon,3,Chhattisgarh,35.27769691626135,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Rajnandgaon,4,Chhattisgarh,37.68639960685404,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Rajnandgaon,5,Chhattisgarh,40.41515201884787,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Rajnandgaon,6,Chhattisgarh,37.54406197830468,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Rajnandgaon,7,Chhattisgarh,30.066884679593283,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Rajnandgaon,8,Chhattisgarh,30.044324316511393,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Rajnandgaon,9,Chhattisgarh,30.842268972544815,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Rajnandgaon,10,Chhattisgarh,32.25875074979581,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Rajnandgaon,11,Chhattisgarh,29.142904943955028,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Rajnandgaon,12,Chhattisgarh,29.14485549717788,"{""type"":""MultiPoint"",""coordinates"":[]}"

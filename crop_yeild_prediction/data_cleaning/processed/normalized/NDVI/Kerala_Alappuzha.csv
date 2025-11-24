@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6122704721260591,Alappuzha,1,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5602479248837456,Alappuzha,2,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4265351438614406,Alappuzha,3,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4474475606568322,Alappuzha,4,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4604764757508718,Alappuzha,5,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Alappuzha,6,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Alappuzha,7,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Alappuzha,8,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Alappuzha,9,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Alappuzha,10,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4906747213065947,Alappuzha,11,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5085186960554589,Alappuzha,12,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

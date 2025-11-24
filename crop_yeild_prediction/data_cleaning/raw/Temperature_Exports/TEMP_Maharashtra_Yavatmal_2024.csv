@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Yavatmal,1,Maharashtra,30.79525772570235,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Yavatmal,2,Maharashtra,34.06755660168798,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Yavatmal,3,Maharashtra,37.99774113424453,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Yavatmal,4,Maharashtra,38.86417545547941,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Yavatmal,5,Maharashtra,41.42271913512016,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Yavatmal,6,Maharashtra,37.68275311997436,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Yavatmal,7,Maharashtra,30.805019268198585,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Yavatmal,8,Maharashtra,31.026170938614865,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Yavatmal,9,Maharashtra,31.043793212565703,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Yavatmal,10,Maharashtra,33.00037105912241,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Yavatmal,11,Maharashtra,30.229702069001405,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Yavatmal,12,Maharashtra,30.855895548590958,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Chhota_Udaipur,1,Gujarat,30.30386939800645,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chhota_Udaipur,2,Gujarat,33.89137744290089,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chhota_Udaipur,3,Gujarat,36.62559296758496,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chhota_Udaipur,4,Gujarat,40.2283996546582,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chhota_Udaipur,5,Gujarat,41.691683541323314,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chhota_Udaipur,6,Gujarat,37.425618083352965,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chhota_Udaipur,7,Gujarat,31.72258692410329,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chhota_Udaipur,8,Gujarat,30.87660780158543,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chhota_Udaipur,9,Gujarat,31.40167647751354,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chhota_Udaipur,10,Gujarat,35.27567223922768,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chhota_Udaipur,11,Gujarat,33.23348245820579,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chhota_Udaipur,12,Gujarat,31.266569343065687,"{""type"":""MultiPoint"",""coordinates"":[]}"

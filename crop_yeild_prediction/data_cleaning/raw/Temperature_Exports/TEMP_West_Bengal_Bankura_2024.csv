@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bankura,1,West_Bengal,25.227165422526493,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bankura,2,West_Bengal,29.52673815317358,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bankura,3,West_Bengal,34.432970676784755,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bankura,4,West_Bengal,40.92049490658638,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bankura,5,West_Bengal,37.9691277271415,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bankura,6,West_Bengal,38.29352579700581,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bankura,7,West_Bengal,33.11446776920856,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bankura,8,West_Bengal,32.47348620447892,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bankura,9,West_Bengal,32.96801253763353,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bankura,10,West_Bengal,32.79842042314513,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bankura,11,West_Bengal,29.866448632820557,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bankura,12,West_Bengal,27.11429537674764,"{""type"":""MultiPoint"",""coordinates"":[]}"

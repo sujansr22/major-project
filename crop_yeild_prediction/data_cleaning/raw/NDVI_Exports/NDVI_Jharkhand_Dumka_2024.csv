@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3920750969341904,Dumka,1,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.41772819667254674,Dumka,2,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3755741344135863,Dumka,3,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.32609781565949947,Dumka,4,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.32744563081809536,Dumka,5,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5075179023348942,Dumka,6,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Dumka,7,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Dumka,8,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.574262160778971,Dumka,9,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5149920748708069,Dumka,10,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.548293243431289,Dumka,11,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4888386135689914,Dumka,12,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

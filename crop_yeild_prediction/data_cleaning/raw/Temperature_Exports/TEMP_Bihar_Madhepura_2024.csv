@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Madhepura,1,Bihar,22.88776072774051,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Madhepura,2,Bihar,26.601007687831164,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Madhepura,3,Bihar,31.619780085148086,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Madhepura,4,Bihar,37.62734846396519,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Madhepura,5,Bihar,35.50385004134888,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Madhepura,6,Bihar,34.19933229195381,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Madhepura,7,Bihar,33.45179637967471,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Madhepura,8,Bihar,32.92576801739715,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Madhepura,9,Bihar,33.34767680480259,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Madhepura,10,Bihar,32.80988391681215,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Madhepura,11,Bihar,30.685181781984124,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Madhepura,12,Bihar,26.244218812214775,"{""type"":""MultiPoint"",""coordinates"":[]}"

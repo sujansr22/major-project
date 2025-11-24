@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5064001469579874,Vadodara,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4990800182983769,Vadodara,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4289009035378333,Vadodara,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3866376948025318,Vadodara,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3163036632476312,Vadodara,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2544242879284616,Vadodara,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Vadodara,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Vadodara,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Vadodara,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5336768384343896,Vadodara,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4934707982724476,Vadodara,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4846883358333406,Vadodara,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

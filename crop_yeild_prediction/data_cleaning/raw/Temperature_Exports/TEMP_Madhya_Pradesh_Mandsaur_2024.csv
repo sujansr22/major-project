@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Mandsaur,1,Madhya_Pradesh,24.66739502261984,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mandsaur,2,Madhya_Pradesh,29.167120750554098,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mandsaur,3,Madhya_Pradesh,34.19984920096754,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mandsaur,4,Madhya_Pradesh,37.92509741212663,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mandsaur,5,Madhya_Pradesh,41.970832026071,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mandsaur,6,Madhya_Pradesh,37.880207880008484,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mandsaur,7,Madhya_Pradesh,31.52146305423704,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mandsaur,8,Madhya_Pradesh,29.667081279666412,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mandsaur,9,Madhya_Pradesh,31.28242938253362,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mandsaur,10,Madhya_Pradesh,34.230283279524734,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mandsaur,11,Madhya_Pradesh,31.32691104881232,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mandsaur,12,Madhya_Pradesh,26.659338913234887,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kurnool,1,0.325551525735202,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kurnool,2,0.0,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kurnool,3,0.0,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kurnool,4,9.709570948457984,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kurnool,5,81.30811142191976,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kurnool,6,144.0550919734116,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kurnool,7,96.30270197161316,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kurnool,8,188.49592014602385,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kurnool,9,104.13007484879496,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kurnool,10,153.51747256592853,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kurnool,11,10.941061815646888,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kurnool,12,7.328843981088398,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

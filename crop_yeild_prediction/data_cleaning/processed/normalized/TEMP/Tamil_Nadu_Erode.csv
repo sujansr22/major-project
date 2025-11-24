@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Erode,1,Tamil_Nadu,31.63555994554593,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Erode,2,Tamil_Nadu,34.33910867273306,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Erode,3,Tamil_Nadu,36.69215943171237,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Erode,4,Tamil_Nadu,37.31683470321506,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Erode,5,Tamil_Nadu,34.55526167640768,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Erode,6,Tamil_Nadu,32.19529054116298,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Erode,7,Tamil_Nadu,30.476829380636055,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Erode,8,Tamil_Nadu,31.46950674022745,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Erode,9,Tamil_Nadu,32.14218246210222,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Erode,10,Tamil_Nadu,30.692612874499723,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Erode,11,Tamil_Nadu,29.827843229577173,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Erode,12,Tamil_Nadu,30.03373184437598,"{""type"":""MultiPoint"",""coordinates"":[]}"

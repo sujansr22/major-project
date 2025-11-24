@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Krishna,1,0.0,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Krishna,2,2.3680990490382876,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Krishna,3,1.576176642802998,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Krishna,4,2.767117181562658,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Krishna,5,140.3544742241922,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Krishna,6,196.9973984363027,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Krishna,7,252.59910715204919,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Krishna,8,283.65885506888964,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Krishna,9,217.9243650933376,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Krishna,10,133.37599112325512,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Krishna,11,26.449899141131983,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Krishna,12,10.548055792535477,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

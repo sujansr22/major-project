@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Rudraprayag,1,Uttarakhand,5.267755681818182,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Rudraprayag,2,Uttarakhand,5.290873579545449,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Rudraprayag,3,Uttarakhand,11.233762428977272,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Rudraprayag,4,Uttarakhand,15.729438920454546,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Rudraprayag,5,Uttarakhand,20.353870738636363,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Rudraprayag,6,Uttarakhand,22.19589399857955,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Rudraprayag,7,Uttarakhand,20.385569069602276,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Rudraprayag,8,Uttarakhand,19.52881747159091,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Rudraprayag,9,Uttarakhand,19.647820490056823,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Rudraprayag,10,Uttarakhand,17.800013316761362,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Rudraprayag,11,Uttarakhand,13.82288707386364,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Rudraprayag,12,Uttarakhand,7.235102982954547,"{""type"":""MultiPoint"",""coordinates"":[]}"

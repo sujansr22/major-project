@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Sivaganga,1,27.252838286752763,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sivaganga,2,0.3223686239379645,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sivaganga,3,6.1171461981315485,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sivaganga,4,12.971150705840351,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sivaganga,5,176.72819110067005,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sivaganga,6,182.65767110447004,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sivaganga,7,46.29386177213744,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sivaganga,8,159.95108260214914,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sivaganga,9,27.23044576535595,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sivaganga,10,264.74467282076495,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sivaganga,11,259.139221308791,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sivaganga,12,88.45098525217301,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

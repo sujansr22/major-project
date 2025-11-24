@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Palghar,1,0.0,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Palghar,2,0.6916480829840967,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Palghar,3,0.0,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Palghar,4,0.34722404145138375,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Palghar,5,0.6713579453603138,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Palghar,6,377.9106323148651,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Palghar,7,983.7730687173354,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Palghar,8,833.5906267134678,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Palghar,9,400.7586937245158,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Palghar,10,120.15123433743204,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Palghar,11,1.9952799978130225,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Palghar,12,1.8748148528925968,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

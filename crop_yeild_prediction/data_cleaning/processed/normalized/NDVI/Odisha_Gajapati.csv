@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6288313418887129,Gajapati,1,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5461389124798182,Gajapati,2,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4917942185883145,Gajapati,3,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4750205029869096,Gajapati,4,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5254798846279549,Gajapati,5,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5888089693484949,Gajapati,6,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Gajapati,7,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Gajapati,8,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7816106189130445,Gajapati,9,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6280259493158069,Gajapati,10,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7614122559482582,Gajapati,11,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6864208821651074,Gajapati,12,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

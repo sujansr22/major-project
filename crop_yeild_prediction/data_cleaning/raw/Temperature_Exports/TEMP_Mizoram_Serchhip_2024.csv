@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Serchhip,1,Mizoram,18.31010143702452,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Serchhip,2,Mizoram,21.837438715131043,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Serchhip,3,Mizoram,25.997058326289107,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Serchhip,4,Mizoram,30.542531699070175,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Serchhip,5,Mizoram,28.38021978021978,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Serchhip,6,Mizoram,27.347713440405744,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Serchhip,7,Mizoram,27.306699070160608,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Serchhip,8,Mizoram,26.080118343195274,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Serchhip,9,Mizoram,27.160262045646665,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Serchhip,10,Mizoram,26.15067624683009,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Serchhip,11,Mizoram,23.741373626373637,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Serchhip,12,Mizoram,21.056584953508025,"{""type"":""MultiPoint"",""coordinates"":[]}"

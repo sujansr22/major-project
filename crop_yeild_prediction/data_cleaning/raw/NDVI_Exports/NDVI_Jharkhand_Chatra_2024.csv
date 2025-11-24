@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.473053152510721,Chatra,1,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.47127048908486274,Chatra,2,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.40461732389909427,Chatra,3,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.31110246911315936,Chatra,4,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.29787925829515355,Chatra,5,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.28075584085362226,Chatra,6,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Chatra,7,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Chatra,8,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7022122113926262,Chatra,9,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.598670754641384,Chatra,10,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.520923201763611,Chatra,11,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.49070182899873643,Chatra,12,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

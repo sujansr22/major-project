@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,North_24_Parganas,1,West_Bengal,24.82608277587652,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,North_24_Parganas,2,West_Bengal,29.020349672763388,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,North_24_Parganas,3,West_Bengal,32.058898458420806,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,North_24_Parganas,4,West_Bengal,37.08283377619704,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,North_24_Parganas,5,West_Bengal,34.94741260765725,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,North_24_Parganas,6,West_Bengal,34.836045658040305,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,North_24_Parganas,7,West_Bengal,32.63226873726984,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,North_24_Parganas,8,West_Bengal,31.880281020275252,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,North_24_Parganas,9,West_Bengal,33.02866551556571,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,North_24_Parganas,10,West_Bengal,32.9886051344617,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,North_24_Parganas,11,West_Bengal,30.43345257912096,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,North_24_Parganas,12,West_Bengal,27.311302846390088,"{""type"":""MultiPoint"",""coordinates"":[]}"

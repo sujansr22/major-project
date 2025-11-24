@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jamui,1,Bihar,22.68550764644178,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jamui,2,Bihar,27.38369495206021,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jamui,3,Bihar,31.981223430685127,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jamui,4,Bihar,40.002009606360076,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jamui,5,Bihar,39.211343602200984,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jamui,6,Bihar,38.897589208487474,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jamui,7,Bihar,33.637302857984125,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jamui,8,Bihar,32.489199285964034,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jamui,9,Bihar,32.74150610059071,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jamui,10,Bihar,32.77741217173667,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jamui,11,Bihar,30.120134709876872,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jamui,12,Bihar,26.411240545464572,"{""type"":""MultiPoint"",""coordinates"":[]}"

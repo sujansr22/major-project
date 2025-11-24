@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kullu,1,Himachal_Pradesh,0.6527988495763134,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kullu,2,Himachal_Pradesh,-0.627178759627078,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kullu,3,Himachal_Pradesh,5.464533750265404,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kullu,4,Himachal_Pradesh,10.443890786959294,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kullu,5,Himachal_Pradesh,15.81757581021869,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kullu,6,Himachal_Pradesh,19.00753276584244,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kullu,7,Himachal_Pradesh,19.915660045939738,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kullu,8,Himachal_Pradesh,18.365100276024464,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kullu,9,Himachal_Pradesh,18.505121894724642,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kullu,10,Himachal_Pradesh,14.704680834636244,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kullu,11,Himachal_Pradesh,10.08915880093424,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kullu,12,Himachal_Pradesh,2.337679271140966,"{""type"":""MultiPoint"",""coordinates"":[]}"

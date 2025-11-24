@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Ganganagar,1,4.336514343880898,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ganganagar,2,7.624943602202675,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ganganagar,3,9.413504367511166,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ganganagar,4,6.289148170575809,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ganganagar,5,5.540143887961885,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ganganagar,6,28.311556833703243,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ganganagar,7,142.08703797439213,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ganganagar,8,116.27114849326432,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ganganagar,9,37.66091720929595,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ganganagar,10,4.759219748481242,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ganganagar,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ganganagar,12,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

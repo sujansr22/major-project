@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sambhal,1,Uttar_Pradesh,18.31665894823506,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sambhal,2,Uttar_Pradesh,24.10746629618196,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sambhal,3,Uttar_Pradesh,30.713576721210263,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sambhal,4,Uttar_Pradesh,36.83190027786355,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sambhal,5,Uttar_Pradesh,39.99228928681694,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sambhal,6,Uttar_Pradesh,39.54685859833285,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sambhal,7,Uttar_Pradesh,34.32370844910984,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sambhal,8,Uttar_Pradesh,32.92819285787797,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sambhal,9,Uttar_Pradesh,32.68965730163632,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sambhal,10,Uttar_Pradesh,34.15513275702379,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sambhal,11,Uttar_Pradesh,29.1068025110631,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sambhal,12,Uttar_Pradesh,22.959563136770605,"{""type"":""MultiPoint"",""coordinates"":[]}"

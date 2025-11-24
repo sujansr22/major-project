@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5174809145695379,Parbhani,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4190157624193504,Parbhani,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.29041536323552514,Parbhani,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.25709502575719784,Parbhani,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2004308591324104,Parbhani,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.10056362192657188,Parbhani,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Parbhani,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Parbhani,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6668762240925185,Parbhani,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5378029724356017,Parbhani,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.49390853373033144,Parbhani,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5072918977150824,Parbhani,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

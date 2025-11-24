@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Gariaband,1,Chhattisgarh,28.24294121719863,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Gariaband,2,Chhattisgarh,31.17959565187287,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Gariaband,3,Chhattisgarh,35.061646472339525,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Gariaband,4,Chhattisgarh,37.781005331302346,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Gariaband,5,Chhattisgarh,39.676945232984835,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Gariaband,6,Chhattisgarh,36.472714809942524,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Gariaband,7,Chhattisgarh,29.79727065014193,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Gariaband,8,Chhattisgarh,29.88774077407741,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Gariaband,9,Chhattisgarh,30.819590112857423,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Gariaband,10,Chhattisgarh,32.245439313162066,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Gariaband,11,Chhattisgarh,28.652189988229576,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Gariaband,12,Chhattisgarh,28.81011147268572,"{""type"":""MultiPoint"",""coordinates"":[]}"

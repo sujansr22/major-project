@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Sambalpur,1,14.313434429977402,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sambalpur,2,25.667006216526115,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sambalpur,3,68.34305089582011,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sambalpur,4,16.92673419933737,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sambalpur,5,30.353290201355684,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sambalpur,6,164.65092694982494,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sambalpur,7,295.63540388787476,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sambalpur,8,492.27654482900834,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sambalpur,9,219.4042673522392,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sambalpur,10,23.22622376955123,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sambalpur,11,4.21491983333212,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sambalpur,12,1.0953081405586527,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

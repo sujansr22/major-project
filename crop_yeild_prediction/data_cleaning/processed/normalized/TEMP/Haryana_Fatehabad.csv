@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Fatehabad,1,Haryana,17.704340825074286,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Fatehabad,2,Haryana,24.713709659129595,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Fatehabad,3,Haryana,30.791667611639063,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Fatehabad,4,Haryana,36.66509423264465,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Fatehabad,5,Haryana,42.15547819381764,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Fatehabad,6,Haryana,42.02673213435242,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Fatehabad,7,Haryana,36.68240083459962,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Fatehabad,8,Haryana,33.99315310820313,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Fatehabad,9,Haryana,33.98479804050531,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Fatehabad,10,Haryana,35.24991948835417,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Fatehabad,11,Haryana,30.487070510058302,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Fatehabad,12,Haryana,23.15363663166492,"{""type"":""MultiPoint"",""coordinates"":[]}"

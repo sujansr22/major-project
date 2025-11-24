@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.33811509905420656,Aurangabad,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5453826582774953,Aurangabad,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5727206603971441,Aurangabad,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2799515271302143,Aurangabad,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.21567786919630946,Aurangabad,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.21370382626930845,Aurangabad,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Aurangabad,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Aurangabad,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7157722155856945,Aurangabad,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7013177078312017,Aurangabad,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4604081983867495,Aurangabad,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.265884608272887,Aurangabad,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

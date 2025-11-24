@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Pashchim_Medinipur,1,West_Bengal,25.9946062680093,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pashchim_Medinipur,2,West_Bengal,30.34124770371645,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pashchim_Medinipur,3,West_Bengal,34.058375060671054,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pashchim_Medinipur,4,West_Bengal,39.58806239747365,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pashchim_Medinipur,5,West_Bengal,37.17686943592828,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pashchim_Medinipur,6,West_Bengal,36.77868987423433,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pashchim_Medinipur,7,West_Bengal,32.75147422940101,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pashchim_Medinipur,8,West_Bengal,32.399244299994464,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pashchim_Medinipur,9,West_Bengal,33.019245160140784,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pashchim_Medinipur,10,West_Bengal,32.86790609659441,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pashchim_Medinipur,11,West_Bengal,29.99732064412672,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pashchim_Medinipur,12,West_Bengal,27.725095998476316,"{""type"":""MultiPoint"",""coordinates"":[]}"

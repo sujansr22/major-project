@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Tinsukia,1,15.196606067077605,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tinsukia,2,60.22232246095897,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tinsukia,3,170.023294009358,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tinsukia,4,185.4194871158534,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tinsukia,5,226.83348822451688,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tinsukia,6,600.400834083361,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tinsukia,7,463.40248112812986,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tinsukia,8,540.6251487865112,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tinsukia,9,280.47276747556657,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tinsukia,10,174.38213045425584,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tinsukia,11,13.516505770328134,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tinsukia,12,7.890876932517808,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

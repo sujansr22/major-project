@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sonipat,1,Haryana,17.840412804350503,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sonipat,2,Haryana,24.0221505376344,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sonipat,3,Haryana,30.12318872821653,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sonipat,4,Haryana,36.28597701149424,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sonipat,5,Haryana,41.19055988134964,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sonipat,6,Haryana,40.8451761216166,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sonipat,7,Haryana,35.49742677048572,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sonipat,8,Haryana,33.37022123346929,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sonipat,9,Haryana,33.15434680509207,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sonipat,10,Haryana,33.6295711284143,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sonipat,11,Haryana,29.01242615251514,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sonipat,12,Haryana,22.403280187863043,"{""type"":""MultiPoint"",""coordinates"":[]}"

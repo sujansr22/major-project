@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Rayagada,1,8.700648572752593,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Rayagada,2,17.41322685438963,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Rayagada,3,18.741887647404212,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Rayagada,4,30.912575155698093,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Rayagada,5,81.03451675699348,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Rayagada,6,212.99955386400967,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Rayagada,7,364.6891503293025,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Rayagada,8,395.6782407126265,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Rayagada,9,208.6947590531477,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Rayagada,10,56.36355584053276,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Rayagada,11,12.243177152528334,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Rayagada,12,2.042452515744779,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

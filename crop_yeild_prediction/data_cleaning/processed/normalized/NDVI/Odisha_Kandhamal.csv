@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6534674003866329,Kandhamal,1,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5401658742864034,Kandhamal,2,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5175815620074116,Kandhamal,3,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5182086765031124,Kandhamal,4,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.512922892036,Kandhamal,5,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.6234019194195162,Kandhamal,6,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kandhamal,7,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kandhamal,8,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7483276112060643,Kandhamal,9,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7272640627724192,Kandhamal,10,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7534289407081358,Kandhamal,11,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7182553603173555,Kandhamal,12,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,,Samastipur,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5462207981875365,Samastipur,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5608251343078637,Samastipur,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3923122952676533,Samastipur,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3028965806255294,Samastipur,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3651505677592177,Samastipur,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Samastipur,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Samastipur,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4328739154003666,Samastipur,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4747986292120461,Samastipur,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3031469217902457,Samastipur,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3521160659221714,Samastipur,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

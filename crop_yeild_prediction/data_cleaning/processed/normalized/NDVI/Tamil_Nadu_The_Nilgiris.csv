@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6628161764054421,The_Nilgiris,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6191385320087981,The_Nilgiris,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5278743750273271,The_Nilgiris,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5674391897376762,The_Nilgiris,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4703514531222519,The_Nilgiris,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.610610682579546,The_Nilgiris,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,The_Nilgiris,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,The_Nilgiris,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5833269827174515,The_Nilgiris,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.571274215491583,The_Nilgiris,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,,The_Nilgiris,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7285793458050334,The_Nilgiris,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

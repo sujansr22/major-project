@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3518937673920405,Bargarh,1,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4034815129019631,Bargarh,2,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4564619487056969,Bargarh,3,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4929401338386511,Bargarh,4,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4175164689347355,Bargarh,5,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3621931187681831,Bargarh,6,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bargarh,7,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bargarh,8,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Bargarh,9,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6951708468914498,Bargarh,10,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5298191722287612,Bargarh,11,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4361058522646556,Bargarh,12,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

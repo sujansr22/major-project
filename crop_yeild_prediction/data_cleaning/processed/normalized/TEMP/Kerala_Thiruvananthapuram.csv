@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Thiruvananthapuram,1,Kerala,31.772786033587057,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Thiruvananthapuram,2,Kerala,33.000966533768285,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Thiruvananthapuram,3,Kerala,33.35128669807903,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Thiruvananthapuram,4,Kerala,33.12047843421531,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Thiruvananthapuram,5,Kerala,31.788890902500917,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Thiruvananthapuram,6,Kerala,30.052685151625003,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Thiruvananthapuram,7,Kerala,29.40420442189201,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Thiruvananthapuram,8,Kerala,29.704572912891155,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Thiruvananthapuram,9,Kerala,30.4382566147155,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Thiruvananthapuram,10,Kerala,29.97310619789781,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Thiruvananthapuram,11,Kerala,29.664769844146427,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Thiruvananthapuram,12,Kerala,30.10266400869881,"{""type"":""MultiPoint"",""coordinates"":[]}"

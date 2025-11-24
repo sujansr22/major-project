@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4555781989165085,Korba,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4568422515841001,Korba,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3932483899477687,Korba,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3508888088128825,Korba,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3666486404999346,Korba,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.374255374131334,Korba,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Korba,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Korba,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Korba,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6227104199255736,Korba,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5382112680488971,Korba,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4937998092000581,Korba,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

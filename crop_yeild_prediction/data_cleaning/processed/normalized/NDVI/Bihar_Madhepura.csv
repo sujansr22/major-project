@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,,Madhepura,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5472485265064962,Madhepura,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6464171679054722,Madhepura,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5124771830652509,Madhepura,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3810852171507083,Madhepura,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Madhepura,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Madhepura,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Madhepura,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5793823304232902,Madhepura,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6032058623198332,Madhepura,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3223187833174584,Madhepura,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2947956836725144,Madhepura,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

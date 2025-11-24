@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dindori,1,Madhya_Pradesh,24.800378922334232,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dindori,2,Madhya_Pradesh,28.10935592077241,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dindori,3,Madhya_Pradesh,32.24697660797956,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dindori,4,Madhya_Pradesh,35.687636660513995,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dindori,5,Madhya_Pradesh,38.57470538122961,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dindori,6,Madhya_Pradesh,35.46445318046288,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dindori,7,Madhya_Pradesh,29.325844810450103,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dindori,8,Madhya_Pradesh,28.109897238392744,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dindori,9,Madhya_Pradesh,29.246774279426383,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dindori,10,Madhya_Pradesh,30.41603187562117,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dindori,11,Madhya_Pradesh,26.6758678830044,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dindori,12,Madhya_Pradesh,26.035605388328836,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4207001617575804,Palghar,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3490504266323478,Palghar,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.297262018392241,Palghar,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2430481232324818,Palghar,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2825983201437992,Palghar,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.259688657689476,Palghar,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Palghar,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Palghar,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5865162295202127,Palghar,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6253556834564338,Palghar,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5762480312121567,Palghar,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5012436485449018,Palghar,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

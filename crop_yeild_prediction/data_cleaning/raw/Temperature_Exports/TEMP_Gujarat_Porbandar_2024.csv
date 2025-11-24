@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Porbandar,1,Gujarat,28.548681822764394,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Porbandar,2,Gujarat,29.85226585341265,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Porbandar,3,Gujarat,31.600347817320294,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Porbandar,4,Gujarat,33.58525052928725,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Porbandar,5,Gujarat,34.44420304466176,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Porbandar,6,Gujarat,34.21638269986893,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Porbandar,7,Gujarat,31.230701179554398,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Porbandar,8,Gujarat,30.453929327553187,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Porbandar,9,Gujarat,31.23620324629499,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Porbandar,10,Gujarat,33.525733440871065,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Porbandar,11,Gujarat,32.2947676177034,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Porbandar,12,Gujarat,27.7594238330477,"{""type"":""MultiPoint"",""coordinates"":[]}"

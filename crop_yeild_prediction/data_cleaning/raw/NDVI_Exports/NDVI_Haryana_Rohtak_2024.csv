@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,,Rohtak,1,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6716490168327717,Rohtak,2,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6586757817818988,Rohtak,3,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.31401706851095307,Rohtak,4,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.15342634708697675,Rohtak,5,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.14578468887843615,Rohtak,6,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Rohtak,7,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.45147004692051507,Rohtak,8,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.47089769668987996,Rohtak,9,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5329393969504507,Rohtak,10,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.20229765240938294,Rohtak,11,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.27528892884667927,Rohtak,12,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"

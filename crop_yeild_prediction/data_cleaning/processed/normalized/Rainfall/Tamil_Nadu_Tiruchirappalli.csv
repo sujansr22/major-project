@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Tiruchirappalli,1,23.8821422284664,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tiruchirappalli,2,0.7938120464690763,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tiruchirappalli,3,0.5707570710547352,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tiruchirappalli,4,7.513311749041124,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tiruchirappalli,5,212.35594728664924,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tiruchirappalli,6,90.70119244911211,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tiruchirappalli,7,68.80604045024717,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tiruchirappalli,8,158.69099006043322,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tiruchirappalli,9,37.98793015334969,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tiruchirappalli,10,292.5852932874873,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tiruchirappalli,11,211.850599954683,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tiruchirappalli,12,160.88384214245124,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

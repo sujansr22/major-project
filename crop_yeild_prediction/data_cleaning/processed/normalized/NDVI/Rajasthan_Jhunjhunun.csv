@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4010947126051191,Jhunjhunun,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4306909359670285,Jhunjhunun,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3394025130798652,Jhunjhunun,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.1757749454265787,Jhunjhunun,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1543297339937685,Jhunjhunun,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1345941980087422,Jhunjhunun,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Jhunjhunun,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5962088902110355,Jhunjhunun,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5981829815184934,Jhunjhunun,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3638567387314327,Jhunjhunun,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2703800284800055,Jhunjhunun,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2867361273261254,Jhunjhunun,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

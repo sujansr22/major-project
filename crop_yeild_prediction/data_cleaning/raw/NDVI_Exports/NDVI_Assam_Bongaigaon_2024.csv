@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.374736472588862,Bongaigaon,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3090850898294594,Bongaigaon,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.33364999441008675,Bongaigaon,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.38628721694910445,Bongaigaon,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.46395905738879206,Bongaigaon,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Bongaigaon,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bongaigaon,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.2261670993197363,Bongaigaon,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5025798154022183,Bongaigaon,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5097821966987407,Bongaigaon,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4534556954842699,Bongaigaon,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.40907732186764106,Bongaigaon,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

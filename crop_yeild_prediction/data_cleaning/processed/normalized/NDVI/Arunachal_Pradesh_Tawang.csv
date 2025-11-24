@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4482673972143055,Tawang,1,Arunachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2802615446328083,Tawang,2,Arunachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3837556558721506,Tawang,3,Arunachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.407282291012239,Tawang,4,Arunachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,,Tawang,5,Arunachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Tawang,6,Arunachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Tawang,7,Arunachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Tawang,8,Arunachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5204139503033347,Tawang,9,Arunachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5856016660898731,Tawang,10,Arunachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5614074925834075,Tawang,11,Arunachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5147359403232461,Tawang,12,Arunachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Dhanbad,1,8.727475392503882,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dhanbad,2,23.852640842619305,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dhanbad,3,27.068775942833813,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dhanbad,4,8.854303365704146,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dhanbad,5,68.21561634681414,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dhanbad,6,113.99367046885268,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dhanbad,7,260.7751318490039,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dhanbad,8,370.1052152374544,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dhanbad,9,310.1549473496575,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dhanbad,10,136.5940771837705,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dhanbad,11,0.0,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dhanbad,12,0.0,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

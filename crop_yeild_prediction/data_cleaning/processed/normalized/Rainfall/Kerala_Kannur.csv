@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kannur,1,39.96337797641996,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kannur,2,4.568057587610511,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kannur,3,0.714441824569272,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kannur,4,22.516481837199912,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kannur,5,390.8600626169224,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kannur,6,790.9182033797831,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kannur,7,1296.6982457045158,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kannur,8,698.1260027434063,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kannur,9,187.2628442579204,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kannur,10,257.11254959894194,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kannur,11,65.9710833426929,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kannur,12,73.8337578903547,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

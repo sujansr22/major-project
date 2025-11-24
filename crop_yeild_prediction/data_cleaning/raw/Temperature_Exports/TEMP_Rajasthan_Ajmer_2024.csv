@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ajmer,1,Rajasthan,22.889286871751008,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ajmer,2,Rajasthan,26.897562192924482,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ajmer,3,Rajasthan,32.453782781731704,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ajmer,4,Rajasthan,37.06927364886765,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ajmer,5,Rajasthan,41.89737422056291,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ajmer,6,Rajasthan,39.62120846783081,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ajmer,7,Rajasthan,34.42934507836505,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ajmer,8,Rajasthan,31.11509288427386,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ajmer,9,Rajasthan,32.660799984443685,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ajmer,10,Rajasthan,35.09952423547104,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ajmer,11,Rajasthan,31.54651149224129,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ajmer,12,Rajasthan,24.839780137155017,"{""type"":""MultiPoint"",""coordinates"":[]}"

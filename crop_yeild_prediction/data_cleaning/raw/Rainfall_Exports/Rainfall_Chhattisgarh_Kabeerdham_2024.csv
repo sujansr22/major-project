@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kabeerdham,1,15.633700266922087,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kabeerdham,2,20.94743356749693,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kabeerdham,3,38.693760985204435,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kabeerdham,4,34.68118246703054,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kabeerdham,5,16.929504251982898,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kabeerdham,6,233.40284929029772,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kabeerdham,7,361.61334230425155,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kabeerdham,8,426.22449957096256,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kabeerdham,9,301.9245557434126,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kabeerdham,10,27.221491977643844,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kabeerdham,11,0.9286509344259491,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kabeerdham,12,7.205472442864122,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

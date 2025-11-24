@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Raichur,1,Karnataka,32.08835896852698,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Raichur,2,Karnataka,34.234783783015345,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Raichur,3,Karnataka,37.688512495379975,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Raichur,4,Karnataka,39.18891052796179,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Raichur,5,Karnataka,37.75717240496972,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Raichur,6,Karnataka,33.17414849458392,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Raichur,7,Karnataka,30.93862195433996,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Raichur,8,Karnataka,31.73708668581012,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Raichur,9,Karnataka,30.97495095669972,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Raichur,10,Karnataka,31.77471711255793,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Raichur,11,Karnataka,30.453511215989543,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Raichur,12,Karnataka,30.97447118528416,"{""type"":""MultiPoint"",""coordinates"":[]}"

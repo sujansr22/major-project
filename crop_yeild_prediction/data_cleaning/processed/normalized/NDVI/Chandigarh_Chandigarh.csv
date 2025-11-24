@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2370133760797831,Chandigarh,1,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.373775481735357,Chandigarh,2,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3949328492395175,Chandigarh,3,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4187870196205742,Chandigarh,4,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3319770963817497,Chandigarh,5,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3204248740047648,Chandigarh,6,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Chandigarh,7,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5199867427569244,Chandigarh,8,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5026232937155677,Chandigarh,9,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4424431427394244,Chandigarh,10,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3435297868616375,Chandigarh,11,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3496523698700668,Chandigarh,12,Chandigarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

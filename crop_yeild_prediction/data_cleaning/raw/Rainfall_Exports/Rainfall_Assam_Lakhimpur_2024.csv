@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Lakhimpur,1,15.925869973183321,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Lakhimpur,2,46.895562112171696,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Lakhimpur,3,116.02924479695368,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Lakhimpur,4,124.42101150394564,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Lakhimpur,5,439.23545407947097,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Lakhimpur,6,587.8078469739212,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Lakhimpur,7,455.09025252916433,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Lakhimpur,8,390.9895940566627,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Lakhimpur,9,275.12358927483206,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Lakhimpur,10,204.14656098374843,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Lakhimpur,11,10.280628564166909,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Lakhimpur,12,8.356470979812228,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

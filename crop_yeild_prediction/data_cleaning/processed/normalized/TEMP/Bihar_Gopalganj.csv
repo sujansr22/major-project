@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Gopalganj,1,Bihar,21.61858800296224,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Gopalganj,2,Bihar,25.557387750624,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Gopalganj,3,Bihar,31.61676129350779,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Gopalganj,4,Bihar,39.05476014152887,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Gopalganj,5,Bihar,37.750733700869496,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Gopalganj,6,Bihar,37.54775226967279,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Gopalganj,7,Bihar,34.061296250582856,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Gopalganj,8,Bihar,33.25492745275516,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Gopalganj,9,Bihar,33.31686277736636,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Gopalganj,10,Bihar,33.8115499602293,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Gopalganj,11,Bihar,30.21915850681588,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Gopalganj,12,Bihar,24.979431690391955,"{""type"":""MultiPoint"",""coordinates"":[]}"

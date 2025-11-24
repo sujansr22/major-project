@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Unnao,1,Uttar_Pradesh,20.51317938745746,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Unnao,2,Uttar_Pradesh,25.95550315994165,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Unnao,3,Uttar_Pradesh,32.36389645114244,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Unnao,4,Uttar_Pradesh,39.675142197374804,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Unnao,5,Uttar_Pradesh,42.1720746232377,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Unnao,6,Uttar_Pradesh,41.26439474963538,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Unnao,7,Uttar_Pradesh,34.61093218279046,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Unnao,8,Uttar_Pradesh,32.70068667963051,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Unnao,9,Uttar_Pradesh,33.199495624696155,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Unnao,10,Uttar_Pradesh,34.63072800194456,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Unnao,11,Uttar_Pradesh,30.241702722411265,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Unnao,12,Uttar_Pradesh,24.849623237724828,"{""type"":""MultiPoint"",""coordinates"":[]}"

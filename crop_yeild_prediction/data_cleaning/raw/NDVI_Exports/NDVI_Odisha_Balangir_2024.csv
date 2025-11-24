@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4255959361122003,Balangir,1,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4212091261887429,Balangir,2,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3798780777179789,Balangir,3,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.42502558519918077,Balangir,4,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3731420748675763,Balangir,5,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.36753658224036306,Balangir,6,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Balangir,7,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Balangir,8,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Balangir,9,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6767140541383371,Balangir,10,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5521073150520849,Balangir,11,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4707718540051088,Balangir,12,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

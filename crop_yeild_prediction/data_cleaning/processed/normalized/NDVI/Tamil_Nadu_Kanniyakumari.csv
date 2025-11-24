@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6889776351629591,Kanniyakumari,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.58155570211383,Kanniyakumari,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5197635313629888,Kanniyakumari,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4289567347904309,Kanniyakumari,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,,Kanniyakumari,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Kanniyakumari,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.5720071594426062,Kanniyakumari,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5572185736217481,Kanniyakumari,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Kanniyakumari,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Kanniyakumari,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,,Kanniyakumari,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7238880499935341,Kanniyakumari,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

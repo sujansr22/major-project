@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Shivpuri,1,Madhya_Pradesh,22.725221040820387,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Shivpuri,2,Madhya_Pradesh,27.47372648659728,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Shivpuri,3,Madhya_Pradesh,33.421074266478925,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Shivpuri,4,Madhya_Pradesh,38.81206378490929,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Shivpuri,5,Madhya_Pradesh,43.154774967228235,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Shivpuri,6,Madhya_Pradesh,40.172388643437785,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Shivpuri,7,Madhya_Pradesh,33.053501858415174,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Shivpuri,8,Madhya_Pradesh,30.763220102172376,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Shivpuri,9,Madhya_Pradesh,31.872156139243554,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Shivpuri,10,Madhya_Pradesh,34.31440285262685,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Shivpuri,11,Madhya_Pradesh,30.03026007023674,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Shivpuri,12,Madhya_Pradesh,25.243181585236236,"{""type"":""MultiPoint"",""coordinates"":[]}"

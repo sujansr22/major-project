@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Ganjam,1,7.7300058320027425,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ganjam,2,20.550479293161246,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ganjam,3,29.64574371709317,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ganjam,4,19.826188465598598,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ganjam,5,87.67494783655776,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ganjam,6,180.57542220584776,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ganjam,7,276.29671778333585,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ganjam,8,331.729357800991,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ganjam,9,201.63056579173443,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ganjam,10,63.651930957899545,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ganjam,11,23.640748051391878,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ganjam,12,4.07050010245539,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

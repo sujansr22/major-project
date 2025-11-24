@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2902725970771595,Baleshwar,1,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3384530745408183,Baleshwar,2,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4341642687267855,Baleshwar,3,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.46673253495339634,Baleshwar,4,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.393813732237402,Baleshwar,5,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4405182157570441,Baleshwar,6,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Baleshwar,7,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Baleshwar,8,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Baleshwar,9,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7323555898582728,Baleshwar,10,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.610743143819849,Baleshwar,11,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4113250539931525,Baleshwar,12,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

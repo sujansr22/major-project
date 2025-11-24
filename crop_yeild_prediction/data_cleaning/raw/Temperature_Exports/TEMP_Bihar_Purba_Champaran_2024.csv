@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Purba_Champaran,1,Bihar,21.94575284170447,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Purba_Champaran,2,Bihar,25.393864438098436,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Purba_Champaran,3,Bihar,31.30048434962764,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Purba_Champaran,4,Bihar,38.08076180077273,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Purba_Champaran,5,Bihar,36.859579203762806,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Purba_Champaran,6,Bihar,36.43118875636934,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Purba_Champaran,7,Bihar,34.127215969539165,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Purba_Champaran,8,Bihar,33.41448289377905,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Purba_Champaran,9,Bihar,33.39045999216083,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Purba_Champaran,10,Bihar,33.61052550534744,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Purba_Champaran,11,Bihar,30.23042583571307,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Purba_Champaran,12,Bihar,25.00641973234784,"{""type"":""MultiPoint"",""coordinates"":[]}"

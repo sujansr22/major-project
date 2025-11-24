@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3830874571622755,Haora,1,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4358689753435031,Haora,2,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5054891287142089,Haora,3,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.52372802594128,Haora,4,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4554000644749347,Haora,5,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5418843910659835,Haora,6,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Haora,7,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Haora,8,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.2370330741358442,Haora,9,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4682320397347441,Haora,10,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4737132120248063,Haora,11,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4396426215338688,Haora,12,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

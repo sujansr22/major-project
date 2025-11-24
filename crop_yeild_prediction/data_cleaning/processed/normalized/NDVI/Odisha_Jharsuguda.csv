@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2707397172371147,Jharsuguda,1,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2587477466014222,Jharsuguda,2,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2979697484896058,Jharsuguda,3,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3053520632295458,Jharsuguda,4,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2945142668768877,Jharsuguda,5,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.32388932401984,Jharsuguda,6,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Jharsuguda,7,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Jharsuguda,8,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Jharsuguda,9,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3708598342995525,Jharsuguda,10,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4035982825553418,Jharsuguda,11,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2881293496753394,Jharsuguda,12,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

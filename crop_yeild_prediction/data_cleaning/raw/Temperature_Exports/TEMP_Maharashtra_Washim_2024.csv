@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Washim,1,Maharashtra,29.663281064788187,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Washim,2,Maharashtra,33.604952529323434,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Washim,3,Maharashtra,37.31291699122836,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Washim,4,Maharashtra,38.13226312640408,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Washim,5,Maharashtra,40.83723597611227,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Washim,6,Maharashtra,36.27525315812644,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Washim,7,Maharashtra,29.934061480452907,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Washim,8,Maharashtra,29.84499046070826,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Washim,9,Maharashtra,30.075692304218723,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Washim,10,Maharashtra,32.73926575676499,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Washim,11,Maharashtra,30.32332215712172,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Washim,12,Maharashtra,30.663097052415303,"{""type"":""MultiPoint"",""coordinates"":[]}"

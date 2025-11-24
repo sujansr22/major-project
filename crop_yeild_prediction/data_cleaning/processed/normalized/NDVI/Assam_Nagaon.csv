@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3747632156258296,Nagaon,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3548716060702279,Nagaon,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3501021303678801,Nagaon,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.433974865376697,Nagaon,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4622151745358269,Nagaon,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Nagaon,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.4689923889157054,Nagaon,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Nagaon,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5987238115793482,Nagaon,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4957277657250043,Nagaon,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5756731189684522,Nagaon,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4382460967153375,Nagaon,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

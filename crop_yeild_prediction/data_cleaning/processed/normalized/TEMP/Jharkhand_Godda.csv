@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Godda,1,Jharkhand,23.058586395384147,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Godda,2,Jharkhand,27.37545045045045,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Godda,3,Jharkhand,32.56479906873166,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Godda,4,Jharkhand,40.03529962546816,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Godda,5,Jharkhand,37.67796588723556,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Godda,6,Jharkhand,36.69922056888349,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Godda,7,Jharkhand,33.575627593886026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Godda,8,Jharkhand,32.52957789249923,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Godda,9,Jharkhand,33.081427776090685,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Godda,10,Jharkhand,32.73406215203968,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Godda,11,Jharkhand,30.46969581941492,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Godda,12,Jharkhand,26.45047322603502,"{""type"":""MultiPoint"",""coordinates"":[]}"

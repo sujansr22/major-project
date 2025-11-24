@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Tapi,1,Gujarat,31.326373992775764,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tapi,2,Gujarat,34.2968176345281,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tapi,3,Gujarat,36.56687968880241,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tapi,4,Gujarat,39.901668982124654,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tapi,5,Gujarat,40.5282541446698,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tapi,6,Gujarat,35.8988385662684,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tapi,7,Gujarat,31.23897008428267,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tapi,8,Gujarat,30.9673779753635,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tapi,9,Gujarat,30.97717514124292,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tapi,10,Gujarat,34.915680281559666,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tapi,11,Gujarat,33.34037788274518,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tapi,12,Gujarat,32.135667314994905,"{""type"":""MultiPoint"",""coordinates"":[]}"

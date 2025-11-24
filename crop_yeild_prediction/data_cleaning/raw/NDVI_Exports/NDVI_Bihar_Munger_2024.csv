@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3364122319922625,Munger,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5020303254343531,Munger,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.448440956393251,Munger,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3182115111449097,Munger,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.21675908106246247,Munger,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4004163451889423,Munger,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Munger,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Munger,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Munger,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.20746398934591487,Munger,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2841531997256405,Munger,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.33529489700467313,Munger,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

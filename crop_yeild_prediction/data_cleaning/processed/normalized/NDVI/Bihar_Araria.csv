@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.449222870286075,Araria,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.460057079484075,Araria,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6311257343718568,Araria,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5565438497436549,Araria,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4795890814280426,Araria,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4088298489801701,Araria,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Araria,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6656064490770823,Araria,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6717844942545143,Araria,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4565360609877959,Araria,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.31939955334433,Araria,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.259745503686094,Araria,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Nizamabad,1,Telangana,31.250685064764973,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nizamabad,2,Telangana,33.813913062998985,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nizamabad,3,Telangana,36.93034339292258,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nizamabad,4,Telangana,38.776585825781744,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nizamabad,5,Telangana,39.681499884014116,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nizamabad,6,Telangana,35.34059055501091,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nizamabad,7,Telangana,29.979137514311127,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nizamabad,8,Telangana,30.78566115671555,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nizamabad,9,Telangana,30.437087782575162,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nizamabad,10,Telangana,32.334546570186355,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nizamabad,11,Telangana,30.30405875618277,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nizamabad,12,Telangana,31.028800407072858,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Agra,1,13.294310288582636,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Agra,2,7.481984093788967,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Agra,3,13.474057999822996,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Agra,4,3.955549903602657,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Agra,5,5.335567649362173,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Agra,6,86.8403833316052,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Agra,7,286.39394498509307,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Agra,8,332.7180216121069,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Agra,9,320.56506096349017,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Agra,10,12.743219322520517,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Agra,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Agra,12,5.317200153357804,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

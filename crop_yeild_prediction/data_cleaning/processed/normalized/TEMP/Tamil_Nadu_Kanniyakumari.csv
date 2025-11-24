@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kanniyakumari,1,Tamil_Nadu,30.89965249306938,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kanniyakumari,2,Tamil_Nadu,32.269091406036466,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kanniyakumari,3,Tamil_Nadu,33.354464878372575,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kanniyakumari,4,Tamil_Nadu,33.56928663464917,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kanniyakumari,5,Tamil_Nadu,31.77766194213425,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kanniyakumari,6,Tamil_Nadu,29.955179415095067,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kanniyakumari,7,Tamil_Nadu,29.333044394986523,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kanniyakumari,8,Tamil_Nadu,29.510050368982075,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kanniyakumari,9,Tamil_Nadu,30.68032486041154,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kanniyakumari,10,Tamil_Nadu,30.041825777986013,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kanniyakumari,11,Tamil_Nadu,29.287813829994928,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kanniyakumari,12,Tamil_Nadu,29.817715044316905,"{""type"":""MultiPoint"",""coordinates"":[]}"

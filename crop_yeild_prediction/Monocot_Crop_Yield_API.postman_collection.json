@@ -1,0 +1,158 @@
+{
+  "info": {
+    "name": "Monocot Crop Yield API",
+    "_postman_id": "a1b2c3d4-5678-90ef-gh12-ijkl34567890",
+    "description": "Postman collection for testing Monocot Crop Yield Prediction API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Welcome",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5000/",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5000",
+          "path": [""]
+        }
+      }
+    },
+    {
+      "name": "Available Crops",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5000/available_crops",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5000",
+          "path": ["available_crops"]
+        }
+      }
+    },
+    {
+      "name": "Predict Yield",
+      "item": [
+        {
+          "name": "Predict Rice Yield",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"NDVI\": 0.65,\n  \"EVI\": 0.42,\n  \"SAVI\": 0.53,\n  \"rainfall\": 150.0,\n  \"temperature\": 28.0,\n  \"humidity\": 70.0,\n  \"crop\": \"RICE_YIELD_Kg_per_ha\"\n}"
+            },
+            "url": {
+              "raw": "http://127.0.0.1:5000/predict",
+              "protocol": "http",
+              "host": ["127.0.0.1"],
+              "port": "5000",
+              "path": ["predict"]
+            }
+          }
+        },
+        {
+          "name": "Predict Wheat Yield",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"NDVI\": 0.58,\n  \"EVI\": 0.39,\n  \"SAVI\": 0.47,\n  \"rainfall\": 100.0,\n  \"temperature\": 22.5,\n  \"humidity\": 60.0,\n  \"crop\": \"WHEAT_YIELD_Kg_per_ha\"\n}"
+            },
+            "url": {
+              "raw": "http://127.0.0.1:5000/predict",
+              "protocol": "http",
+              "host": ["127.0.0.1"],
+              "port": "5000",
+              "path": ["predict"]
+            }
+          }
+        },
+        {
+          "name": "Predict Maize Yield",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"NDVI\": 0.61,\n  \"EVI\": 0.36,\n  \"SAVI\": 0.50,\n  \"rainfall\": 130.0,\n  \"temperature\": 29.0,\n  \"humidity\": 68.0,\n  \"crop\": \"MAIZE_YIELD_Kg_per_ha\"\n}"
+            },
+            "url": {
+              "raw": "http://127.0.0.1:5000/predict",
+              "protocol": "http",
+              "host": ["127.0.0.1"],
+              "port": "5000",
+              "path": ["predict"]
+            }
+          }
+        },
+        {
+          "name": "Predict Barley Yield",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"NDVI\": 0.56,\n  \"EVI\": 0.34,\n  \"SAVI\": 0.45,\n  \"rainfall\": 120.5,\n  \"temperature\": 27.8,\n  \"humidity\": 65.2,\n  \"crop\": \"BARLEY_YIELD_Kg_per_ha\"\n}"
+            },
+            "url": {
+              "raw": "http://127.0.0.1:5000/predict",
+              "protocol": "http",
+              "host": ["127.0.0.1"],
+              "port": "5000",
+              "path": ["predict"]
+            }
+          }
+        },
+        {
+          "name": "Predict Onion Yield",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"NDVI\": 0.60,\n  \"EVI\": 0.38,\n  \"SAVI\": 0.49,\n  \"rainfall\": 110.0,\n  \"temperature\": 26.0,\n  \"humidity\": 63.0,\n  \"crop\": \"ONION_YIELD_Kg_per_ha\"\n}"
+            },
+            "url": {
+              "raw": "http://127.0.0.1:5000/predict",
+              "protocol": "http",
+              "host": ["127.0.0.1"],
+              "port": "5000",
+              "path": ["predict"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

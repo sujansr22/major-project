@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Baramulla,1,Jammu_and_Kashmir,9.348418475670517,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Baramulla,2,Jammu_and_Kashmir,5.864032237098659,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Baramulla,3,Jammu_and_Kashmir,12.385586463884913,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Baramulla,4,Jammu_and_Kashmir,16.79084232419081,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Baramulla,5,Jammu_and_Kashmir,23.408730880887383,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Baramulla,6,Jammu_and_Kashmir,26.681119199272047,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Baramulla,7,Jammu_and_Kashmir,28.64651414706009,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Baramulla,8,Jammu_and_Kashmir,26.13299103080721,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Baramulla,9,Jammu_and_Kashmir,26.28871484899691,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Baramulla,10,Jammu_and_Kashmir,22.038097404566905,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Baramulla,11,Jammu_and_Kashmir,15.55456475583863,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Baramulla,12,Jammu_and_Kashmir,7.662392218033709,"{""type"":""MultiPoint"",""coordinates"":[]}"

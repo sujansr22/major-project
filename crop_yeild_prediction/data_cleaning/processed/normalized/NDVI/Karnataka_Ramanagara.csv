@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4239425787660548,Ramanagara,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.351867849795038,Ramanagara,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3212558052828371,Ramanagara,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3055453422628642,Ramanagara,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2987867703416785,Ramanagara,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.35115094131788,Ramanagara,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Ramanagara,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Ramanagara,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5379598459462561,Ramanagara,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Ramanagara,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5176860125868071,Ramanagara,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5739954076665055,Ramanagara,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

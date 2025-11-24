@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jashpur,1,Chhattisgarh,24.38790927255821,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jashpur,2,Chhattisgarh,27.707495004649125,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jashpur,3,Chhattisgarh,32.191566265060246,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jashpur,4,Chhattisgarh,37.32080341068708,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jashpur,5,Chhattisgarh,39.05906186321642,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jashpur,6,Chhattisgarh,36.35572734286903,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jashpur,7,Chhattisgarh,30.418066354086314,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jashpur,8,Chhattisgarh,29.416661720774716,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jashpur,9,Chhattisgarh,30.15130274793758,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jashpur,10,Chhattisgarh,31.137606583971355,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jashpur,11,Chhattisgarh,27.221249530140256,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jashpur,12,Chhattisgarh,26.339455358379325,"{""type"":""MultiPoint"",""coordinates"":[]}"

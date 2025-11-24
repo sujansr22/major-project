@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7387119746586338,Lunglei,1,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7155735138445593,Lunglei,2,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.734720937757663,Lunglei,3,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.6740616550794786,Lunglei,4,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.7191587252224397,Lunglei,5,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5677935188492116,Lunglei,6,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Lunglei,7,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Lunglei,8,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.8442833998772734,Lunglei,9,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7436160327243638,Lunglei,10,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.8434039156358305,Lunglei,11,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.8715480884340805,Lunglei,12,Mizoram,"{""type"":""MultiPoint"",""coordinates"":[]}"

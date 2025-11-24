@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Munger,1,Bihar,22.418847757005487,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Munger,2,Bihar,26.962638768519657,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Munger,3,Bihar,32.14119516322067,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Munger,4,Bihar,39.406231686682354,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Munger,5,Bihar,37.69368164747636,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Munger,6,Bihar,37.02429532417152,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Munger,7,Bihar,33.92256613429079,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Munger,8,Bihar,32.86997647641452,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Munger,9,Bihar,33.13358920391236,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Munger,10,Bihar,32.96838347571292,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Munger,11,Bihar,30.58597251454747,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Munger,12,Bihar,26.321922330898435,"{""type"":""MultiPoint"",""coordinates"":[]}"

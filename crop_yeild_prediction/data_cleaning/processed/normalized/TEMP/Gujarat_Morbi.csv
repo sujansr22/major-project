@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Morbi,1,Gujarat,29.41859518479056,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Morbi,2,Gujarat,32.78077867037008,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Morbi,3,Gujarat,36.38406623008131,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Morbi,4,Gujarat,40.17506075879658,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Morbi,5,Gujarat,42.288558190764704,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Morbi,6,Gujarat,39.35401606666112,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Morbi,7,Gujarat,33.87472314341473,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Morbi,8,Gujarat,32.455104337519614,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Morbi,9,Gujarat,33.413788355861016,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Morbi,10,Gujarat,36.56067139966721,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Morbi,11,Gujarat,34.37768266548542,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Morbi,12,Gujarat,28.67710680378801,"{""type"":""MultiPoint"",""coordinates"":[]}"

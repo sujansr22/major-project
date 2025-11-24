@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Srinagar,1,Jammu_and_Kashmir,6.437274979355905,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Srinagar,2,Jammu_and_Kashmir,5.726201486374899,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Srinagar,3,Jammu_and_Kashmir,12.240941370767958,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Srinagar,4,Jammu_and_Kashmir,16.458554913294797,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Srinagar,5,Jammu_and_Kashmir,23.0651362510322,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Srinagar,6,Jammu_and_Kashmir,26.367448389760522,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Srinagar,7,Jammu_and_Kashmir,29.216044591246902,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Srinagar,8,Jammu_and_Kashmir,26.834855491329485,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Srinagar,9,Jammu_and_Kashmir,26.761965317919067,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Srinagar,10,Jammu_and_Kashmir,22.84516102394715,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Srinagar,11,Jammu_and_Kashmir,15.093203963666394,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Srinagar,12,Jammu_and_Kashmir,5.179892650701897,"{""type"":""MultiPoint"",""coordinates"":[]}"

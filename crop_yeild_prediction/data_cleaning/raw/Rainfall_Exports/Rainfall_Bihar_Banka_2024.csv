@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Banka,1,3.129495776557479,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Banka,2,12.074897500349643,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Banka,3,25.70592361150698,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Banka,4,5.941003309673348,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Banka,5,78.84257944559907,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Banka,6,126.5601277469968,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Banka,7,229.70046716301394,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Banka,8,209.9398694040951,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Banka,9,314.2828556413489,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Banka,10,46.18236374986054,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Banka,11,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Banka,12,0.0033575934829167473,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

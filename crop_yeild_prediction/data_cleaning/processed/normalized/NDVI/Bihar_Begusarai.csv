@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2775612895938256,Begusarai,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5132592833933006,Begusarai,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4970763468309653,Begusarai,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3226843335904747,Begusarai,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2314946493500956,Begusarai,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.299050799308959,Begusarai,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Begusarai,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Begusarai,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.2299698363012031,Begusarai,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3431674039471842,Begusarai,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2377508490444785,Begusarai,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3389214878501131,Begusarai,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

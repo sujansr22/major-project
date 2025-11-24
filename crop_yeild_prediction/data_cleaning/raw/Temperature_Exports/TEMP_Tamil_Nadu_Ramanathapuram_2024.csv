@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ramanathapuram,1,Tamil_Nadu,31.479228473751306,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ramanathapuram,2,Tamil_Nadu,33.02766108471434,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ramanathapuram,3,Tamil_Nadu,34.838648742612136,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ramanathapuram,4,Tamil_Nadu,36.109363773322514,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ramanathapuram,5,Tamil_Nadu,35.830730675628686,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ramanathapuram,6,Tamil_Nadu,35.5877607486383,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ramanathapuram,7,Tamil_Nadu,36.44958859659286,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ramanathapuram,8,Tamil_Nadu,35.31372117278944,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ramanathapuram,9,Tamil_Nadu,36.42222157839844,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ramanathapuram,10,Tamil_Nadu,33.24955383010779,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ramanathapuram,11,Tamil_Nadu,30.654731139181838,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ramanathapuram,12,Tamil_Nadu,30.86531029087959,"{""type"":""MultiPoint"",""coordinates"":[]}"

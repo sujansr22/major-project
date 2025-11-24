@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kandhamal,1,Odisha,25.921994883051564,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kandhamal,2,Odisha,28.896528615661914,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kandhamal,3,Odisha,31.86546713959674,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kandhamal,4,Odisha,35.27968411565465,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kandhamal,5,Odisha,35.586508409530296,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kandhamal,6,Odisha,33.347219112965334,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kandhamal,7,Odisha,28.433290692096357,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kandhamal,8,Odisha,28.55862976261428,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kandhamal,9,Odisha,29.4838270994752,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kandhamal,10,Odisha,30.146300388132172,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kandhamal,11,Odisha,26.45586850023984,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kandhamal,12,Odisha,26.223827971682333,"{""type"":""MultiPoint"",""coordinates"":[]}"

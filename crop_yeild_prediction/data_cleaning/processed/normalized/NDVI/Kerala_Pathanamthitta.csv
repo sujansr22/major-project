@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7171688169080485,Pathanamthitta,1,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6838944957559965,Pathanamthitta,2,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6331371505458728,Pathanamthitta,3,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.6077992808962078,Pathanamthitta,4,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.7480200744886716,Pathanamthitta,5,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Pathanamthitta,6,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Pathanamthitta,7,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Pathanamthitta,8,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Pathanamthitta,9,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Pathanamthitta,10,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5475749641283572,Pathanamthitta,11,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.742150543560992,Pathanamthitta,12,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

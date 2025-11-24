@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Tamenglong,1,Manipur,20.102480722745145,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tamenglong,2,Manipur,21.800854816275265,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tamenglong,3,Manipur,25.69557467151019,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tamenglong,4,Manipur,29.557802055340225,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tamenglong,5,Manipur,28.50506137661883,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tamenglong,6,Manipur,28.08649444301899,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tamenglong,7,Manipur,28.85446381547853,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tamenglong,8,Manipur,27.776138067007857,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tamenglong,9,Manipur,29.087491053463147,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tamenglong,10,Manipur,26.98951803486784,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tamenglong,11,Manipur,24.819852534064356,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tamenglong,12,Manipur,22.04108654845984,"{""type"":""MultiPoint"",""coordinates"":[]}"

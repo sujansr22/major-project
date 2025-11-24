@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Fatehgarh_Sahib,1,Punjab,16.47218193501009,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Fatehgarh_Sahib,2,Punjab,22.962323297227822,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Fatehgarh_Sahib,3,Punjab,29.062171837708814,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Fatehgarh_Sahib,4,Punjab,34.67570681108866,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Fatehgarh_Sahib,5,Punjab,40.85107857536259,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Fatehgarh_Sahib,6,Punjab,40.83228841564161,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Fatehgarh_Sahib,7,Punjab,35.477799706260306,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Fatehgarh_Sahib,8,Punjab,33.32062144299614,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Fatehgarh_Sahib,9,Punjab,33.3777354507068,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Fatehgarh_Sahib,10,Punjab,33.701445749954104,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Fatehgarh_Sahib,11,Punjab,28.434968790159708,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Fatehgarh_Sahib,12,Punjab,22.038700201946018,"{""type"":""MultiPoint"",""coordinates"":[]}"

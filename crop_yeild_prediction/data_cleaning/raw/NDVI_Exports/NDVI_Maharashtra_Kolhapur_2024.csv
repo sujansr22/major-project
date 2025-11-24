@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.46109900366209006,Kolhapur,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4024269754669671,Kolhapur,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3718096033096116,Kolhapur,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3950647300292471,Kolhapur,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4456693445516615,Kolhapur,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.46826717936628853,Kolhapur,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kolhapur,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kolhapur,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6905874832965929,Kolhapur,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.64330405510611,Kolhapur,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5863102230145857,Kolhapur,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4957091110135452,Kolhapur,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

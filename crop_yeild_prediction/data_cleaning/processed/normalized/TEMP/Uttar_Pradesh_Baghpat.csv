@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Baghpat,1,Uttar_Pradesh,17.60697636244254,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Baghpat,2,Uttar_Pradesh,23.73952724885095,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Baghpat,3,Uttar_Pradesh,29.740787097833213,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Baghpat,4,Uttar_Pradesh,35.655983256730124,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Baghpat,5,Uttar_Pradesh,40.30905695994747,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Baghpat,6,Uttar_Pradesh,39.890700919238334,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Baghpat,7,Uttar_Pradesh,34.51604973736046,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Baghpat,8,Uttar_Pradesh,32.82063772160209,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Baghpat,9,Uttar_Pradesh,32.65446897570583,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Baghpat,10,Uttar_Pradesh,33.02732682206171,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Baghpat,11,Uttar_Pradesh,28.33627298095861,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Baghpat,12,Uttar_Pradesh,22.22921864740643,"{""type"":""MultiPoint"",""coordinates"":[]}"

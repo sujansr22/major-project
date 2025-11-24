@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Lakhisarai,1,2.778581990471169,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Lakhisarai,2,11.184393991017316,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Lakhisarai,3,22.130040785384853,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Lakhisarai,4,8.567155420444257,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Lakhisarai,5,46.86174683815568,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Lakhisarai,6,114.01942168883244,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Lakhisarai,7,241.11723067711824,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Lakhisarai,8,264.6342829621697,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Lakhisarai,9,261.9700640322816,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Lakhisarai,10,47.07972912203853,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Lakhisarai,11,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Lakhisarai,12,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

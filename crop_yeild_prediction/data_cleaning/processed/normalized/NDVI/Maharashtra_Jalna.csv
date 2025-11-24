@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5137850111389103,Jalna,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4139128926426776,Jalna,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2933604651960121,Jalna,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2251603668411833,Jalna,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1811942383511893,Jalna,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1451382407102442,Jalna,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Jalna,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Jalna,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6182776501867396,Jalna,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5430160284725124,Jalna,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5179357196315031,Jalna,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4759812904438253,Jalna,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

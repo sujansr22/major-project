@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.47257167555527957,Jashpur,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4419996219542686,Jashpur,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3655067483324696,Jashpur,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.35214315053426043,Jashpur,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.35581519318855775,Jashpur,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4025045792532252,Jashpur,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Jashpur,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Jashpur,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Jashpur,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5904534887371394,Jashpur,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5248304969651266,Jashpur,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5067444673441512,Jashpur,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

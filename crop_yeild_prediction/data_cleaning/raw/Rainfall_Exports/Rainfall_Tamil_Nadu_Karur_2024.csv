@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Karur,1,16.17344565835739,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Karur,2,0.09597777936837636,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Karur,3,0.007744120960092643,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Karur,4,5.716776467163241,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Karur,5,206.3756220365793,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Karur,6,23.90929961081284,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Karur,7,38.40968220571292,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Karur,8,131.03908076703962,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Karur,9,31.81076154455201,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Karur,10,267.68563464400773,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Karur,11,148.3232676633799,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Karur,12,117.27390099883898,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

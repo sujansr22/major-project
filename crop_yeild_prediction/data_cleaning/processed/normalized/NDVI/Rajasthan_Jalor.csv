@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3592459166385977,Jalor,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3440989444669873,Jalor,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2452282834722144,Jalor,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2126948832613588,Jalor,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1949715370696398,Jalor,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1685555543803653,Jalor,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Jalor,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.3773996079868142,Jalor,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4634569516036348,Jalor,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3754203629718109,Jalor,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3128344441136486,Jalor,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3163277152754095,Jalor,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Bagalkot,1,0.020427618095615784,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bagalkot,2,0.0,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bagalkot,3,0.0,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bagalkot,4,35.899057465958286,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bagalkot,5,90.77130899153111,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bagalkot,6,40.69772761367843,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bagalkot,7,72.80858641120466,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bagalkot,8,51.5323304613122,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bagalkot,9,123.41522504831099,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bagalkot,10,151.74936223756225,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bagalkot,11,6.027781622476845,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bagalkot,12,5.514889970672031,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

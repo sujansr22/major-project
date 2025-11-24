@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4750534941010138,Rae_Bareli,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6221173782739292,Rae_Bareli,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6000523154907373,Rae_Bareli,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3108370914097079,Rae_Bareli,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2484091633441429,Rae_Bareli,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2210239159618438,Rae_Bareli,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Rae_Bareli,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Rae_Bareli,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.709614133466432,Rae_Bareli,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5830875035949207,Rae_Bareli,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3378600045423034,Rae_Bareli,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3476062318002237,Rae_Bareli,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Valsad,1,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Valsad,2,1.3094214151281838,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Valsad,3,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Valsad,4,0.7864878841328455,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Valsad,5,0.15204883300362151,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Valsad,6,320.5021329513057,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Valsad,7,1001.7616455587265,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Valsad,8,652.9790996723593,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Valsad,9,373.9925114483173,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Valsad,10,110.48429417567426,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Valsad,11,0.6434664063967394,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Valsad,12,1.6593439301758037,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

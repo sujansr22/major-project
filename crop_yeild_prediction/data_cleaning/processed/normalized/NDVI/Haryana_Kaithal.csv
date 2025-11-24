@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4033197777801452,Kaithal,1,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7746660910888703,Kaithal,2,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.745223804720566,Kaithal,3,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3598230926595593,Kaithal,4,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1757346560241948,Kaithal,5,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1465716646450642,Kaithal,6,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.2724619424632074,Kaithal,7,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6801253210341904,Kaithal,8,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5926925419687374,Kaithal,9,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.397412734495893,Kaithal,10,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2133170427122178,Kaithal,11,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4095504789401332,Kaithal,12,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"

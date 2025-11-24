@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Karnal,1,Haryana,16.995005887795436,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Karnal,2,Haryana,23.68327445537893,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Karnal,3,Haryana,29.47145891159896,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Karnal,4,Haryana,35.51715240979056,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Karnal,5,Haryana,40.7201341576247,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Karnal,6,Haryana,40.72206030784761,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Karnal,7,Haryana,35.09408907393391,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Karnal,8,Haryana,33.15665951720077,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Karnal,9,Haryana,32.80317099840188,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Karnal,10,Haryana,33.135444528555794,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Karnal,11,Haryana,27.988068803095302,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Karnal,12,Haryana,21.7769576919842,"{""type"":""MultiPoint"",""coordinates"":[]}"

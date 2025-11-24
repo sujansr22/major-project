@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Dhubri,1,6.585784490879412,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dhubri,2,9.082764951787722,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dhubri,3,101.03375580577317,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dhubri,4,83.89550421038301,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dhubri,5,361.19337741992393,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dhubri,6,818.6943496980141,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dhubri,7,496.0934129721804,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dhubri,8,254.29201354687655,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dhubri,9,352.9455700589185,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dhubri,10,161.4610005926225,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dhubri,11,8.29144707716133,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dhubri,12,0.0,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

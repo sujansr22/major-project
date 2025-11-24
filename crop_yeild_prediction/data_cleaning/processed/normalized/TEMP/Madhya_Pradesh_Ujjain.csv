@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ujjain,1,Madhya_Pradesh,25.92454462272782,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ujjain,2,Madhya_Pradesh,30.236838629953503,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ujjain,3,Madhya_Pradesh,34.63575100697096,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ujjain,4,Madhya_Pradesh,37.76074841290055,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ujjain,5,Madhya_Pradesh,41.01293827998979,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ujjain,6,Madhya_Pradesh,36.80157436492437,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ujjain,7,Madhya_Pradesh,30.591289583156463,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ujjain,8,Madhya_Pradesh,28.79354783937516,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ujjain,9,Madhya_Pradesh,30.306759675882688,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ujjain,10,Madhya_Pradesh,33.12918753714237,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ujjain,11,Madhya_Pradesh,30.266142192791307,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ujjain,12,Madhya_Pradesh,27.249774080048287,"{""type"":""MultiPoint"",""coordinates"":[]}"

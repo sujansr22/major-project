@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,South_Goa,1,3.1515447223296587,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,South_Goa,2,0.9258728975993379,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,South_Goa,3,0.0,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,South_Goa,4,35.458173114931526,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,South_Goa,5,110.10334504441626,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,South_Goa,6,832.0858740589557,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,South_Goa,7,1762.6350971876832,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,South_Goa,8,885.0808565458639,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,South_Goa,9,223.28389540598215,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,South_Goa,10,313.1048499064509,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,South_Goa,11,12.235057596705287,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,South_Goa,12,19.893419269195192,Goa,"{""type"":""MultiPoint"",""coordinates"":[]}"

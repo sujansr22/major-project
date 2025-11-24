@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3676777109163431,Haveri,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3375566485152789,Haveri,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2907716756631062,Haveri,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2723948392193649,Haveri,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2747030730253171,Haveri,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Haveri,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Haveri,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Haveri,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Haveri,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4389933299286979,Haveri,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4787185271349093,Haveri,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.412132876211108,Haveri,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

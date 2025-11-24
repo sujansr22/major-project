@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Narayanpur,1,10.341516671913256,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Narayanpur,2,11.96348847295099,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Narayanpur,3,22.429705323685965,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Narayanpur,4,33.90944676066168,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Narayanpur,5,79.94212164934115,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Narayanpur,6,205.8807238754868,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Narayanpur,7,411.6799847975726,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Narayanpur,8,437.4061982732457,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Narayanpur,9,234.4186182383684,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Narayanpur,10,59.35401051435637,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Narayanpur,11,11.512730122912672,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Narayanpur,12,6.840793061719681,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

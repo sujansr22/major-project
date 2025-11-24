@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Tiruchirappalli,1,Tamil_Nadu,32.01083099779596,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tiruchirappalli,2,Tamil_Nadu,34.569097439525464,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tiruchirappalli,3,Tamil_Nadu,36.74732388234332,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tiruchirappalli,4,Tamil_Nadu,37.93697722510949,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tiruchirappalli,5,Tamil_Nadu,36.66975864602323,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tiruchirappalli,6,Tamil_Nadu,35.53472422519114,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tiruchirappalli,7,Tamil_Nadu,35.18781121602132,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tiruchirappalli,8,Tamil_Nadu,34.74485184076622,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tiruchirappalli,9,Tamil_Nadu,35.90086392207012,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tiruchirappalli,10,Tamil_Nadu,32.94556338603029,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tiruchirappalli,11,Tamil_Nadu,30.89465728823702,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tiruchirappalli,12,Tamil_Nadu,31.08895132105248,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.46199586243151297,Kabeerdham,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.45958145549251245,Kabeerdham,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3516020685440376,Kabeerdham,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3412047404336119,Kabeerdham,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.35235448409082437,Kabeerdham,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.359224026138731,Kabeerdham,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kabeerdham,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kabeerdham,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Kabeerdham,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6880562968519479,Kabeerdham,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5122839135075444,Kabeerdham,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3871229603292504,Kabeerdham,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

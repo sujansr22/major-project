@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kollam,1,Kerala,31.728833615688693,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kollam,2,Kerala,33.24079778222702,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kollam,3,Kerala,33.6515940243339,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kollam,4,Kerala,33.493313311771665,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kollam,5,Kerala,31.743605934596225,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kollam,6,Kerala,30.04170388623648,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kollam,7,Kerala,29.22803275322143,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kollam,8,Kerala,29.62360747471636,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kollam,9,Kerala,30.33523794855999,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kollam,10,Kerala,29.93792545818575,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kollam,11,Kerala,29.605842189024077,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kollam,12,Kerala,29.920658144668625,"{""type"":""MultiPoint"",""coordinates"":[]}"

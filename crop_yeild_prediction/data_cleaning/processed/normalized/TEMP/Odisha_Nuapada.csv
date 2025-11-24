@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Nuapada,1,Odisha,28.25294731272204,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nuapada,2,Odisha,31.332303273112117,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nuapada,3,Odisha,34.88007861516367,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nuapada,4,Odisha,37.87973845339784,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nuapada,5,Odisha,40.49318618187317,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nuapada,6,Odisha,37.5395313326782,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nuapada,7,Odisha,30.47309093657873,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nuapada,8,Odisha,30.367545543880876,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nuapada,9,Odisha,31.30474563459066,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nuapada,10,Odisha,32.81823267064785,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nuapada,11,Odisha,29.138394436465354,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nuapada,12,Odisha,29.0199894171895,"{""type"":""MultiPoint"",""coordinates"":[]}"

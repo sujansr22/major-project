@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5550675892074431,Visakhapatnam,1,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4708774332517205,Visakhapatnam,2,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.46162788627819773,Visakhapatnam,3,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4423880845082826,Visakhapatnam,4,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4974230677196537,Visakhapatnam,5,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5326376033098071,Visakhapatnam,6,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Visakhapatnam,7,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Visakhapatnam,8,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6038284997067672,Visakhapatnam,9,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6673391435223549,Visakhapatnam,10,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.719096617140979,Visakhapatnam,11,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6750149931388327,Visakhapatnam,12,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

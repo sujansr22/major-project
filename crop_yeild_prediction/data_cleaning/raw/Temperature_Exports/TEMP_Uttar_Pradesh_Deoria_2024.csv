@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Deoria,1,Uttar_Pradesh,21.495979844451746,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Deoria,2,Uttar_Pradesh,25.880346149633027,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Deoria,3,Uttar_Pradesh,32.023373863511885,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Deoria,4,Uttar_Pradesh,40.054728885967805,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Deoria,5,Uttar_Pradesh,39.18124657684302,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Deoria,6,Uttar_Pradesh,38.63080731734034,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Deoria,7,Uttar_Pradesh,34.01890020812793,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Deoria,8,Uttar_Pradesh,33.121978310877424,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Deoria,9,Uttar_Pradesh,33.20211195092563,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Deoria,10,Uttar_Pradesh,34.064217329389855,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Deoria,11,Uttar_Pradesh,30.27882791105268,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Deoria,12,Uttar_Pradesh,24.933236937232984,"{""type"":""MultiPoint"",""coordinates"":[]}"

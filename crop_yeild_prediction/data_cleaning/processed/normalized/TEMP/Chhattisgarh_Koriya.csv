@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Koriya,1,Chhattisgarh,23.250645617911584,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Koriya,2,Chhattisgarh,26.91948333304565,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Koriya,3,Chhattisgarh,31.866420963593363,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Koriya,4,Chhattisgarh,37.23048645756012,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Koriya,5,Chhattisgarh,39.97239897115436,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Koriya,6,Chhattisgarh,37.406963696939385,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Koriya,7,Chhattisgarh,31.085700599009147,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Koriya,8,Chhattisgarh,29.71730566728237,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Koriya,9,Chhattisgarh,30.661144677104723,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Koriya,10,Chhattisgarh,31.678570318838588,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Koriya,11,Chhattisgarh,27.5216696300644,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Koriya,12,Chhattisgarh,25.630074746672665,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Buldana,1,Maharashtra,29.395098361654185,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Buldana,2,Maharashtra,33.363921676106976,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Buldana,3,Maharashtra,36.91711492782754,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Buldana,4,Maharashtra,38.66276874352886,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Buldana,5,Maharashtra,40.97685059991476,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Buldana,6,Maharashtra,36.11165905353554,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Buldana,7,Maharashtra,30.032356416346943,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Buldana,8,Maharashtra,29.799152810768042,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Buldana,9,Maharashtra,29.892096960838085,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Buldana,10,Maharashtra,32.8857920701626,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Buldana,11,Maharashtra,30.484271271088375,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Buldana,12,Maharashtra,30.59871855776846,"{""type"":""MultiPoint"",""coordinates"":[]}"

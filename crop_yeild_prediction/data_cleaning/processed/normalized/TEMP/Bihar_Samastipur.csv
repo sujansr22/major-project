@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Samastipur,1,Bihar,21.968993899486783,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Samastipur,2,Bihar,25.76609276653433,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Samastipur,3,Bihar,31.08919918659824,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Samastipur,4,Bihar,37.03241406023048,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Samastipur,5,Bihar,35.969069429650425,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Samastipur,6,Bihar,36.22885252251381,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Samastipur,7,Bihar,33.71078144669317,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Samastipur,8,Bihar,32.77395952357899,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Samastipur,9,Bihar,33.14924566669895,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Samastipur,10,Bihar,33.29500532584487,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Samastipur,11,Bihar,30.49518543623511,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Samastipur,12,Bihar,25.74238791517384,"{""type"":""MultiPoint"",""coordinates"":[]}"

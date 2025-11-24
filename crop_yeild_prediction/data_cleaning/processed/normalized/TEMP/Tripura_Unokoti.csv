@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Unokoti,1,Tripura,24.58082878631469,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Unokoti,2,Tripura,27.422422946468068,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Unokoti,3,Tripura,30.830637074177844,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Unokoti,4,Tripura,35.26387700929065,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Unokoti,5,Tripura,32.78485474118862,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Unokoti,6,Tripura,32.244366612594014,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Unokoti,7,Tripura,32.717622769503016,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Unokoti,8,Tripura,31.34637959003096,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Unokoti,9,Tripura,33.44270019171213,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Unokoti,10,Tripura,31.69248635894409,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Unokoti,11,Tripura,30.03403627783512,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Unokoti,12,Tripura,26.71113405102492,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3990492077225475,Shimla,1,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.422572419474157,Shimla,2,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3747707041577296,Shimla,3,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4637000667706576,Shimla,4,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.52957596824816,Shimla,5,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4374828467496691,Shimla,6,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Shimla,7,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.7587747101805215,Shimla,8,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7403815294793177,Shimla,9,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6389774618307771,Shimla,10,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5380878302632092,Shimla,11,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4760993323549166,Shimla,12,Himachal_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

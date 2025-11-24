@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.1756486836095686,Bikaner,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.196223968598783,Bikaner,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.1529957424539215,Bikaner,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.0964155428577288,Bikaner,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.0857826987886281,Bikaner,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.066514103752357,Bikaner,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.0844631577929377,Bikaner,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.2077292739967249,Bikaner,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.2994016587065616,Bikaner,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.2542331109166146,Bikaner,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.1838922080723591,Bikaner,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.1732203210878682,Bikaner,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

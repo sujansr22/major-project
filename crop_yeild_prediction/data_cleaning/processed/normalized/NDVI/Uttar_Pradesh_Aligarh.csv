@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,,Aligarh,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6314681034703057,Aligarh,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5310008908286582,Aligarh,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.260415678691015,Aligarh,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3062822589046691,Aligarh,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3520109601829627,Aligarh,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3548859912222603,Aligarh,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5788964393897659,Aligarh,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5721119771186826,Aligarh,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4091300186067592,Aligarh,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.249916203513132,Aligarh,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4510550882841841,Aligarh,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

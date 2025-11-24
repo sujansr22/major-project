@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bishnupur,1,Manipur,20.52260735833432,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bishnupur,2,Manipur,22.6888323672069,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bishnupur,3,Manipur,26.856855554241086,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bishnupur,4,Manipur,31.229764580622263,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bishnupur,5,Manipur,29.78210102922039,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bishnupur,6,Manipur,29.042316337395004,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bishnupur,7,Manipur,29.255163847154847,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bishnupur,8,Manipur,28.314491896368143,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bishnupur,9,Manipur,29.530237785401624,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bishnupur,10,Manipur,27.55011238613509,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bishnupur,11,Manipur,24.899136401277648,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bishnupur,12,Manipur,22.10679048858393,"{""type"":""MultiPoint"",""coordinates"":[]}"

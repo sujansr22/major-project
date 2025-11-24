@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Maldah,1,West_Bengal,22.759281146153363,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Maldah,2,West_Bengal,26.76764530691579,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Maldah,3,West_Bengal,31.7749451376262,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Maldah,4,West_Bengal,37.58461032039626,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Maldah,5,West_Bengal,35.8027227412377,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Maldah,6,West_Bengal,34.59112953790206,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Maldah,7,West_Bengal,33.58880180575584,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Maldah,8,West_Bengal,32.59122358768577,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Maldah,9,West_Bengal,33.3087011724873,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Maldah,10,West_Bengal,32.41891968148475,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Maldah,11,West_Bengal,30.07547495140761,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Maldah,12,West_Bengal,25.71708100821368,"{""type"":""MultiPoint"",""coordinates"":[]}"

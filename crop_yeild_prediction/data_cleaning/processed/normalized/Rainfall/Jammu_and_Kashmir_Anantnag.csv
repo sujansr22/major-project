@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Anantnag,1,12.548825101552731,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Anantnag,2,53.59721287911713,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Anantnag,3,119.98307040200456,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Anantnag,4,64.59410067494659,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Anantnag,5,16.890958480628708,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Anantnag,6,26.540827975945483,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Anantnag,7,47.78743367184085,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Anantnag,8,89.89556953085763,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Anantnag,9,131.7530861945602,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Anantnag,10,13.584883357865149,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Anantnag,11,7.04676412922223,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Anantnag,12,13.880273116797715,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"

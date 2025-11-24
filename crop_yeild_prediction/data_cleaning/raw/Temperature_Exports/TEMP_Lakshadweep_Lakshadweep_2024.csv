@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Lakshadweep,1,Lakshadweep,31.52521186440678,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Lakshadweep,2,Lakshadweep,31.897457627118648,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Lakshadweep,3,Lakshadweep,32.402966101694915,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Lakshadweep,4,Lakshadweep,32.626483050847455,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Lakshadweep,5,Lakshadweep,32.24533898305084,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Lakshadweep,6,Lakshadweep,29.88305084745763,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Lakshadweep,7,Lakshadweep,29.35635593220339,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Lakshadweep,8,Lakshadweep,28.988771186440676,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Lakshadweep,9,Lakshadweep,29.902966101694926,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Lakshadweep,10,Lakshadweep,30.34025423728814,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Lakshadweep,11,Lakshadweep,31.423940677966108,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Lakshadweep,12,Lakshadweep,31.556355932203395,"{""type"":""MultiPoint"",""coordinates"":[]}"

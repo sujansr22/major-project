@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Banka,1,Bihar,22.937676986281275,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Banka,2,Bihar,27.42692759151933,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Banka,3,Bihar,32.28360171667522,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Banka,4,Bihar,40.21152153180252,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Banka,5,Bihar,38.86963172181057,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Banka,6,Bihar,38.01785268872423,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Banka,7,Bihar,33.82940173134767,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Banka,8,Bihar,32.76836072188395,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Banka,9,Bihar,33.168489105714926,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Banka,10,Bihar,32.88803095884381,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Banka,11,Bihar,30.505958843811896,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Banka,12,Bihar,26.499288386765464,"{""type"":""MultiPoint"",""coordinates"":[]}"

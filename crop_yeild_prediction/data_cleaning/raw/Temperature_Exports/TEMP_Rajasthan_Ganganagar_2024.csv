@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ganganagar,1,Rajasthan,18.10498339491152,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ganganagar,2,Rajasthan,24.78350467791734,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ganganagar,3,Rajasthan,31.09070301880978,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ganganagar,4,Rajasthan,36.520619736467225,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ganganagar,5,Rajasthan,43.25110396980724,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ganganagar,6,Rajasthan,42.52229005422929,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ganganagar,7,Rajasthan,40.51631128819058,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ganganagar,8,Rajasthan,36.01462649060447,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ganganagar,9,Rajasthan,37.21267965491313,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ganganagar,10,Rajasthan,37.524326571411265,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ganganagar,11,Rajasthan,31.490354568851586,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ganganagar,12,Rajasthan,22.738736798837902,"{""type"":""MultiPoint"",""coordinates"":[]}"

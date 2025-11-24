@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7066274156369621,Kiphire,1,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6455474963088605,Kiphire,2,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6222587172914279,Kiphire,3,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.6342293210324924,Kiphire,4,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6676619502876078,Kiphire,5,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Kiphire,6,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kiphire,7,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.7529666165218909,Kiphire,8,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7634482253053672,Kiphire,9,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7925307698877937,Kiphire,10,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.8124766989541788,Kiphire,11,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7026416498236021,Kiphire,12,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"

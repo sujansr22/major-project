@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Hyderabad,1,Telangana,30.86581769436998,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hyderabad,2,Telangana,33.37546916890081,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hyderabad,3,Telangana,36.95147453083109,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hyderabad,4,Telangana,39.20583109919572,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hyderabad,5,Telangana,38.58347855227883,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hyderabad,6,Telangana,34.11802949061663,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hyderabad,7,Telangana,30.39128686327078,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hyderabad,8,Telangana,31.05499329758713,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hyderabad,9,Telangana,30.84121983914209,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hyderabad,10,Telangana,31.99222520107238,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hyderabad,11,Telangana,29.57855227882037,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hyderabad,12,Telangana,30.156568364611257,"{""type"":""MultiPoint"",""coordinates"":[]}"

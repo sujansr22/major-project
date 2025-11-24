@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Chennai,1,Tamil_Nadu,32.011301369863006,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chennai,2,Tamil_Nadu,33.77341220423413,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chennai,3,Tamil_Nadu,35.17593399750933,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chennai,4,Tamil_Nadu,36.561145703611466,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chennai,5,Tamil_Nadu,38.43583437110834,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chennai,6,Tamil_Nadu,37.39265255292652,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chennai,7,Tamil_Nadu,35.71659402241594,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chennai,8,Tamil_Nadu,35.622727272727275,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chennai,9,Tamil_Nadu,36.0917808219178,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chennai,10,Tamil_Nadu,34.035678704856785,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chennai,11,Tamil_Nadu,31.317154420921543,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chennai,12,Tamil_Nadu,31.235273972602737,"{""type"":""MultiPoint"",""coordinates"":[]}"

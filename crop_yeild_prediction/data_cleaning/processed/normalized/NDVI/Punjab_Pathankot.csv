@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5376798346835797,Pathankot,1,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5646737239197446,Pathankot,2,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5666427352997478,Pathankot,3,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.443855187604888,Pathankot,4,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3108199757142367,Pathankot,5,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2823208530032651,Pathankot,6,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.4347321084392766,Pathankot,7,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5759750880891298,Pathankot,8,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6578336772107652,Pathankot,9,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.510301828077556,Pathankot,10,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3929129114587547,Pathankot,11,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4074884714595372,Pathankot,12,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

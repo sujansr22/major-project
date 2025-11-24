@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5028377681770354,Washim,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.362060757944734,Washim,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.24499390961744055,Washim,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2177733782681124,Washim,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.18161669905271027,Washim,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.14325142868657098,Washim,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Washim,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Washim,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6171738113009659,Washim,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5483652858254099,Washim,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.50625244342113,Washim,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.49848971118573926,Washim,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

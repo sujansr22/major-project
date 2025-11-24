@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Mahisagar,1,Gujarat,28.135734126496395,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mahisagar,2,Gujarat,32.18084609522874,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mahisagar,3,Gujarat,35.71451291757823,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mahisagar,4,Gujarat,39.052601951771095,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mahisagar,5,Gujarat,41.284774218922855,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mahisagar,6,Gujarat,37.88282736412576,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mahisagar,7,Gujarat,32.27732110813401,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mahisagar,8,Gujarat,30.75905951181141,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mahisagar,9,Gujarat,31.913254344780107,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mahisagar,10,Gujarat,35.022833755315766,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mahisagar,11,Gujarat,33.120808239718805,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mahisagar,12,Gujarat,29.451323713773014,"{""type"":""MultiPoint"",""coordinates"":[]}"

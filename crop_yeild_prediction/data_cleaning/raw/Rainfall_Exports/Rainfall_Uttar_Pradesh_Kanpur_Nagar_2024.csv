@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kanpur_Nagar,1,16.196940833361854,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kanpur_Nagar,2,13.913533781412166,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kanpur_Nagar,3,14.544289667935802,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kanpur_Nagar,4,1.6235609520500354,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kanpur_Nagar,5,5.473074919551564,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kanpur_Nagar,6,85.06970360672258,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kanpur_Nagar,7,283.92297499801134,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kanpur_Nagar,8,344.16160871443645,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kanpur_Nagar,9,252.56032593457584,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kanpur_Nagar,10,18.79237655323863,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kanpur_Nagar,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kanpur_Nagar,12,5.8009248895737455,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

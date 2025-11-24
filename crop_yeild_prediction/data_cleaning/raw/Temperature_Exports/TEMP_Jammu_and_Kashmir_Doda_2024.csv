@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Doda,1,Jammu_and_Kashmir,8.781712427168973,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Doda,2,Jammu_and_Kashmir,4.2418808364594165,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Doda,3,Jammu_and_Kashmir,10.472531726394768,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Doda,4,Jammu_and_Kashmir,15.428585681219573,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Doda,5,Jammu_and_Kashmir,21.79084523904543,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Doda,6,Jammu_and_Kashmir,24.311593103998728,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Doda,7,Jammu_and_Kashmir,24.83102003352223,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Doda,8,Jammu_and_Kashmir,22.91510894724241,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Doda,9,Jammu_and_Kashmir,23.60433394524704,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Doda,10,Jammu_and_Kashmir,19.780150051879637,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Doda,11,Jammu_and_Kashmir,15.21305371538032,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Doda,12,Jammu_and_Kashmir,6.85804333945247,"{""type"":""MultiPoint"",""coordinates"":[]}"

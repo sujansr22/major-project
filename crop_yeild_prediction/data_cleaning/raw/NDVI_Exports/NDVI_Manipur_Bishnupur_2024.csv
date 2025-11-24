@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3081256071059079,Bishnupur,1,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3003025162641536,Bishnupur,2,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.33268219355836604,Bishnupur,3,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.42001297718793856,Bishnupur,4,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.41094504099723383,Bishnupur,5,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Bishnupur,6,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bishnupur,7,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bishnupur,8,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5698062816876925,Bishnupur,9,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4404073030698883,Bishnupur,10,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4070842071586173,Bishnupur,11,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2712657405093651,Bishnupur,12,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"

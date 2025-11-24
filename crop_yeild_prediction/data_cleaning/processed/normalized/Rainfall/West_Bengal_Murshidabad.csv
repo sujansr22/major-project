@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Murshidabad,1,8.666954099659785,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Murshidabad,2,12.04208049936545,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Murshidabad,3,38.80604891705959,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Murshidabad,4,10.900837324288696,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Murshidabad,5,105.7721483053791,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Murshidabad,6,123.93360556027866,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Murshidabad,7,240.35873549648744,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Murshidabad,8,320.72115381121404,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Murshidabad,9,334.35768872066035,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Murshidabad,10,170.31823913364238,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Murshidabad,11,1.0018439085766475,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Murshidabad,12,0.0573324279240109,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

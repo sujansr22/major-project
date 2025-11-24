@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Champhai,1,Mizoram,17.441195304162225,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Champhai,2,Mizoram,20.559750200106723,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Champhai,3,Mizoram,24.608274413020283,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Champhai,4,Mizoram,29.201018876734246,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Champhai,5,Mizoram,27.263909084845274,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Champhai,6,Mizoram,26.60094383671292,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Champhai,7,Mizoram,26.575370197438634,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Champhai,8,Mizoram,25.329612459978673,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Champhai,9,Mizoram,26.355572972251867,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Champhai,10,Mizoram,24.94898779348986,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Champhai,11,Mizoram,22.685270477588045,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Champhai,12,Mizoram,20.118026280683036,"{""type"":""MultiPoint"",""coordinates"":[]}"

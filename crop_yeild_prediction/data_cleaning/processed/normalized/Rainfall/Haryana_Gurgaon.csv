@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Gurgaon,1,12.234902385455944,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Gurgaon,2,20.730781509148663,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Gurgaon,3,9.767129676473992,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Gurgaon,4,5.7776064597051136,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Gurgaon,5,3.2016292123071506,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Gurgaon,6,61.23658166343235,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Gurgaon,7,193.8501653562581,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Gurgaon,8,334.7734108969936,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Gurgaon,9,273.95920130777847,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Gurgaon,10,10.957122593144504,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Gurgaon,11,0.0,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Gurgaon,12,17.55139488096306,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"

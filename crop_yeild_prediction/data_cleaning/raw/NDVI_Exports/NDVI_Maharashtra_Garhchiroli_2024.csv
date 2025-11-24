@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5000984329210751,Garhchiroli,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4281434588983831,Garhchiroli,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.34058624566276824,Garhchiroli,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3216540179696289,Garhchiroli,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.38945025597416594,Garhchiroli,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.44649027819561915,Garhchiroli,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Garhchiroli,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Garhchiroli,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6285468773485825,Garhchiroli,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6646968514801411,Garhchiroli,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6381638320711585,Garhchiroli,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5713757137919895,Garhchiroli,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

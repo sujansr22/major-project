@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Thiruvarur,1,51.39037564101597,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Thiruvarur,2,2.23590400182309,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Thiruvarur,3,7.861527144006183,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Thiruvarur,4,9.14584025679222,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Thiruvarur,5,144.71740887709018,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Thiruvarur,6,89.65537527607948,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Thiruvarur,7,26.889583416183367,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Thiruvarur,8,122.55060077214755,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Thiruvarur,9,29.397207315838077,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Thiruvarur,10,271.9775266622144,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Thiruvarur,11,664.2758816426017,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Thiruvarur,12,237.60551404548247,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

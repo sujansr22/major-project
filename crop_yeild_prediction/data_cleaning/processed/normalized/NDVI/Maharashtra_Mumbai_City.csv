@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2167965900881716,Mumbai_City,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2032703140212173,Mumbai_City,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2156608147820311,Mumbai_City,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.181145361527938,Mumbai_City,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2427075065685037,Mumbai_City,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2148255916891135,Mumbai_City,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Mumbai_City,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Mumbai_City,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.1995124603925553,Mumbai_City,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.2771387610625709,Mumbai_City,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.257850082926817,Mumbai_City,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2689450797147475,Mumbai_City,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

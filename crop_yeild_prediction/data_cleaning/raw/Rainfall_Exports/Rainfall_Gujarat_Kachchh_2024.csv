@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kachchh,1,0.0018339439307563093,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kachchh,2,1.0423287000547952,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kachchh,3,0.14048033224735318,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kachchh,4,0.8091278222442908,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kachchh,5,2.5977170883141514,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kachchh,6,48.18033490941872,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kachchh,7,238.43072530797593,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kachchh,8,222.95297013844933,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kachchh,9,37.514385561833244,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kachchh,10,25.653151039210954,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kachchh,11,0.12674241621594612,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kachchh,12,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

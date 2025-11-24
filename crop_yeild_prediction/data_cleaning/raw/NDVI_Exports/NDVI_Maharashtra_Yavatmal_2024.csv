@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4535533733652444,Yavatmal,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3528323916772962,Yavatmal,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.27131377899576226,Yavatmal,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2523630917291479,Yavatmal,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.22956886753422523,Yavatmal,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2126395818819581,Yavatmal,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Yavatmal,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Yavatmal,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6590053751372079,Yavatmal,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6324744880651586,Yavatmal,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5578920738774372,Yavatmal,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.473902229025532,Yavatmal,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

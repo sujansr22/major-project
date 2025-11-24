@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.409754661250076,Ambala,1,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6145128378678287,Ambala,2,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6103859535952045,Ambala,3,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4607760387900723,Ambala,4,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2665835288128941,Ambala,5,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2346335431306812,Ambala,6,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Ambala,7,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6860794619641444,Ambala,8,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7110240727269891,Ambala,9,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4069702407036167,Ambala,10,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.299317276825223,Ambala,11,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4265043076466006,Ambala,12,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"

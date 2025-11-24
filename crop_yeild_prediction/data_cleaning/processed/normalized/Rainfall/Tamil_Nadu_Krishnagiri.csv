@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Krishnagiri,1,13.538566590137668,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Krishnagiri,2,0.9067697075020452,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Krishnagiri,3,1.5894780150865315,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Krishnagiri,4,5.275056963556277,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Krishnagiri,5,194.022872863301,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Krishnagiri,6,218.2332634703193,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Krishnagiri,7,90.23083968933884,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Krishnagiri,8,226.01862410188264,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Krishnagiri,9,44.20312683775059,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Krishnagiri,10,338.14913695197663,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Krishnagiri,11,50.66031322200109,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Krishnagiri,12,94.19873672232474,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

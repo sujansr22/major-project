@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Junagadh,1,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Junagadh,2,0.08448215325197622,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Junagadh,3,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Junagadh,4,0.18548805858505166,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Junagadh,5,0.04725340376535168,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Junagadh,6,101.78151088613336,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Junagadh,7,703.9690839132752,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Junagadh,8,243.88218061762046,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Junagadh,9,94.29028828177967,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Junagadh,10,119.78264283737263,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Junagadh,11,0.15314506114451984,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Junagadh,12,0.0013538136293607486,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

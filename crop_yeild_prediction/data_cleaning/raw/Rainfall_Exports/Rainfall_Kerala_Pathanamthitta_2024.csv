@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Pathanamthitta,1,37.34430211421313,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pathanamthitta,2,5.253587085889597,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pathanamthitta,3,41.82592606724302,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pathanamthitta,4,96.14669799977096,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pathanamthitta,5,626.4070838573778,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pathanamthitta,6,502.41327900810086,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pathanamthitta,7,521.8051947399721,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pathanamthitta,8,350.96171721073534,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pathanamthitta,9,140.76910125072726,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pathanamthitta,10,369.8596813750753,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pathanamthitta,11,246.84970252204155,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pathanamthitta,12,77.52854412082063,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

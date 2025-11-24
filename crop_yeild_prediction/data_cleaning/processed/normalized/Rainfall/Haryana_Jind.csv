@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Jind,1,13.260250029480485,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jind,2,33.10269216218981,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jind,3,18.583173306846373,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jind,4,13.182837171087051,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jind,5,6.883350742605366,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jind,6,36.13970659455845,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jind,7,161.81436326956012,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jind,8,259.5988517777296,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jind,9,159.59121410788396,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jind,10,12.138459343486916,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jind,11,0.0,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jind,12,20.2429722706942,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"

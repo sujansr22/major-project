@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Tonk,1,Rajasthan,22.272584421222373,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Tonk,2,Rajasthan,26.99168733914231,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Tonk,3,Rajasthan,33.02128670656457,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Tonk,4,Rajasthan,37.93328397779778,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Tonk,5,Rajasthan,42.69826971378958,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Tonk,6,Rajasthan,40.67529613321345,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Tonk,7,Rajasthan,34.663059319668825,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Tonk,8,Rajasthan,31.621678191571828,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Tonk,9,Rajasthan,33.351363608173905,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Tonk,10,Rajasthan,35.72215805141245,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Tonk,11,Rajasthan,31.489051598499213,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Tonk,12,Rajasthan,24.69162609693324,"{""type"":""MultiPoint"",""coordinates"":[]}"

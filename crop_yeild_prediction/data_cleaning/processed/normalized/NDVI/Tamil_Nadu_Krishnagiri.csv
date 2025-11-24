@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.419113691188872,Krishnagiri,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.341632422257692,Krishnagiri,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.307381120332841,Krishnagiri,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2887639144356819,Krishnagiri,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2191308637197596,Krishnagiri,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4609178705154198,Krishnagiri,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Krishnagiri,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Krishnagiri,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5540537602410935,Krishnagiri,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Krishnagiri,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5181027800933468,Krishnagiri,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6098553029354898,Krishnagiri,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

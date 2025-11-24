@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7799829118431427,Churachandpur,1,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6771438886653373,Churachandpur,2,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.7174828487290495,Churachandpur,3,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.6951387894472291,Churachandpur,4,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6563834371147265,Churachandpur,5,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Churachandpur,6,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Churachandpur,7,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Churachandpur,8,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.8562713580635662,Churachandpur,9,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7665100526649311,Churachandpur,10,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.825732167385436,Churachandpur,11,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.8059555621304665,Churachandpur,12,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"

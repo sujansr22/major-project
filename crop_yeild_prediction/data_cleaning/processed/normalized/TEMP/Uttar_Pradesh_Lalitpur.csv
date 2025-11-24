@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Lalitpur,1,Uttar_Pradesh,22.55313695916437,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Lalitpur,2,Uttar_Pradesh,27.082590833370848,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Lalitpur,3,Uttar_Pradesh,33.08824231236774,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Lalitpur,4,Uttar_Pradesh,38.45643712574849,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Lalitpur,5,Uttar_Pradesh,42.74371144928189,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Lalitpur,6,Uttar_Pradesh,39.73989577236502,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Lalitpur,7,Uttar_Pradesh,32.60817275223987,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Lalitpur,8,Uttar_Pradesh,30.612425149700577,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Lalitpur,9,Uttar_Pradesh,32.12033564450045,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Lalitpur,10,Uttar_Pradesh,34.18730021160685,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Lalitpur,11,Uttar_Pradesh,29.40792625275764,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Lalitpur,12,Uttar_Pradesh,24.753012021070617,"{""type"":""MultiPoint"",""coordinates"":[]}"

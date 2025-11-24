@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Hyderabad,1,5.100219443487345,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hyderabad,2,5.406497090335658,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hyderabad,3,7.157561498073567,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hyderabad,4,13.025557919610561,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hyderabad,5,50.74346616330232,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hyderabad,6,173.01649422680902,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hyderabad,7,167.3539197377368,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hyderabad,8,256.1008270107686,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hyderabad,9,207.75810065841281,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hyderabad,10,59.51695906928302,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hyderabad,11,7.18481995926824,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hyderabad,12,3.94939868610278,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"

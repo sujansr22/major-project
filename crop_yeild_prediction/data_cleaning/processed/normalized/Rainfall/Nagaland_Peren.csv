@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Peren,1,8.29335536312669,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Peren,2,40.77321360233146,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Peren,3,89.59705138055493,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Peren,4,79.8853930020279,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Peren,5,351.34003274152025,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Peren,6,352.5472102272535,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Peren,7,258.9880188522543,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Peren,8,299.4178773106166,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Peren,9,212.95851126858656,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Peren,10,181.60817522435372,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Peren,11,35.24817602122955,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Peren,12,2.373865001279118,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"

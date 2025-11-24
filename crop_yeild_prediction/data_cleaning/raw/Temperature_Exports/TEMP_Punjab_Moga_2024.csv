@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Moga,1,Punjab,16.147915207545402,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Moga,2,Punjab,23.701185973759156,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Moga,3,Punjab,29.43206798337768,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Moga,4,Punjab,34.53447961899425,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Moga,5,Punjab,41.09308493253023,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Moga,6,Punjab,42.07481673436989,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Moga,7,Punjab,36.78883363683057,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Moga,8,Punjab,34.35661157024794,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Moga,9,Punjab,34.143196993042906,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Moga,10,Punjab,34.53228510062101,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Moga,11,Punjab,29.28327263388898,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Moga,12,Punjab,21.707080823644766,"{""type"":""MultiPoint"",""coordinates"":[]}"

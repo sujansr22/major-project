@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4014123695589909,Uttar_Dinajpur,1,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4676442904120937,Uttar_Dinajpur,2,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5275241917124665,Uttar_Dinajpur,3,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5647100014740176,Uttar_Dinajpur,4,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4575460039278829,Uttar_Dinajpur,5,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4610457146727199,Uttar_Dinajpur,6,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Uttar_Dinajpur,7,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6901686902929007,Uttar_Dinajpur,8,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6802431425309349,Uttar_Dinajpur,9,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4912710469741781,Uttar_Dinajpur,10,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.405792453333723,Uttar_Dinajpur,11,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3165908296322636,Uttar_Dinajpur,12,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

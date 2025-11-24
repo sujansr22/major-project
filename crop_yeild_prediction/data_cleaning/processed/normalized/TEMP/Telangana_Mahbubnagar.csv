@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Mahbubnagar,1,Telangana,31.595239956356743,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mahbubnagar,2,Telangana,34.22138029866299,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mahbubnagar,3,Telangana,37.6861305714332,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mahbubnagar,4,Telangana,39.49801520999234,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mahbubnagar,5,Telangana,38.3924422297132,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mahbubnagar,6,Telangana,33.783864380282346,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mahbubnagar,7,Telangana,30.9735736968098,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mahbubnagar,8,Telangana,31.666739948214364,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mahbubnagar,9,Telangana,30.980741609262783,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mahbubnagar,10,Telangana,32.08617910010257,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mahbubnagar,11,Telangana,30.47622388327064,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mahbubnagar,12,Telangana,30.846427605973258,"{""type"":""MultiPoint"",""coordinates"":[]}"

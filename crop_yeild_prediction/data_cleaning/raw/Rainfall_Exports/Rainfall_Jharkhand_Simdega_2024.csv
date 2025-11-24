@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Simdega,1,13.51486088766593,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Simdega,2,29.792118881593044,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Simdega,3,47.8309101150503,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Simdega,4,12.665688026295365,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Simdega,5,33.0488183898633,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Simdega,6,144.9362571256568,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Simdega,7,247.67599062757355,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Simdega,8,574.3327531523813,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Simdega,9,232.11780283854017,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Simdega,10,36.73612393852647,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Simdega,11,0.06050543218878002,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Simdega,12,0.16197394513963756,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

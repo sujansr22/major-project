@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Haora,1,16.120704866546138,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Haora,2,21.322549535173522,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Haora,3,43.022034921069505,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Haora,4,9.507447313498627,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Haora,5,179.57615424714766,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Haora,6,94.70529223702343,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Haora,7,217.57507008666684,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Haora,8,586.5579285611487,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Haora,9,357.64323125478614,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Haora,10,334.55926504006675,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Haora,11,7.186580709974868,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Haora,12,7.416904381044525,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

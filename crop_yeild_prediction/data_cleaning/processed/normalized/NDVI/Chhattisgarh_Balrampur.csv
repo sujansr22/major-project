@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5011238984661737,Balrampur,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.493774754381211,Balrampur,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3961063874570498,Balrampur,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3580083398497247,Balrampur,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.367720048018742,Balrampur,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3539971357640843,Balrampur,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Balrampur,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Balrampur,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Balrampur,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6606075040472352,Balrampur,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5388674622864407,Balrampur,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4776193391883346,Balrampur,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

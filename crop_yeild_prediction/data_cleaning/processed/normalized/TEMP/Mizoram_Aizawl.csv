@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Aizawl,1,Mizoram,20.464670430650514,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Aizawl,2,Mizoram,23.247912975810056,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Aizawl,3,Mizoram,27.350267397387277,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Aizawl,4,Mizoram,31.912841697435272,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Aizawl,5,Mizoram,29.431284666456925,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Aizawl,6,Mizoram,28.74769938904249,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Aizawl,7,Mizoram,28.96250641588157,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Aizawl,8,Mizoram,27.804685663195176,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Aizawl,9,Mizoram,29.02362700134111,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Aizawl,10,Mizoram,27.988532543007075,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Aizawl,11,Mizoram,25.69696839246982,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Aizawl,12,Mizoram,22.888052386707937,"{""type"":""MultiPoint"",""coordinates"":[]}"

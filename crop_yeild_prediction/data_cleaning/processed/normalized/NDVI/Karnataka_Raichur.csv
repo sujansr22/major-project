@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2804129419195452,Raichur,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2593847525625069,Raichur,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2221550446747912,Raichur,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.1973657781340373,Raichur,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.192340103495209,Raichur,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2758631255830925,Raichur,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Raichur,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Raichur,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.543228183517844,Raichur,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6092105968953188,Raichur,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5766000995747513,Raichur,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4054009090736679,Raichur,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

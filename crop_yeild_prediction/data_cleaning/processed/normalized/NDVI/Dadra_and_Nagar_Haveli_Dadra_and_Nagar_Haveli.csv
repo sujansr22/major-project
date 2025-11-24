@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3840539326701264,Dadra_and_Nagar_Haveli,1,Dadra_and_Nagar_Haveli,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3023801669232556,Dadra_and_Nagar_Haveli,2,Dadra_and_Nagar_Haveli,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2726611733820602,Dadra_and_Nagar_Haveli,3,Dadra_and_Nagar_Haveli,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2329714810526239,Dadra_and_Nagar_Haveli,4,Dadra_and_Nagar_Haveli,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2601142375023707,Dadra_and_Nagar_Haveli,5,Dadra_and_Nagar_Haveli,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Dadra_and_Nagar_Haveli,6,Dadra_and_Nagar_Haveli,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Dadra_and_Nagar_Haveli,7,Dadra_and_Nagar_Haveli,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Dadra_and_Nagar_Haveli,8,Dadra_and_Nagar_Haveli,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Dadra_and_Nagar_Haveli,9,Dadra_and_Nagar_Haveli,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.611135747100493,Dadra_and_Nagar_Haveli,10,Dadra_and_Nagar_Haveli,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.558700504310405,Dadra_and_Nagar_Haveli,11,Dadra_and_Nagar_Haveli,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4534002087627803,Dadra_and_Nagar_Haveli,12,Dadra_and_Nagar_Haveli,"{""type"":""MultiPoint"",""coordinates"":[]}"

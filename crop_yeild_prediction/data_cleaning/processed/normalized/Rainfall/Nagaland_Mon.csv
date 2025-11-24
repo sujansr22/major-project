@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Mon,1,11.369029194963971,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mon,2,57.80255705182033,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mon,3,137.98077097870484,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mon,4,210.7585634819401,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mon,5,286.61009137738006,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mon,6,471.776754367654,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mon,7,393.2783918460241,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mon,8,402.1912435283693,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mon,9,318.63544170324525,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mon,10,170.22994165933278,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mon,11,18.04728059387476,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mon,12,4.086896546780944,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Surguja,1,Chhattisgarh,23.90852302195585,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Surguja,2,Chhattisgarh,27.090276897366465,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Surguja,3,Chhattisgarh,31.437713939952744,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Surguja,4,Chhattisgarh,36.45433498530511,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Surguja,5,Chhattisgarh,39.16760646574078,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Surguja,6,Chhattisgarh,36.55588514954185,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Surguja,7,Chhattisgarh,30.593686970552632,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Surguja,8,Chhattisgarh,29.349227799227783,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Surguja,9,Chhattisgarh,30.13551835417506,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Surguja,10,Chhattisgarh,30.929729729729747,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Surguja,11,Chhattisgarh,26.52010171151961,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Surguja,12,Chhattisgarh,25.5247522042298,"{""type"":""MultiPoint"",""coordinates"":[]}"

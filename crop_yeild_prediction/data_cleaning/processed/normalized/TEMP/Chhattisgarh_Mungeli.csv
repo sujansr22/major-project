@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Mungeli,1,Chhattisgarh,26.70480204289243,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mungeli,2,Chhattisgarh,30.02551747046734,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mungeli,3,Chhattisgarh,34.009379865883275,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mungeli,4,Chhattisgarh,37.58324371457637,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mungeli,5,Chhattisgarh,40.5733219839309,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mungeli,6,Chhattisgarh,37.88102850499303,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mungeli,7,Chhattisgarh,31.29597234621213,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mungeli,8,Chhattisgarh,30.21691614590901,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mungeli,9,Chhattisgarh,31.271202275416773,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mungeli,10,Chhattisgarh,32.5112898872672,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mungeli,11,Chhattisgarh,28.524348620424764,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mungeli,12,Chhattisgarh,27.889785537816344,"{""type"":""MultiPoint"",""coordinates"":[]}"

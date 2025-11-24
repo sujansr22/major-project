@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Garhchiroli,1,Maharashtra,30.623554793518736,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Garhchiroli,2,Maharashtra,33.668741366140665,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Garhchiroli,3,Maharashtra,37.290741252376826,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Garhchiroli,4,Maharashtra,39.94954657002164,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Garhchiroli,5,Maharashtra,40.939943686922064,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Garhchiroli,6,Maharashtra,37.4937547740164,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Garhchiroli,7,Maharashtra,30.23331369553561,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Garhchiroli,8,Maharashtra,30.95271570427916,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Garhchiroli,9,Maharashtra,31.308576164860007,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Garhchiroli,10,Maharashtra,32.52577684419238,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Garhchiroli,11,Maharashtra,29.584814158716743,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Garhchiroli,12,Maharashtra,30.22382213843428,"{""type"":""MultiPoint"",""coordinates"":[]}"

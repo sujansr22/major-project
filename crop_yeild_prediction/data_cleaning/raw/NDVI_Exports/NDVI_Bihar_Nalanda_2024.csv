@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2968426478832291,Nalanda,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5733432057160823,Nalanda,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5404119766924449,Nalanda,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.305209417444932,Nalanda,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2534376680859425,Nalanda,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.33011490324082077,Nalanda,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Nalanda,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Nalanda,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6061141045004558,Nalanda,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5767462172463066,Nalanda,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.33515770716388227,Nalanda,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2904864720874639,Nalanda,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

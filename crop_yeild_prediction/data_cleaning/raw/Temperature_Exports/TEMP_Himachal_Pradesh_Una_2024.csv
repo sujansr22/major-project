@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Una,1,Himachal_Pradesh,16.182005623242734,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Una,2,Himachal_Pradesh,21.076830157242526,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Una,3,Himachal_Pradesh,26.817379985421212,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Una,4,Himachal_Pradesh,32.15198028393904,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Una,5,Himachal_Pradesh,38.68039848658405,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Una,6,Himachal_Pradesh,39.51531812975112,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Una,7,Himachal_Pradesh,33.91903571800479,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Una,8,Himachal_Pradesh,31.626200145787767,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Una,9,Himachal_Pradesh,31.93160817799993,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Una,10,Himachal_Pradesh,31.399809087437955,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Una,11,Himachal_Pradesh,26.314318442153485,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Una,12,Himachal_Pradesh,20.058103370474505,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Garhwal,1,30.198188226653468,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Garhwal,2,42.07200801641579,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Garhwal,3,62.82896976529981,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Garhwal,4,15.8669978617344,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Garhwal,5,31.62706136197315,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Garhwal,6,130.43363250096888,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Garhwal,7,460.0832832852547,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Garhwal,8,309.3281563307122,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Garhwal,9,343.76724466525326,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Garhwal,10,14.247555555056218,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Garhwal,11,0.0,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Garhwal,12,28.243880555941477,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

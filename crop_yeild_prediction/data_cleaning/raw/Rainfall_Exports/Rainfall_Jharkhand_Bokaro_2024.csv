@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Bokaro,1,9.973703931855741,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bokaro,2,31.020983573697585,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bokaro,3,33.623083346175925,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bokaro,4,8.7272540005734,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bokaro,5,56.83444152265505,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bokaro,6,126.30977388395834,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bokaro,7,257.2404204536598,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bokaro,8,424.5308762464263,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bokaro,9,307.90339826525536,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bokaro,10,100.7117726459434,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bokaro,11,0.044392040007311194,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bokaro,12,0.14747791675633903,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

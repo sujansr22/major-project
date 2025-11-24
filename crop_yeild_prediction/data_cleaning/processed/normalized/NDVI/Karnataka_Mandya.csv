@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4312588176361103,Mandya,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.387838955501989,Mandya,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3397340515369464,Mandya,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3388663870731624,Mandya,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3271605829234346,Mandya,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3963361289550914,Mandya,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Mandya,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Mandya,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4372589725251617,Mandya,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.520433196270027,Mandya,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5483132749479689,Mandya,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5253875484561912,Mandya,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

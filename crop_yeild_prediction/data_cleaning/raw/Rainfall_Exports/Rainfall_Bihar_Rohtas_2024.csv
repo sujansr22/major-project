@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Rohtas,1,7.2433514510112245,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Rohtas,2,21.708027810189865,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Rohtas,3,22.519987695198466,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Rohtas,4,4.511999871227914,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Rohtas,5,16.121639962242668,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Rohtas,6,96.6647466090082,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Rohtas,7,206.92329941830968,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Rohtas,8,343.1378544091316,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Rohtas,9,218.03957283102005,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Rohtas,10,34.711152131561086,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Rohtas,11,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Rohtas,12,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

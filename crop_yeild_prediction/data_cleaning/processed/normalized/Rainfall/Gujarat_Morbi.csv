@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Morbi,1,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Morbi,2,0.7877739966671337,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Morbi,3,0.0123163547679157,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Morbi,4,0.5874556454102781,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Morbi,5,0.9567051205770248,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Morbi,6,66.01052186784528,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Morbi,7,298.5391623056933,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Morbi,8,320.5371421266448,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Morbi,9,81.32352159196469,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Morbi,10,27.77322449655181,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Morbi,11,0.0006781656361982495,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Morbi,12,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

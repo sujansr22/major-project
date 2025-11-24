@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.62974097233015,Kasaragod,1,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6548574613085479,Kasaragod,2,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5366361735806223,Kasaragod,3,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.612644609420809,Kasaragod,4,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5155553392683779,Kasaragod,5,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Kasaragod,6,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kasaragod,7,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kasaragod,8,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5743389091588232,Kasaragod,9,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4405612915674967,Kasaragod,10,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6847041744578756,Kasaragod,11,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6711240521258646,Kasaragod,12,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

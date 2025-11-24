@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.0486486213151906,Faridabad,1,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5442580817546073,Faridabad,2,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.526966337203386,Faridabad,3,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2261991413242688,Faridabad,4,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1986202623751969,Faridabad,5,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2065812586522215,Faridabad,6,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Faridabad,7,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5352441789863268,Faridabad,8,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5573233072848485,Faridabad,9,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4098632554408851,Faridabad,10,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.241029913671886,Faridabad,11,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.39550005600729,Faridabad,12,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Chamoli,1,Uttarakhand,0.5313238746555068,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chamoli,2,Uttarakhand,-0.8132319417508752,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chamoli,3,Uttarakhand,5.061906706134532,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chamoli,4,Uttarakhand,10.473844374128138,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chamoli,5,Uttarakhand,15.658185839202464,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chamoli,6,Uttarakhand,18.387083120683183,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chamoli,7,Uttarakhand,17.64576026674833,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chamoli,8,Uttarakhand,16.653982511653226,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chamoli,9,Uttarakhand,15.605326800721304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chamoli,10,Uttarakhand,13.770544724575554,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chamoli,11,Uttarakhand,9.036204960702252,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chamoli,12,Uttarakhand,1.9160579769317136,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5259108915203364,Tinsukia,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4864532926838789,Tinsukia,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4823227576079843,Tinsukia,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.552377400053627,Tinsukia,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6032676743721692,Tinsukia,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Tinsukia,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.5740701766011025,Tinsukia,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6778358883479065,Tinsukia,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5596924825710118,Tinsukia,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6162084734864188,Tinsukia,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.677186174990375,Tinsukia,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5919079494961887,Tinsukia,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

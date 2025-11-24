@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Aravalli,1,0.0375048328421467,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Aravalli,2,0.28947086861055077,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Aravalli,3,0.02715974249841754,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Aravalli,4,0.7022884539237984,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Aravalli,5,1.397649871207675,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Aravalli,6,60.15829167461584,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Aravalli,7,340.01855521808386,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Aravalli,8,378.0652516966304,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Aravalli,9,248.8046572087774,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Aravalli,10,11.951414836551507,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Aravalli,11,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Aravalli,12,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

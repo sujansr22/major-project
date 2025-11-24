@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4963165481650346,Malkangiri,1,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3836940275742435,Malkangiri,2,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3534713337106627,Malkangiri,3,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.338201158021714,Malkangiri,4,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3987453616371493,Malkangiri,5,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Malkangiri,6,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Malkangiri,7,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Malkangiri,8,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Malkangiri,9,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6055068799843866,Malkangiri,10,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6257886352995091,Malkangiri,11,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5764396567879491,Malkangiri,12,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

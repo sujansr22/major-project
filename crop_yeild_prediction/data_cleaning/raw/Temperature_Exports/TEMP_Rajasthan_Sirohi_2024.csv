@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sirohi,1,Rajasthan,25.722127306884733,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sirohi,2,Rajasthan,29.518241794673436,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sirohi,3,Rajasthan,33.770817769919304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sirohi,4,Rajasthan,37.87345231517294,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sirohi,5,Rajasthan,41.74687368770031,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sirohi,6,Rajasthan,38.53042656647143,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sirohi,7,Rajasthan,33.78982871035475,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sirohi,8,Rajasthan,31.417282572659957,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sirohi,9,Rajasthan,32.76556525582938,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sirohi,10,Rajasthan,34.9930257487015,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sirohi,11,Rajasthan,32.002305227096926,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sirohi,12,Rajasthan,26.513537407448332,"{""type"":""MultiPoint"",""coordinates"":[]}"

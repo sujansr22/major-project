@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5014066061329336,Gariaband,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4399649089084853,Gariaband,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3542535603531161,Gariaband,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4450916394616219,Gariaband,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4383215379036146,Gariaband,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3281504322871394,Gariaband,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Gariaband,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Gariaband,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Gariaband,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.665657060768645,Gariaband,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6008847432973058,Gariaband,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5634782149073851,Gariaband,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

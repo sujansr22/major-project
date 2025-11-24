@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kurukshetra,1,20.603707819473776,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kurukshetra,2,46.055729299146336,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kurukshetra,3,33.20701961257773,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kurukshetra,4,10.838840606448546,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kurukshetra,5,6.42221277778282,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kurukshetra,6,47.286676666138,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kurukshetra,7,277.46647034989866,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kurukshetra,8,320.3959058626512,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kurukshetra,9,240.59663971572297,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kurukshetra,10,12.33164976934956,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kurukshetra,11,0.0,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kurukshetra,12,22.41277993646256,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"

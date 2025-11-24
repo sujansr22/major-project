@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Perambalur,1,Tamil_Nadu,31.620440328499022,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Perambalur,2,Tamil_Nadu,34.150232395596724,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Perambalur,3,Tamil_Nadu,36.72692993185392,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Perambalur,4,Tamil_Nadu,37.977829809540445,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Perambalur,5,Tamil_Nadu,37.56870522453259,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Perambalur,6,Tamil_Nadu,36.65716232745062,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Perambalur,7,Tamil_Nadu,35.84055565262973,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Perambalur,8,Tamil_Nadu,35.31875240258606,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Perambalur,9,Tamil_Nadu,36.7078874716058,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Perambalur,10,Tamil_Nadu,33.336777913681644,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Perambalur,11,Tamil_Nadu,30.8137899702953,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Perambalur,12,Tamil_Nadu,30.861184693342654,"{""type"":""MultiPoint"",""coordinates"":[]}"

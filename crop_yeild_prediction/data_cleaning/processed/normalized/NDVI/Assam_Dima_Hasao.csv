@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.689933106481347,Dima_Hasao,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5795356239448645,Dima_Hasao,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5954678111651719,Dima_Hasao,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5697809399881699,Dima_Hasao,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.610225989902078,Dima_Hasao,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Dima_Hasao,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Dima_Hasao,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Dima_Hasao,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5870497143038742,Dima_Hasao,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5829743315191482,Dima_Hasao,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7752270656057559,Dima_Hasao,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7826061019659297,Dima_Hasao,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

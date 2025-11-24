@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Satna,1,15.919705481434494,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Satna,2,24.33637437865657,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Satna,3,12.327909649509435,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Satna,4,3.3899910306187784,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Satna,5,10.171287403054025,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Satna,6,149.66847498434953,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Satna,7,347.56228520188154,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Satna,8,451.57577718412375,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Satna,9,222.07909418190462,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Satna,10,17.372363258877503,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Satna,11,0.0,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Satna,12,12.03137107840065,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

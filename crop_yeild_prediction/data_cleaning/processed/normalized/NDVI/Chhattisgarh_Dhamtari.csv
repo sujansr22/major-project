@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3801071967122316,Dhamtari,1,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4078252913752685,Dhamtari,2,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.373654694799464,Dhamtari,3,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.401808109993964,Dhamtari,4,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3677398648771273,Dhamtari,5,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3294969777121836,Dhamtari,6,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Dhamtari,7,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Dhamtari,8,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Dhamtari,9,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6708929233677603,Dhamtari,10,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5179796216848809,Dhamtari,11,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4541577600410197,Dhamtari,12,Chhattisgarh,"{""type"":""MultiPoint"",""coordinates"":[]}"

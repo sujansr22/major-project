@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sivasagar,1,Assam,23.611451592437508,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sivasagar,2,Assam,23.74603476716152,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sivasagar,3,Assam,28.221710442837196,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sivasagar,4,Assam,29.482859620183557,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sivasagar,5,Assam,30.850573108319587,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sivasagar,6,Assam,31.741724823414966,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sivasagar,7,Assam,33.01264433447533,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sivasagar,8,Assam,32.97546631138182,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sivasagar,9,Assam,33.60334559912026,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sivasagar,10,Assam,29.887268959099952,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sivasagar,11,Assam,28.76724611935881,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sivasagar,12,Assam,24.85648817831916,"{""type"":""MultiPoint"",""coordinates"":[]}"

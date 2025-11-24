@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4338026161729753,Jhansi,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6196016766572986,Jhansi,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4852669328749675,Jhansi,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2193478523430378,Jhansi,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2122210141019649,Jhansi,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1639946262552859,Jhansi,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.2287489430796689,Jhansi,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Jhansi,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Jhansi,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5450575066547785,Jhansi,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.314686673469092,Jhansi,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3308213678301879,Jhansi,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5648241333438919,Sabar_Kantha,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4987711285694205,Sabar_Kantha,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3522293834722565,Sabar_Kantha,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3009906442454866,Sabar_Kantha,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2778223218003694,Sabar_Kantha,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.23405969443536961,Sabar_Kantha,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Sabar_Kantha,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Sabar_Kantha,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5847231463056155,Sabar_Kantha,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5617619143558805,Sabar_Kantha,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4695232863218229,Sabar_Kantha,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.46659604476327743,Sabar_Kantha,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

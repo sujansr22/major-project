@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bijapur,1,Chhattisgarh,30.30962206470254,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bijapur,2,Chhattisgarh,33.60175832297507,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bijapur,3,Chhattisgarh,36.68444720663821,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bijapur,4,Chhattisgarh,39.76651728424093,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bijapur,5,Chhattisgarh,39.45149124869822,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bijapur,6,Chhattisgarh,35.65504216078209,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bijapur,7,Chhattisgarh,29.69271206369471,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bijapur,8,Chhattisgarh,30.85968488594751,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bijapur,9,Chhattisgarh,30.928428796989937,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bijapur,10,Chhattisgarh,32.11198844357845,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bijapur,11,Chhattisgarh,29.47804683038264,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bijapur,12,Chhattisgarh,29.715729499109738,"{""type"":""MultiPoint"",""coordinates"":[]}"

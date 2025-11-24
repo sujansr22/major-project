@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Barpeta,1,Assam,23.912907588649,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Barpeta,2,Assam,26.172756110755927,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Barpeta,3,Assam,30.107087001426272,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Barpeta,4,Assam,33.31655682880048,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Barpeta,5,Assam,32.50479270151972,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Barpeta,6,Assam,31.11851423793835,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Barpeta,7,Assam,32.618460138690814,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Barpeta,8,Assam,32.42731766094527,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Barpeta,9,Assam,33.521079034082526,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Barpeta,10,Assam,30.733443171199553,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Barpeta,11,Assam,29.011734618600304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Barpeta,12,Assam,25.291248217183906,"{""type"":""MultiPoint"",""coordinates"":[]}"

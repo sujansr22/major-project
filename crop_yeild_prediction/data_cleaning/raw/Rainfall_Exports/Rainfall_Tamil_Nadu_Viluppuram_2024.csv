@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Viluppuram,1,66.90829668462425,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Viluppuram,2,0.8411884055705509,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Viluppuram,3,0.9022707848589335,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Viluppuram,4,2.524462049293223,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Viluppuram,5,119.75256525553617,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Viluppuram,6,152.6443301084,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Viluppuram,7,89.77742182923924,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Viluppuram,8,156.39117641987943,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Viluppuram,9,79.17232969385282,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Viluppuram,10,276.6798389372082,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Viluppuram,11,282.7035640517471,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Viluppuram,12,244.87437928735721,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

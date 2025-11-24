@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.37950243546259166,Solapur,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.30060971621760524,Solapur,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2534231589622167,Solapur,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.23920269629116322,Solapur,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.22536157362047296,Solapur,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.25804111434727245,Solapur,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Solapur,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.39955839397968945,Solapur,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5055674621358909,Solapur,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5233814763992652,Solapur,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.48965237975776615,Solapur,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.41511237918779653,Solapur,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

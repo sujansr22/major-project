@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Siwan,1,8.104753147547225,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Siwan,2,15.990511192119722,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Siwan,3,31.4407491116252,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Siwan,4,7.510899789935626,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Siwan,5,26.6545662171044,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Siwan,6,101.61533734587294,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Siwan,7,288.3290063592901,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Siwan,8,221.5054778253032,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Siwan,9,198.7169188923484,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Siwan,10,37.581534679707104,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Siwan,11,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Siwan,12,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

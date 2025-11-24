@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Banswara,1,0.716007945807877,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Banswara,2,1.0732288439919557,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Banswara,3,0.7577445319654098,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Banswara,4,0.27879366068283984,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Banswara,5,0.7348996614327417,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Banswara,6,112.54252926114074,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Banswara,7,364.1878467414835,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Banswara,8,325.3484653963733,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Banswara,9,342.8707289447265,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Banswara,10,20.693338494816544,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Banswara,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Banswara,12,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

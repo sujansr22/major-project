@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Cachar,1,2.322924836656148,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Cachar,2,54.02191089056887,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Cachar,3,194.01612701455707,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Cachar,4,423.86202416552214,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Cachar,5,684.5403092531502,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Cachar,6,884.7225155648308,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Cachar,7,439.9948467957338,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Cachar,8,517.0367967520693,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Cachar,9,216.59626396583494,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Cachar,10,232.07753341413348,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Cachar,11,30.784789525181466,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Cachar,12,6.263768823454318,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

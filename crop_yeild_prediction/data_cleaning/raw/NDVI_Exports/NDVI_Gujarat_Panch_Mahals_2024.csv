@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5009341157140293,Panch_Mahals,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4394616398551569,Panch_Mahals,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3613180160646911,Panch_Mahals,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3303391263644821,Panch_Mahals,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.30324839767946843,Panch_Mahals,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2591233222547691,Panch_Mahals,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Panch_Mahals,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Panch_Mahals,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Panch_Mahals,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5779696257867188,Panch_Mahals,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5026529632608077,Panch_Mahals,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4878268661635984,Panch_Mahals,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

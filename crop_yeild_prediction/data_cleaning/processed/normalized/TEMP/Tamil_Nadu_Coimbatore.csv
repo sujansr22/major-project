@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Coimbatore,1,Tamil_Nadu,30.0664265661346,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Coimbatore,2,Tamil_Nadu,32.724320205342096,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Coimbatore,3,Tamil_Nadu,35.043123445897166,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Coimbatore,4,Tamil_Nadu,35.469134515119904,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Coimbatore,5,Tamil_Nadu,32.40509665516966,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Coimbatore,6,Tamil_Nadu,29.57480869495468,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Coimbatore,7,Tamil_Nadu,28.059839576481917,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Coimbatore,8,Tamil_Nadu,29.27433544557632,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Coimbatore,9,Tamil_Nadu,30.12579128900296,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Coimbatore,10,Tamil_Nadu,29.49423117028956,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Coimbatore,11,Tamil_Nadu,28.82338814470201,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Coimbatore,12,Tamil_Nadu,29.042008502446464,"{""type"":""MultiPoint"",""coordinates"":[]}"

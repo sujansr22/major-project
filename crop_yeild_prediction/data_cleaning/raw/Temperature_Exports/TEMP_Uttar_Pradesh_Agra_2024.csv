@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Agra,1,Uttar_Pradesh,19.97755740138333,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Agra,2,Uttar_Pradesh,25.87070081798945,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Agra,3,Uttar_Pradesh,32.491731674193865,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Agra,4,Uttar_Pradesh,38.389934624009086,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Agra,5,Uttar_Pradesh,41.87639989893565,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Agra,6,Uttar_Pradesh,41.00653444083,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Agra,7,Uttar_Pradesh,35.235836781100964,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Agra,8,Uttar_Pradesh,32.52569560685975,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Agra,9,Uttar_Pradesh,32.937158513090985,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Agra,10,Uttar_Pradesh,35.5482297950289,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Agra,11,Uttar_Pradesh,30.93763383128573,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Agra,12,Uttar_Pradesh,24.389007674572845,"{""type"":""MultiPoint"",""coordinates"":[]}"

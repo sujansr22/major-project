@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Madurai,1,Tamil_Nadu,31.35950873216904,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Madurai,2,Tamil_Nadu,33.38846153846154,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Madurai,3,Tamil_Nadu,35.82296693774164,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Madurai,4,Tamil_Nadu,37.43955305959208,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Madurai,5,Tamil_Nadu,35.548508532195704,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Madurai,6,Tamil_Nadu,34.64825356619115,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Madurai,7,Tamil_Nadu,34.519652379682675,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Madurai,8,Tamil_Nadu,34.47592154379417,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Madurai,9,Tamil_Nadu,35.93990967870951,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Madurai,10,Tamil_Nadu,32.71269830689242,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Madurai,11,Tamil_Nadu,30.534067124383405,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Madurai,12,Tamil_Nadu,31.07140714571392,"{""type"":""MultiPoint"",""coordinates"":[]}"

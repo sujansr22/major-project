@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.44172083226672915,Bhandara,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3771288421770973,Bhandara,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.36680753366515484,Bhandara,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4110044102738653,Bhandara,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4132946893130201,Bhandara,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3138797534633918,Bhandara,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bhandara,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bhandara,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5295920079577268,Bhandara,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6630401757725454,Bhandara,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.44595257418903883,Bhandara,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.40289376701478186,Bhandara,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

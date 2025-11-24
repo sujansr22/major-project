@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Shivpuri,1,11.174803575564091,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Shivpuri,2,4.368022428023088,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Shivpuri,3,6.461941040920996,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Shivpuri,4,0.950552841784481,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Shivpuri,5,2.594819868930095,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Shivpuri,6,128.06253539735923,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Shivpuri,7,335.9467825074852,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Shivpuri,8,392.7284854882045,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Shivpuri,9,304.3219920418561,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Shivpuri,10,12.884497215316795,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Shivpuri,11,0.0,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Shivpuri,12,6.624545858552955,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

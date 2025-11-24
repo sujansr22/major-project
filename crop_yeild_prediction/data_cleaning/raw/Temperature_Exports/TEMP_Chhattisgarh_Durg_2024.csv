@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Durg,1,Chhattisgarh,28.911523098805596,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Durg,2,Chhattisgarh,31.856002182257463,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Durg,3,Chhattisgarh,35.00674161681895,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Durg,4,Chhattisgarh,37.633339828147214,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Durg,5,Chhattisgarh,40.90532509790931,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Durg,6,Chhattisgarh,38.24847534243904,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Durg,7,Chhattisgarh,30.884153303587077,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Durg,8,Chhattisgarh,30.611117822418787,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Durg,9,Chhattisgarh,31.54729653371782,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Durg,10,Chhattisgarh,33.211164585078805,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Durg,11,Chhattisgarh,29.666021082165873,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Durg,12,Chhattisgarh,29.579654346004713,"{""type"":""MultiPoint"",""coordinates"":[]}"

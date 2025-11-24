@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Allahabad,1,Uttar_Pradesh,21.538041449867155,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Allahabad,2,Uttar_Pradesh,26.851319458165904,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Allahabad,3,Uttar_Pradesh,33.10483545193087,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Allahabad,4,Uttar_Pradesh,40.676390261037525,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Allahabad,5,Uttar_Pradesh,42.32188522250763,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Allahabad,6,Uttar_Pradesh,41.584951371050934,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Allahabad,7,Uttar_Pradesh,34.96150848536737,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Allahabad,8,Uttar_Pradesh,32.72679641704535,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Allahabad,9,Uttar_Pradesh,33.57884585830639,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Allahabad,10,Uttar_Pradesh,34.997589409207635,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Allahabad,11,Uttar_Pradesh,31.16679839293942,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Allahabad,12,Uttar_Pradesh,25.932516630441928,"{""type"":""MultiPoint"",""coordinates"":[]}"

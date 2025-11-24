@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Puri,1,Odisha,26.596844917090877,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Puri,2,Odisha,28.79986559817213,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Puri,3,Odisha,31.325057540782545,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Puri,4,Odisha,33.91441963610707,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Puri,5,Odisha,34.22253750651008,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Puri,6,Odisha,33.645071652974494,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Puri,7,Odisha,31.673144834769765,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Puri,8,Odisha,31.91540412949617,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Puri,9,Odisha,32.628239504057255,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Puri,10,Odisha,32.65691917410078,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Puri,11,Odisha,29.546133427414624,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Puri,12,Odisha,27.57203097962132,"{""type"":""MultiPoint"",""coordinates"":[]}"

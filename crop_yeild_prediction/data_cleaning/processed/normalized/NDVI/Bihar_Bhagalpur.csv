@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2608681971346337,Bhagalpur,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4003522868091592,Bhagalpur,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5116305893285874,Bhagalpur,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3379340632008369,Bhagalpur,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.208523419108309,Bhagalpur,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2642074967532546,Bhagalpur,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bhagalpur,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bhagalpur,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.3110267791886411,Bhagalpur,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3029405870431196,Bhagalpur,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2226493285995806,Bhagalpur,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2717758501191993,Bhagalpur,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

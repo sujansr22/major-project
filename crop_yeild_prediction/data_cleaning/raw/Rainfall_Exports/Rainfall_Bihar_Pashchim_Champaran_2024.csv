@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Pashchim_Champaran,1,8.316277336368614,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pashchim_Champaran,2,8.623373531541993,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pashchim_Champaran,3,36.05953470062169,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pashchim_Champaran,4,11.67552410122846,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pashchim_Champaran,5,76.89252821795586,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pashchim_Champaran,6,200.7660988143829,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pashchim_Champaran,7,452.225897062899,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pashchim_Champaran,8,231.04968178803566,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pashchim_Champaran,9,344.4406880789512,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pashchim_Champaran,10,38.231139435011556,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pashchim_Champaran,11,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pashchim_Champaran,12,3.229536465980858,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

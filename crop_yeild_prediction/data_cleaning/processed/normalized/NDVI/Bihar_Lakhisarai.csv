@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.342570554551684,Lakhisarai,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5287669436309331,Lakhisarai,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5042103478876644,Lakhisarai,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2934506124806986,Lakhisarai,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2441202299283844,Lakhisarai,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3074090291406184,Lakhisarai,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Lakhisarai,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Lakhisarai,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.3469134030054668,Lakhisarai,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3204307497791433,Lakhisarai,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3575368279159349,Lakhisarai,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3469595744337847,Lakhisarai,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

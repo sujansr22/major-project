@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3554615428961523,Chikballapura,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.29613324424238385,Chikballapura,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.26017666213503365,Chikballapura,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.23880256227538907,Chikballapura,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.21915351120970938,Chikballapura,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.37293284788286213,Chikballapura,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Chikballapura,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Chikballapura,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.45538166310914313,Chikballapura,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4542984613531129,Chikballapura,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5135339454600323,Chikballapura,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.50437302563013,Chikballapura,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

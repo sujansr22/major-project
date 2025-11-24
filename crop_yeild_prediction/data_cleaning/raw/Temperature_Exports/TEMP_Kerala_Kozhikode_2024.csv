@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kozhikode,1,Kerala,31.810700828937446,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kozhikode,2,Kerala,32.40146678867477,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kozhikode,3,Kerala,33.29942404995155,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kozhikode,4,Kerala,34.09641511465172,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kozhikode,5,Kerala,32.781130907525025,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kozhikode,6,Kerala,29.50872806545375,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kozhikode,7,Kerala,27.950503283453553,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kozhikode,8,Kerala,29.120150177629437,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kozhikode,9,Kerala,29.91657605770265,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kozhikode,10,Kerala,30.359446657336633,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kozhikode,11,Kerala,31.058450855851,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kozhikode,12,Kerala,31.073877704812134,"{""type"":""MultiPoint"",""coordinates"":[]}"

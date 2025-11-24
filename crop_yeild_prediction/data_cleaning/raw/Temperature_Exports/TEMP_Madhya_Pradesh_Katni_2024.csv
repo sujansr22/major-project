@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Katni,1,Madhya_Pradesh,24.593186776460534,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Katni,2,Madhya_Pradesh,28.469091229796582,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Katni,3,Madhya_Pradesh,33.60582730673896,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Katni,4,Madhya_Pradesh,38.270584030375844,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Katni,5,Madhya_Pradesh,41.35187110669622,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Katni,6,Madhya_Pradesh,38.65312531912326,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Katni,7,Madhya_Pradesh,31.86271990493608,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Katni,8,Madhya_Pradesh,30.091908426710738,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Katni,9,Madhya_Pradesh,31.53305513521542,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Katni,10,Madhya_Pradesh,33.14812703658659,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Katni,11,Madhya_Pradesh,29.37985276233092,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Katni,12,Madhya_Pradesh,27.03773406240425,"{""type"":""MultiPoint"",""coordinates"":[]}"

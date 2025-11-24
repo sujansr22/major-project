@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kannauj,1,26.404028602104997,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kannauj,2,8.951060389067129,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kannauj,3,22.287915002353188,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kannauj,4,0.5524862060355749,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kannauj,5,9.504018362596227,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kannauj,6,139.42865401265928,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kannauj,7,380.1036497376596,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kannauj,8,282.00118217854714,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kannauj,9,290.1509533826009,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kannauj,10,18.61938700244268,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kannauj,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kannauj,12,8.126557324161931,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

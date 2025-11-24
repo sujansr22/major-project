@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Gondiya,1,Maharashtra,29.393573555463423,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Gondiya,2,Maharashtra,32.38263540763636,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Gondiya,3,Maharashtra,35.77133039337632,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Gondiya,4,Maharashtra,37.9244456170769,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Gondiya,5,Maharashtra,40.31416204942647,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Gondiya,6,Maharashtra,37.78145063008056,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Gondiya,7,Maharashtra,30.35033231565592,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Gondiya,8,Maharashtra,30.27972309122661,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Gondiya,9,Maharashtra,31.05894236930386,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Gondiya,10,Maharashtra,32.25143668413053,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Gondiya,11,Maharashtra,29.138652896611525,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Gondiya,12,Maharashtra,29.63630595655399,"{""type"":""MultiPoint"",""coordinates"":[]}"

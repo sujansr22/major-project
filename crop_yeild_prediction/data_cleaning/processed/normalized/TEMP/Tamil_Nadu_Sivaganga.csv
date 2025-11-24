@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sivaganga,1,Tamil_Nadu,31.525343915343893,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sivaganga,2,Tamil_Nadu,33.39348148148148,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sivaganga,3,Tamil_Nadu,35.26712622826905,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sivaganga,4,Tamil_Nadu,36.79227059712775,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sivaganga,5,Tamil_Nadu,36.120001511715785,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sivaganga,6,Tamil_Nadu,35.406888888888865,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sivaganga,7,Tamil_Nadu,36.06884807256239,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sivaganga,8,Tamil_Nadu,34.73555404383974,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sivaganga,9,Tamil_Nadu,36.34562811791383,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sivaganga,10,Tamil_Nadu,33.00614210128496,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sivaganga,11,Tamil_Nadu,30.585718820861672,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sivaganga,12,Tamil_Nadu,30.900793650793627,"{""type"":""MultiPoint"",""coordinates"":[]}"

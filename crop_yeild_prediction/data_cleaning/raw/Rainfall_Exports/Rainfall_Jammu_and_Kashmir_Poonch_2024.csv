@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Poonch,1,37.23184470582281,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Poonch,2,68.84172747956895,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Poonch,3,153.74062120527114,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Poonch,4,226.36029087173617,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Poonch,5,59.896063559879344,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Poonch,6,87.61567208806719,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Poonch,7,183.94889548207811,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Poonch,8,267.88148704987634,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Poonch,9,193.3063330798496,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Poonch,10,47.06329816543644,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Poonch,11,27.6736337190612,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Poonch,12,32.96459119029285,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"

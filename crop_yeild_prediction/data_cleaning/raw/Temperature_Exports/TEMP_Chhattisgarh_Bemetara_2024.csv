@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bemetara,1,Chhattisgarh,28.313210181288422,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bemetara,2,Chhattisgarh,31.521493606345096,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bemetara,3,Chhattisgarh,35.3369820330204,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bemetara,4,Chhattisgarh,38.506778083522164,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bemetara,5,Chhattisgarh,41.771708077047606,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bemetara,6,Chhattisgarh,39.23964875364193,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bemetara,7,Chhattisgarh,31.708077047588212,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bemetara,8,Chhattisgarh,30.77497167368079,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bemetara,9,Chhattisgarh,31.853684444804145,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bemetara,10,Chhattisgarh,33.58784193913887,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bemetara,11,Chhattisgarh,29.97182340563287,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bemetara,12,Chhattisgarh,29.285820653933296,"{""type"":""MultiPoint"",""coordinates"":[]}"

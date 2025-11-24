@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Solan,1,Himachal_Pradesh,15.12226059310421,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Solan,2,Himachal_Pradesh,19.00228854903252,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Solan,3,Himachal_Pradesh,24.37193718138466,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Solan,4,Himachal_Pradesh,29.267995943649613,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Solan,5,Himachal_Pradesh,34.818790769062105,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Solan,6,Himachal_Pradesh,35.163586032998964,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Solan,7,Himachal_Pradesh,30.695650386449596,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Solan,8,Himachal_Pradesh,28.80079208463521,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Solan,9,Himachal_Pradesh,29.16963766924301,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Solan,10,Himachal_Pradesh,28.509318642767116,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Solan,11,Himachal_Pradesh,24.05606534013048,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Solan,12,Himachal_Pradesh,18.374590253795983,"{""type"":""MultiPoint"",""coordinates"":[]}"

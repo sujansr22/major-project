@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Nagpur,1,Maharashtra,29.449057345315477,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nagpur,2,Maharashtra,32.386190431497724,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nagpur,3,Maharashtra,36.18609892301559,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nagpur,4,Maharashtra,38.1266794152843,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nagpur,5,Maharashtra,40.58895387033955,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nagpur,6,Maharashtra,37.60785095849271,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nagpur,7,Maharashtra,30.590009737441072,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nagpur,8,Maharashtra,30.426462375935632,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nagpur,9,Maharashtra,31.33586076632488,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nagpur,10,Maharashtra,32.910347497595,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nagpur,11,Maharashtra,29.460546352565785,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nagpur,12,Maharashtra,29.779719725943835,"{""type"":""MultiPoint"",""coordinates"":[]}"

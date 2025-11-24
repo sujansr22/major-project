@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dhaulpur,1,Rajasthan,20.514040374163493,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dhaulpur,2,Rajasthan,26.35682145894184,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dhaulpur,3,Rajasthan,32.792392871667815,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dhaulpur,4,Rajasthan,38.37777942100787,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dhaulpur,5,Rajasthan,42.094760971641946,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dhaulpur,6,Rajasthan,40.53631271490367,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dhaulpur,7,Rajasthan,35.001621251894846,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dhaulpur,8,Rajasthan,32.23464339852849,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dhaulpur,9,Rajasthan,32.57516730136429,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dhaulpur,10,Rajasthan,35.30413909121158,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dhaulpur,11,Rajasthan,31.18718896735312,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dhaulpur,12,Rajasthan,24.476612933042478,"{""type"":""MultiPoint"",""coordinates"":[]}"

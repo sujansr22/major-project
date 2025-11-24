@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Darjiling,1,3.4947770311260387,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Darjiling,2,8.415814872488316,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Darjiling,3,96.39086422877433,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Darjiling,4,49.87406640852347,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Darjiling,5,132.48467426594192,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Darjiling,6,509.2988067371721,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Darjiling,7,459.93745365196173,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Darjiling,8,355.8145588369843,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Darjiling,9,385.7049020951053,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Darjiling,10,84.28722000023008,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Darjiling,11,0.45432882091423316,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Darjiling,12,0.0,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

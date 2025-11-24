@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.39768334905008956,Dungarpur,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3401468516773033,Dungarpur,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.26355726323834117,Dungarpur,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.22115471824564642,Dungarpur,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.19991045980384628,Dungarpur,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.16385783808309604,Dungarpur,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Dungarpur,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Dungarpur,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6782252444243337,Dungarpur,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5720756062052439,Dungarpur,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.43423375450744217,Dungarpur,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.40192956485181447,Dungarpur,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

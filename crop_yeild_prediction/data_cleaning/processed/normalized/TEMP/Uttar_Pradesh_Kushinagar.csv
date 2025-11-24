@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kushinagar,1,Uttar_Pradesh,21.696577579376576,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kushinagar,2,Uttar_Pradesh,25.74540939571376,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kushinagar,3,Uttar_Pradesh,32.16233018339226,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kushinagar,4,Uttar_Pradesh,39.25105416739133,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kushinagar,5,Uttar_Pradesh,37.86530426884649,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kushinagar,6,Uttar_Pradesh,37.12921135524763,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kushinagar,7,Uttar_Pradesh,33.90473264150577,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kushinagar,8,Uttar_Pradesh,33.24885887104564,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kushinagar,9,Uttar_Pradesh,33.08953369277445,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kushinagar,10,Uttar_Pradesh,33.778746594005426,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kushinagar,11,Uttar_Pradesh,29.94583260865364,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kushinagar,12,Uttar_Pradesh,24.53931628886697,"{""type"":""MultiPoint"",""coordinates"":[]}"

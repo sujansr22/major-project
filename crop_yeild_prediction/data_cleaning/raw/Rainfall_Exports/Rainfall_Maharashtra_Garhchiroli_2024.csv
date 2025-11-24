@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Garhchiroli,1,8.14025620642409,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Garhchiroli,2,11.739342732648433,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Garhchiroli,3,23.275288779188397,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Garhchiroli,4,29.90109314252375,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Garhchiroli,5,59.266058309601554,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Garhchiroli,6,171.93553654700162,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Garhchiroli,7,484.9233922313091,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Garhchiroli,8,346.2856268614087,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Garhchiroli,9,248.50191512589964,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Garhchiroli,10,34.29109818910957,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Garhchiroli,11,6.563179065061294,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Garhchiroli,12,5.776331109653809,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,North_Tripura,1,9.474410368744184,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,North_Tripura,2,56.96267080291672,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,North_Tripura,3,227.18923615276046,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,North_Tripura,4,130.79786154350828,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,North_Tripura,5,661.0412738137204,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,North_Tripura,6,742.881598774828,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,North_Tripura,7,526.449190811456,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,North_Tripura,8,801.3405006085052,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,North_Tripura,9,315.0814594391422,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,North_Tripura,10,214.1641107052696,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,North_Tripura,11,26.72416099304029,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,North_Tripura,12,6.908557480501415,Tripura,"{""type"":""MultiPoint"",""coordinates"":[]}"

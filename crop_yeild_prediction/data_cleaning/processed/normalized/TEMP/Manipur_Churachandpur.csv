@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Churachandpur,1,Manipur,19.7497984844097,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Churachandpur,2,Manipur,22.157378849309776,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Churachandpur,3,Manipur,26.26342069697848,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Churachandpur,4,Manipur,30.946928998938127,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Churachandpur,5,Manipur,28.91957597258424,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Churachandpur,6,Manipur,28.282055459021155,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Churachandpur,7,Manipur,28.568354812240585,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Churachandpur,8,Manipur,27.373934501399766,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Churachandpur,9,Manipur,28.640809923737823,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Churachandpur,10,Manipur,26.995746452360272,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Churachandpur,11,Manipur,24.701487836663794,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Churachandpur,12,Manipur,21.974405106670535,"{""type"":""MultiPoint"",""coordinates"":[]}"

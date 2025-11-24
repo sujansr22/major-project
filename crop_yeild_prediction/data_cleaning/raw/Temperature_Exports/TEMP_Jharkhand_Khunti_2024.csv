@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Khunti,1,Jharkhand,24.308758034418403,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Khunti,2,Jharkhand,27.702038150528715,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Khunti,3,Jharkhand,32.399856935517306,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Khunti,4,Jharkhand,38.66662658096617,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Khunti,5,Jharkhand,38.738198216877414,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Khunti,6,Jharkhand,36.96565623056189,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Khunti,7,Jharkhand,30.88111963508188,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Khunti,8,Jharkhand,30.235950653120476,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Khunti,9,Jharkhand,31.04791830810698,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Khunti,10,Jharkhand,31.48311631764462,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Khunti,11,Jharkhand,27.741693966410946,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Khunti,12,Jharkhand,26.185320340037315,"{""type"":""MultiPoint"",""coordinates"":[]}"

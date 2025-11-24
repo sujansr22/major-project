@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Haora,1,West_Bengal,25.313849050556826,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Haora,2,West_Bengal,29.491739443954806,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Haora,3,West_Bengal,32.28083486900088,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Haora,4,West_Bengal,37.726776700584885,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Haora,5,West_Bengal,35.269385465908165,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Haora,6,West_Bengal,35.40289640253184,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Haora,7,West_Bengal,32.641266725422625,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Haora,8,West_Bengal,32.371837192532645,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Haora,9,West_Bengal,33.175839275699055,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Haora,10,West_Bengal,33.08895521192211,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Haora,11,West_Bengal,30.254939508052235,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Haora,12,West_Bengal,27.485950644980363,"{""type"":""MultiPoint"",""coordinates"":[]}"

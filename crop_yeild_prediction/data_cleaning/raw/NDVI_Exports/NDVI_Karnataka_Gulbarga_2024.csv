@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.32204109510734386,Gulbarga,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.24039773717400942,Gulbarga,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.20104264494902474,Gulbarga,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.1919278003227495,Gulbarga,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.18577055309865687,Gulbarga,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Gulbarga,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Gulbarga,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Gulbarga,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Gulbarga,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6696791306960802,Gulbarga,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6333206916670213,Gulbarga,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5023529161493099,Gulbarga,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

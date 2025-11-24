@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Pathanamthitta,1,Kerala,30.331857620617864,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pathanamthitta,2,Kerala,32.023043102037,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pathanamthitta,3,Kerala,32.73168221894805,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pathanamthitta,4,Kerala,32.66790383311117,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pathanamthitta,5,Kerala,30.892754741691824,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pathanamthitta,6,Kerala,29.21592179424215,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pathanamthitta,7,Kerala,28.22493276269324,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pathanamthitta,8,Kerala,28.70053789845412,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pathanamthitta,9,Kerala,29.40994410533456,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pathanamthitta,10,Kerala,28.99207418321287,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pathanamthitta,11,Kerala,28.60677985921093,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pathanamthitta,12,Kerala,28.827748544166163,"{""type"":""MultiPoint"",""coordinates"":[]}"

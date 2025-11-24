@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Medak,1,1.8537845366182077,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Medak,2,1.2048600823463351,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Medak,3,7.151617407754546,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Medak,4,28.1997582647586,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Medak,5,33.791129322390546,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Medak,6,203.9828694017156,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Medak,7,236.09625124284514,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Medak,8,307.5308814638791,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Medak,9,213.1711963865007,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Medak,10,64.71572370949956,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Medak,11,6.872625991622703,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Medak,12,4.459834563765714,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"

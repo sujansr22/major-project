@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Chitrakoot,1,Uttar_Pradesh,21.73653292237695,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chitrakoot,2,Uttar_Pradesh,27.135588089603186,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chitrakoot,3,Uttar_Pradesh,33.67027354284771,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chitrakoot,4,Uttar_Pradesh,40.50867044599775,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chitrakoot,5,Uttar_Pradesh,43.0358155833196,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chitrakoot,6,Uttar_Pradesh,41.88620544150295,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chitrakoot,7,Uttar_Pradesh,34.67516098849691,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chitrakoot,8,Uttar_Pradesh,32.37997321444955,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chitrakoot,9,Uttar_Pradesh,33.23067495917958,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chitrakoot,10,Uttar_Pradesh,34.668332507751295,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chitrakoot,11,Uttar_Pradesh,30.725481130863937,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chitrakoot,12,Uttar_Pradesh,25.91673546516962,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jhunjhunun,1,Rajasthan,19.478189262032885,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jhunjhunun,2,Rajasthan,25.38850942393239,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jhunjhunun,3,Rajasthan,31.789696624917223,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jhunjhunun,4,Rajasthan,37.08246430469934,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jhunjhunun,5,Rajasthan,42.01798241114644,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jhunjhunun,6,Rajasthan,40.712222667798216,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jhunjhunun,7,Rajasthan,36.29267162188628,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jhunjhunun,8,Rajasthan,32.66438117265242,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jhunjhunun,9,Rajasthan,33.08614248277019,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jhunjhunun,10,Rajasthan,35.42974623928672,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jhunjhunun,11,Rajasthan,30.716949089315182,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jhunjhunun,12,Rajasthan,23.685415054044228,"{""type"":""MultiPoint"",""coordinates"":[]}"

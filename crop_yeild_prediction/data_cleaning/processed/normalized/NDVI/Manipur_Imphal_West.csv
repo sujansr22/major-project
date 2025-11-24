@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3820788113070359,Imphal_West,1,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3485559866922823,Imphal_West,2,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3459491383709089,Imphal_West,3,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3989051933774629,Imphal_West,4,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3744184654902621,Imphal_West,5,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Imphal_West,6,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Imphal_West,7,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Imphal_West,8,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6649101091298695,Imphal_West,9,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5263172023023273,Imphal_West,10,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5013279951493778,Imphal_West,11,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3818648451013139,Imphal_West,12,Manipur,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Pratapgarh,1,9.524386963634337,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pratapgarh,2,19.310997012124663,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pratapgarh,3,19.488482534922053,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pratapgarh,4,3.2908216785916777,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pratapgarh,5,5.076396295265349,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pratapgarh,6,95.21970145115765,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pratapgarh,7,256.525206791474,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pratapgarh,8,303.37818263988567,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pratapgarh,9,286.48147961603587,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pratapgarh,10,18.02585818918117,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pratapgarh,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pratapgarh,12,6.257004037663642,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

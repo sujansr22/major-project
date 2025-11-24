@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.411230216687441,Rajkot,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3450915320639426,Rajkot,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2197987544852873,Rajkot,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.1854306996984797,Rajkot,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1678554446205427,Rajkot,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1348182195222955,Rajkot,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Rajkot,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Rajkot,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Rajkot,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5272363314796517,Rajkot,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4163037421442105,Rajkot,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4039811410916536,Rajkot,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

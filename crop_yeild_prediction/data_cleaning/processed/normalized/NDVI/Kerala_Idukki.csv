@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7545500910894766,Idukki,1,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6860887138575908,Idukki,2,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6493355421619378,Idukki,3,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.6037274560456621,Idukki,4,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.7007735702457334,Idukki,5,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Idukki,6,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Idukki,7,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Idukki,8,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5409693746970456,Idukki,9,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Idukki,10,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6852286345673048,Idukki,11,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7502974618450592,Idukki,12,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

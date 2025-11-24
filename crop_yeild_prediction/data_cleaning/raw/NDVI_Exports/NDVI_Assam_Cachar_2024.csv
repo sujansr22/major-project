@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6025325355812702,Cachar,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4341543734504695,Cachar,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5976857600726825,Cachar,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.554229775926862,Cachar,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6224519771726336,Cachar,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Cachar,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Cachar,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Cachar,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6805484137352646,Cachar,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6905413425220777,Cachar,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.7254687865863368,Cachar,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6682180654027405,Cachar,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

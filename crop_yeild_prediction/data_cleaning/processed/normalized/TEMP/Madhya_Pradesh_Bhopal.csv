@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bhopal,1,Madhya_Pradesh,25.038711714556364,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bhopal,2,Madhya_Pradesh,29.023321755604663,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bhopal,3,Madhya_Pradesh,34.073905904641606,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bhopal,4,Madhya_Pradesh,37.83285127881275,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bhopal,5,Madhya_Pradesh,41.62475949900009,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bhopal,6,Madhya_Pradesh,37.77859172718661,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bhopal,7,Madhya_Pradesh,30.490228397010856,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bhopal,8,Madhya_Pradesh,29.45925060519945,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bhopal,9,Madhya_Pradesh,30.7573750131565,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bhopal,10,Madhya_Pradesh,33.25882328175981,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bhopal,11,Madhya_Pradesh,29.83015261551415,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bhopal,12,Madhya_Pradesh,26.36222713398589,"{""type"":""MultiPoint"",""coordinates"":[]}"

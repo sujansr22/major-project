@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4948944059495438,Vizianagaram,1,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4630239291881838,Vizianagaram,2,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4009614533398239,Vizianagaram,3,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3639249320882802,Vizianagaram,4,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4063179978577674,Vizianagaram,5,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.509875089051438,Vizianagaram,6,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Vizianagaram,7,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Vizianagaram,8,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6642859819885258,Vizianagaram,9,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.7054904155425292,Vizianagaram,10,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5995792215856788,Vizianagaram,11,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.590268529367068,Vizianagaram,12,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

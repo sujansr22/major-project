@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Chittoor,1,Andhra_Pradesh,30.325205307391077,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chittoor,2,Andhra_Pradesh,33.225534119228264,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chittoor,3,Andhra_Pradesh,36.31080998915959,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chittoor,4,Andhra_Pradesh,37.93187154737568,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chittoor,5,Andhra_Pradesh,37.81021916789005,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chittoor,6,Andhra_Pradesh,34.15428155413593,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chittoor,7,Andhra_Pradesh,32.65380033681214,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chittoor,8,Andhra_Pradesh,33.032496769883714,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chittoor,9,Andhra_Pradesh,33.5111764023505,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chittoor,10,Andhra_Pradesh,31.731338728194203,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chittoor,11,Andhra_Pradesh,29.353035109263924,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chittoor,12,Andhra_Pradesh,29.28412302842902,"{""type"":""MultiPoint"",""coordinates"":[]}"

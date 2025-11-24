@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3250540755424242,Bangalore,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2712172855955663,Bangalore,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.254077352243778,Bangalore,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2482920217473221,Bangalore,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2263840385673572,Bangalore,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3328082526136031,Bangalore,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bangalore,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bangalore,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.428541311842173,Bangalore,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Bangalore,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4704180994376043,Bangalore,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4596545065319936,Bangalore,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Golaghat,1,Assam,24.398542926527305,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Golaghat,2,Assam,25.428846245416867,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Golaghat,3,Assam,30.266047648524665,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Golaghat,4,Assam,31.642139263209675,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Golaghat,5,Assam,32.04015046902527,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Golaghat,6,Assam,32.29136707775818,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Golaghat,7,Assam,33.7606955224354,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Golaghat,8,Assam,33.30362681142169,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Golaghat,9,Assam,34.16292716219861,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Golaghat,10,Assam,30.57936923638554,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Golaghat,11,Assam,29.302803041125014,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Golaghat,12,Assam,25.403083980127903,"{""type"":""MultiPoint"",""coordinates"":[]}"

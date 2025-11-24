@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Theni,1,41.54406288986493,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Theni,2,1.9219820799213987,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Theni,3,15.80990222048355,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Theni,4,38.12187553253461,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Theni,5,248.37310714514675,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Theni,6,213.08299764657235,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Theni,7,201.00117223761924,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Theni,8,305.16833586681827,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Theni,9,55.9846586716416,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Theni,10,332.79358095307305,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Theni,11,199.80855789634953,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Theni,12,110.22432214949232,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Karimnagar,1,4.35948981363401,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Karimnagar,2,5.42082056519538,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Karimnagar,3,9.10660000659896,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Karimnagar,4,22.175522587538545,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Karimnagar,5,40.46191956719751,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Karimnagar,6,207.40146364532816,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Karimnagar,7,387.8320524342155,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Karimnagar,8,308.96374345679214,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Karimnagar,9,231.2554848152577,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Karimnagar,10,44.84324897712931,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Karimnagar,11,5.34085123880495,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Karimnagar,12,6.237875041558335,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"

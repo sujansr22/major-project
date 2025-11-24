@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sonitpur,1,Assam,24.320094350574657,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sonitpur,2,Assam,25.47056135425792,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sonitpur,3,Assam,29.876760630270287,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sonitpur,4,Assam,31.48924783384168,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sonitpur,5,Assam,32.373243063544166,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sonitpur,6,Assam,31.978372188743368,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sonitpur,7,Assam,33.67800386267453,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sonitpur,8,Assam,33.29757158084705,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sonitpur,9,Assam,34.19094171160806,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sonitpur,10,Assam,30.676223444112587,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sonitpur,11,Assam,29.276263548383703,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sonitpur,12,Assam,25.44570303842624,"{""type"":""MultiPoint"",""coordinates"":[]}"

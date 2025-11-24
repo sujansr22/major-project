@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6933990303426383,Kodagu,1,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6886254250883032,Kodagu,2,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6679653274298406,Kodagu,3,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.6396985081344783,Kodagu,4,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6382388441635758,Kodagu,5,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Kodagu,6,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kodagu,7,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kodagu,8,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Kodagu,9,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.538273140996665,Kodagu,10,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6429447675141178,Kodagu,11,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6861296310073967,Kodagu,12,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

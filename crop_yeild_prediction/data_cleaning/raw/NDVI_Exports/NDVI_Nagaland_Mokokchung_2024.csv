@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.7360602078003542,Mokokchung,1,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7488543232300786,Mokokchung,2,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.609298784743398,Mokokchung,3,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.611687290120637,Mokokchung,4,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.7702086326132275,Mokokchung,5,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Mokokchung,6,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Mokokchung,7,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.810079850846032,Mokokchung,8,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.870127466777894,Mokokchung,9,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.826199324239608,Mokokchung,10,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.829050213431313,Mokokchung,11,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.7592923237871366,Mokokchung,12,Nagaland,"{""type"":""MultiPoint"",""coordinates"":[]}"

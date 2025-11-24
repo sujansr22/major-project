@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.39443037785625756,Karnal,1,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7362177889721254,Karnal,2,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.7039821449702092,Karnal,3,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3581895058536143,Karnal,4,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.19404241572446962,Karnal,5,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.17805960446322547,Karnal,6,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Karnal,7,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.7259425304557006,Karnal,8,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4122321529151274,Karnal,9,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3370393504392984,Karnal,10,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2186479907865538,Karnal,11,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4184998294294962,Karnal,12,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"

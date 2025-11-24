@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4828795506087535,Ganjam,1,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5000287656568972,Ganjam,2,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4834313331779508,Ganjam,3,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4458880095618441,Ganjam,4,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4412534996359325,Ganjam,5,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5322534225763313,Ganjam,6,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Ganjam,7,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Ganjam,8,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7325682836110042,Ganjam,9,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6644446762100662,Ganjam,10,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6936747431984293,Ganjam,11,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4961656646829501,Ganjam,12,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

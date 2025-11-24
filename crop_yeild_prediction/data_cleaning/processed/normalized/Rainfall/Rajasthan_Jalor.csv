@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Jalor,1,1.2325395219811586,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jalor,2,1.2455964756345366,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jalor,3,0.0984899586087665,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jalor,4,1.1416590320554518,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jalor,5,3.855261870241295,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jalor,6,70.10994752412631,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jalor,7,305.7166232886984,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jalor,8,296.3960968965426,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jalor,9,128.93574231779132,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jalor,10,12.592001178391168,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jalor,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jalor,12,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

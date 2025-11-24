@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Narayanpur,1,Chhattisgarh,28.733185078694767,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Narayanpur,2,Chhattisgarh,31.617813019452804,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Narayanpur,3,Chhattisgarh,34.893250670140915,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Narayanpur,4,Chhattisgarh,37.89693457328121,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Narayanpur,5,Chhattisgarh,37.40197073842789,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Narayanpur,6,Chhattisgarh,33.5121523877982,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Narayanpur,7,Chhattisgarh,27.62955209128891,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Narayanpur,8,Chhattisgarh,28.61962052802611,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Narayanpur,9,Chhattisgarh,28.95866690627012,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Narayanpur,10,Chhattisgarh,30.41125237731555,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Narayanpur,11,Chhattisgarh,27.621248334007213,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Narayanpur,12,Chhattisgarh,28.100853587313,"{""type"":""MultiPoint"",""coordinates"":[]}"

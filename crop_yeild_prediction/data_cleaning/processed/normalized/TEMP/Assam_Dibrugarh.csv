@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Dibrugarh,1,Assam,23.30299944333475,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dibrugarh,2,Assam,23.27971282622221,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dibrugarh,3,Assam,27.67974720848751,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dibrugarh,4,Assam,28.67584400275057,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dibrugarh,5,Assam,30.634460853335064,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dibrugarh,6,Assam,31.308317233701175,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dibrugarh,7,Assam,32.35764104915028,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dibrugarh,8,Assam,32.59467238612924,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dibrugarh,9,Assam,33.26600576312255,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dibrugarh,10,Assam,29.58502406758571,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dibrugarh,11,Assam,28.708728183634044,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dibrugarh,12,Assam,24.864188414813835,"{""type"":""MultiPoint"",""coordinates"":[]}"

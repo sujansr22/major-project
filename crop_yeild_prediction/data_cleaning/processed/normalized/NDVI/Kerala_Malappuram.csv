@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6383313180583201,Malappuram,1,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6274444662545168,Malappuram,2,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5401772620721316,Malappuram,3,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5592372128209233,Malappuram,4,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4859030179384048,Malappuram,5,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Malappuram,6,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Malappuram,7,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Malappuram,8,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Malappuram,9,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4100516231255742,Malappuram,10,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.0300825459056738,Malappuram,11,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6966504312772787,Malappuram,12,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

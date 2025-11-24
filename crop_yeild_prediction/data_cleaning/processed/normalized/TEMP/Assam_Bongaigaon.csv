@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bongaigaon,1,Assam,23.41845478577485,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bongaigaon,2,Assam,25.88319616938503,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bongaigaon,3,Assam,29.685241159160093,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bongaigaon,4,Assam,32.971150680831975,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bongaigaon,5,Assam,32.139493241558206,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bongaigaon,6,Assam,30.91885879594995,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bongaigaon,7,Assam,32.56071624519928,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bongaigaon,8,Assam,32.137592897401376,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bongaigaon,9,Assam,33.179096214275056,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bongaigaon,10,Assam,30.515651653449076,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bongaigaon,11,Assam,28.816060651404086,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bongaigaon,12,Assam,25.08080702279417,"{""type"":""MultiPoint"",""coordinates"":[]}"

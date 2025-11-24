@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.715134242440374,Muktsar,1,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.7579260973166014,Muktsar,2,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.7598287295595264,Muktsar,3,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.275153381480197,Muktsar,4,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1480320003247649,Muktsar,5,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1549809475553712,Muktsar,6,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.3642821095438099,Muktsar,7,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Muktsar,8,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7553023028537725,Muktsar,9,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5839523530872391,Muktsar,10,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.1785633671260479,Muktsar,11,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2913773728342574,Muktsar,12,Punjab,"{""type"":""MultiPoint"",""coordinates"":[]}"

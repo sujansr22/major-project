@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4241239255591327,Kamrup,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4486378023862639,Kamrup,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3730364504375469,Kamrup,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4645423503242851,Kamrup,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5598038433990992,Kamrup,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Kamrup,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Kamrup,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Kamrup,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5654173061756597,Kamrup,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5961538677308712,Kamrup,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.58070395090397,Kamrup,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.460300912465654,Kamrup,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

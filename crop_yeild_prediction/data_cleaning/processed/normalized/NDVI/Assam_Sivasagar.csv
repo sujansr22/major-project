@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4693301923314498,Sivasagar,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4223689950605617,Sivasagar,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3776962799808227,Sivasagar,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4898088569479163,Sivasagar,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.5875826792545977,Sivasagar,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Sivasagar,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.4505139984859335,Sivasagar,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.3820519217203709,Sivasagar,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.7352858311583613,Sivasagar,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5419806788563504,Sivasagar,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6599995566091462,Sivasagar,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.527696948766416,Sivasagar,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

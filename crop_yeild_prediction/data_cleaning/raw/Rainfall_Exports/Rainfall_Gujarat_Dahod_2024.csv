@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Dahod,1,0.04812027514572305,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Dahod,2,1.5888854208043348,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Dahod,3,0.49414417518295456,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Dahod,4,0.42800660430783855,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Dahod,5,1.0252771105527323,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Dahod,6,94.9754714102554,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Dahod,7,312.59432547696565,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Dahod,8,330.93676259074243,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Dahod,9,298.5431602081242,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Dahod,10,41.56691253970136,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Dahod,11,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Dahod,12,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

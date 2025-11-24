@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Firozabad,1,Uttar_Pradesh,19.837327395949305,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Firozabad,2,Uttar_Pradesh,25.6489638874241,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Firozabad,3,Uttar_Pradesh,32.46052811468528,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Firozabad,4,Uttar_Pradesh,38.65934649713874,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Firozabad,5,Uttar_Pradesh,42.27891838050037,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Firozabad,6,Uttar_Pradesh,41.40141598796897,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Firozabad,7,Uttar_Pradesh,35.338497294974715,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Firozabad,8,Uttar_Pradesh,32.818208628737715,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Firozabad,9,Uttar_Pradesh,33.116882482764005,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Firozabad,10,Uttar_Pradesh,35.60059373840355,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Firozabad,11,Uttar_Pradesh,30.972988808812325,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Firozabad,12,Uttar_Pradesh,24.466375656725468,"{""type"":""MultiPoint"",""coordinates"":[]}"

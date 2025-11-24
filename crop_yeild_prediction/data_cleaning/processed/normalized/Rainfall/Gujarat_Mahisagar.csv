@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Mahisagar,1,0.012635001473753,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mahisagar,2,0.4569424523998461,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mahisagar,3,0.2011762737448998,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mahisagar,4,0.6066927493567299,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mahisagar,5,1.3116358151829124,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mahisagar,6,74.12253827944006,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mahisagar,7,329.60066827485235,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mahisagar,8,372.3569183148622,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mahisagar,9,296.6434433218101,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mahisagar,10,17.00260355681059,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mahisagar,11,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mahisagar,12,0.0,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

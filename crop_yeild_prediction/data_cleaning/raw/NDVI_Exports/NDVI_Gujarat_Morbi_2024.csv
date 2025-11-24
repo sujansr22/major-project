@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3995430363525517,Morbi,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.35975828333705756,Morbi,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2370680857549146,Morbi,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.23344520533020008,Morbi,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.20411133971546355,Morbi,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.14586105923925904,Morbi,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Morbi,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Morbi,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Morbi,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.524300103391641,Morbi,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4069399079863841,Morbi,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3289551570638203,Morbi,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

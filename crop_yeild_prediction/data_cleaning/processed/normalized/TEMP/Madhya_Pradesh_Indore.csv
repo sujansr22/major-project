@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Indore,1,Madhya_Pradesh,26.688956512769103,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Indore,2,Madhya_Pradesh,30.725458671657385,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Indore,3,Madhya_Pradesh,35.01598608880177,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Indore,4,Madhya_Pradesh,37.94389543023031,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Indore,5,Madhya_Pradesh,40.57450743453335,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Indore,6,Madhya_Pradesh,36.110946226734825,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Indore,7,Madhya_Pradesh,29.929956232776767,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Indore,8,Madhya_Pradesh,28.501049234442,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Indore,9,Madhya_Pradesh,29.6236357741788,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Indore,10,Madhya_Pradesh,32.70697328283646,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Indore,11,Madhya_Pradesh,29.720037135825727,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Indore,12,Madhya_Pradesh,27.56586598682561,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jalaun,1,Uttar_Pradesh,20.84101718686565,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jalaun,2,Uttar_Pradesh,26.962505074861895,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jalaun,3,Uttar_Pradesh,33.37410528646827,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jalaun,4,Uttar_Pradesh,39.820102604480674,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jalaun,5,Uttar_Pradesh,43.42211163465917,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jalaun,6,Uttar_Pradesh,42.008526998265346,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jalaun,7,Uttar_Pradesh,35.072628963005826,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jalaun,8,Uttar_Pradesh,32.45857067283443,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jalaun,9,Uttar_Pradesh,33.298849697968826,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jalaun,10,Uttar_Pradesh,34.76335027004417,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jalaun,11,Uttar_Pradesh,30.422783361834583,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jalaun,12,Uttar_Pradesh,24.94632087890458,"{""type"":""MultiPoint"",""coordinates"":[]}"

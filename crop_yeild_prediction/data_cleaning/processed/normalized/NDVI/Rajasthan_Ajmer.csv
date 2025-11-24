@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3756107475326334,Ajmer,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3545644363657252,Ajmer,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2543482757526391,Ajmer,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.1954307262530373,Ajmer,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.179589051343319,Ajmer,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1584609956196337,Ajmer,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.4251187376973998,Ajmer,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Ajmer,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.4715613413970457,Ajmer,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3436991124023976,Ajmer,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3182904444495089,Ajmer,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3621189625113066,Ajmer,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

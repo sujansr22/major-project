@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,East_Kameng,1,Arunachal_Pradesh,19.01481064052252,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,East_Kameng,2,Arunachal_Pradesh,19.330001493692542,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,East_Kameng,3,Arunachal_Pradesh,23.336376845049767,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,East_Kameng,4,Arunachal_Pradesh,25.752325407710167,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,East_Kameng,5,Arunachal_Pradesh,27.027589859185536,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,East_Kameng,6,Arunachal_Pradesh,28.14148934725636,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,East_Kameng,7,Arunachal_Pradesh,28.996913488043646,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,East_Kameng,8,Arunachal_Pradesh,28.769046616786387,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,East_Kameng,9,Arunachal_Pradesh,29.24592968781827,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,East_Kameng,10,Arunachal_Pradesh,25.89781513517918,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,East_Kameng,11,Arunachal_Pradesh,24.200582540092064,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,East_Kameng,12,Arunachal_Pradesh,20.690163355648192,"{""type"":""MultiPoint"",""coordinates"":[]}"

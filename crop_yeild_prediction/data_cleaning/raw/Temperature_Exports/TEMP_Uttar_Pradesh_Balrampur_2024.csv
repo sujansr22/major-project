@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Balrampur,1,Uttar_Pradesh,21.160621633641348,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Balrampur,2,Uttar_Pradesh,25.402307654296585,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Balrampur,3,Uttar_Pradesh,31.845935662400557,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Balrampur,4,Uttar_Pradesh,38.80935415328359,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Balrampur,5,Uttar_Pradesh,38.50779265701438,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Balrampur,6,Uttar_Pradesh,37.69497949300786,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Balrampur,7,Uttar_Pradesh,33.55295251272422,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Balrampur,8,Uttar_Pradesh,32.73302366951623,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Balrampur,9,Uttar_Pradesh,32.65945215858741,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Balrampur,10,Uttar_Pradesh,33.135352736736344,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Balrampur,11,Uttar_Pradesh,29.166202170941034,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Balrampur,12,Uttar_Pradesh,23.872153316532422,"{""type"":""MultiPoint"",""coordinates"":[]}"

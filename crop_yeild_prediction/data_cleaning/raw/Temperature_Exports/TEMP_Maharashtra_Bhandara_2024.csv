@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bhandara,1,Maharashtra,29.377918536331396,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bhandara,2,Maharashtra,32.36162704216971,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bhandara,3,Maharashtra,35.78581079406003,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bhandara,4,Maharashtra,37.77203188139917,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bhandara,5,Maharashtra,40.340333936584265,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bhandara,6,Maharashtra,38.01217616580309,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bhandara,7,Maharashtra,30.566227037211483,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bhandara,8,Maharashtra,30.53914148300567,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bhandara,9,Maharashtra,31.3267087289585,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bhandara,10,Maharashtra,32.53525423308623,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bhandara,11,Maharashtra,29.327161167166622,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bhandara,12,Maharashtra,29.812007586087184,"{""type"":""MultiPoint"",""coordinates"":[]}"

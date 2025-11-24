@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Chittaurgarh,1,2.0956289190073454,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Chittaurgarh,2,0.320731468609977,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Chittaurgarh,3,0.5309180074333025,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Chittaurgarh,4,1.3750758376977845,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Chittaurgarh,5,4.453132761210571,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Chittaurgarh,6,118.60063790249022,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Chittaurgarh,7,372.55536098941195,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Chittaurgarh,8,386.7320938255469,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Chittaurgarh,9,234.3001436234035,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Chittaurgarh,10,17.76910250275585,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Chittaurgarh,11,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Chittaurgarh,12,0.0,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

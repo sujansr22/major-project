@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Yadgir,1,Karnataka,31.68739743152633,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Yadgir,2,Karnataka,34.02189566996251,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Yadgir,3,Karnataka,37.63480850096604,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Yadgir,4,Karnataka,38.95395272190024,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Yadgir,5,Karnataka,38.36197636095014,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Yadgir,6,Karnataka,33.367492896920126,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Yadgir,7,Karnataka,30.626918968064587,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Yadgir,8,Karnataka,31.37615865439257,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Yadgir,9,Karnataka,30.716202977611125,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Yadgir,10,Karnataka,31.71741788839642,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Yadgir,11,Karnataka,30.500502329810228,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Yadgir,12,Karnataka,31.13908625980226,"{""type"":""MultiPoint"",""coordinates"":[]}"

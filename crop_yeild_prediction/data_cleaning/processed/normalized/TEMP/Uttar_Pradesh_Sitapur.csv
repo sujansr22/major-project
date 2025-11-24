@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Sitapur,1,Uttar_Pradesh,20.34663673688653,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Sitapur,2,Uttar_Pradesh,25.563712060166527,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Sitapur,3,Uttar_Pradesh,31.61721154215109,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Sitapur,4,Uttar_Pradesh,38.83397701546372,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Sitapur,5,Uttar_Pradesh,40.37408004297612,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Sitapur,6,Uttar_Pradesh,39.29876923372089,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Sitapur,7,Uttar_Pradesh,33.99344998273281,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Sitapur,8,Uttar_Pradesh,32.9584877786731,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Sitapur,9,Uttar_Pradesh,32.905160968496986,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Sitapur,10,Uttar_Pradesh,33.64406872337976,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Sitapur,11,Uttar_Pradesh,29.197614251179907,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Sitapur,12,Uttar_Pradesh,23.942607728022733,"{""type"":""MultiPoint"",""coordinates"":[]}"

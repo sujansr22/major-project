@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.41532346629125694,Bokaro,1,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2716722816170675,Bokaro,2,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3918325488564767,Bokaro,3,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.35429087279889343,Bokaro,4,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3645312777851208,Bokaro,5,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.44406952503364694,Bokaro,6,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Bokaro,7,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bokaro,8,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Bokaro,9,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.383380139253133,Bokaro,10,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5091664671056634,Bokaro,11,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.42647575088999296,Bokaro,12,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

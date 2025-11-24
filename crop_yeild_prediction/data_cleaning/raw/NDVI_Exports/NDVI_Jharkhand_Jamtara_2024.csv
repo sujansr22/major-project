@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.374685931127466,Jamtara,1,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3729719338125248,Jamtara,2,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3356925549370696,Jamtara,3,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.31510814223987577,Jamtara,4,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3107102550421993,Jamtara,5,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3923140891919577,Jamtara,6,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Jamtara,7,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Jamtara,8,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5916465376749425,Jamtara,9,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.43083043522940073,Jamtara,10,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.533886677933768,Jamtara,11,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4310273844354547,Jamtara,12,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bangalore,1,Karnataka,29.970090432064307,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bangalore,2,Karnataka,32.749048230434305,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bangalore,3,Karnataka,35.69590822820141,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bangalore,4,Karnataka,36.97532097800604,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bangalore,5,Karnataka,34.38703527966954,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bangalore,6,Karnataka,30.398637936809195,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bangalore,7,Karnataka,28.42369096795801,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bangalore,8,Karnataka,29.487088310818358,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bangalore,9,Karnataka,29.8905967399799,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bangalore,10,Karnataka,29.445263481076257,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bangalore,11,Karnataka,28.41936474265939,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bangalore,12,Karnataka,28.428996873953327,"{""type"":""MultiPoint"",""coordinates"":[]}"

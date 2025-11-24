@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.49927023925628417,Gandhinagar,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4620591134480995,Gandhinagar,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.36347987476024,Gandhinagar,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.34265749409439994,Gandhinagar,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3024384849490582,Gandhinagar,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2597561705081587,Gandhinagar,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Gandhinagar,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Gandhinagar,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5112948196973045,Gandhinagar,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5489325075164131,Gandhinagar,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.46654218573367473,Gandhinagar,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.43638166010488255,Gandhinagar,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

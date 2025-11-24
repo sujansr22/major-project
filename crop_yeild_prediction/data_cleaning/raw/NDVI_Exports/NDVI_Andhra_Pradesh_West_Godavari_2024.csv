@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4565105205451599,West_Godavari,1,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.551203688422859,West_Godavari,2,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5260930208690267,West_Godavari,3,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.428196209357937,West_Godavari,4,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3601502608611516,West_Godavari,5,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4756760723655012,West_Godavari,6,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,West_Godavari,7,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,West_Godavari,8,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,West_Godavari,9,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5573740050676126,West_Godavari,10,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5497784592279337,West_Godavari,11,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.45278872510837653,West_Godavari,12,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

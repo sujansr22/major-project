@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Satna,1,Madhya_Pradesh,22.7322205304184,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Satna,2,Madhya_Pradesh,27.322996159352773,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Satna,3,Madhya_Pradesh,33.32308478967344,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Satna,4,Madhya_Pradesh,39.11142725117227,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Satna,5,Madhya_Pradesh,42.21690566552281,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Satna,6,Madhya_Pradesh,40.17725533865117,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Satna,7,Madhya_Pradesh,33.098428894999614,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Satna,8,Madhya_Pradesh,30.933402268027198,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Satna,9,Madhya_Pradesh,32.06250104159564,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Satna,10,Madhya_Pradesh,33.76338658727815,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Satna,11,Madhya_Pradesh,29.927483732169794,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Satna,12,Madhya_Pradesh,26.235742259997448,"{""type"":""MultiPoint"",""coordinates"":[]}"

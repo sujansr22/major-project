@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.43977162211968335,Maldah,1,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4721644652806758,Maldah,2,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4444896275983604,Maldah,3,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.47047991008002094,Maldah,4,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4384854847971048,Maldah,5,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.48998040314227886,Maldah,6,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Maldah,7,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Maldah,8,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5794313864831026,Maldah,9,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.46299211143389374,Maldah,10,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.396371337313108,Maldah,11,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3762214734311719,Maldah,12,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

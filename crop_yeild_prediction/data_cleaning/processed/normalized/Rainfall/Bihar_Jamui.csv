@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Jamui,1,5.816461836165383,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jamui,2,12.752593247777876,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jamui,3,17.91823042912852,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jamui,4,6.660914056956635,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jamui,5,58.08256606815809,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jamui,6,124.61323683192109,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jamui,7,244.28441040094893,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jamui,8,228.70957923772863,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jamui,9,297.7274663900377,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jamui,10,55.88582714094467,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jamui,11,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jamui,12,0.2294816100356488,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

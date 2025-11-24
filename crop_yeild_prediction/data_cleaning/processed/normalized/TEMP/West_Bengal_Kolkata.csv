@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kolkata,1,West_Bengal,25.68299874529486,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kolkata,2,West_Bengal,29.831806775407777,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kolkata,3,West_Bengal,33.344479297365126,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kolkata,4,West_Bengal,38.04360100376413,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kolkata,5,West_Bengal,35.64322459222084,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kolkata,6,West_Bengal,35.51511919698872,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kolkata,7,West_Bengal,33.09259723964869,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kolkata,8,West_Bengal,32.43168130489335,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kolkata,9,West_Bengal,33.52126725219574,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kolkata,10,West_Bengal,33.59818067754078,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kolkata,11,West_Bengal,31.21518193224593,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kolkata,12,West_Bengal,27.993036386449187,"{""type"":""MultiPoint"",""coordinates"":[]}"

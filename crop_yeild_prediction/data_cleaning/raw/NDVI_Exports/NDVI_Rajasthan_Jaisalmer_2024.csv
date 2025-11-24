@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.13808492422961152,Jaisalmer,1,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.14332135814218555,Jaisalmer,2,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.11566743816812626,Jaisalmer,3,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.08886410920521254,Jaisalmer,4,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.07907693609449946,Jaisalmer,5,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.06624605806740842,Jaisalmer,6,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.0600430571367158,Jaisalmer,7,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.12605934731660964,Jaisalmer,8,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.2325594534300942,Jaisalmer,9,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.21251439336160435,Jaisalmer,10,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.17156489106467204,Jaisalmer,11,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.1716993187560022,Jaisalmer,12,Rajasthan,"{""type"":""MultiPoint"",""coordinates"":[]}"

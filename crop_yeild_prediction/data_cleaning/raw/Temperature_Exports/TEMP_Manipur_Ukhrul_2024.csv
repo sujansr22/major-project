@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ukhrul,1,Manipur,18.794283389278796,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ukhrul,2,Manipur,20.461720577764215,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ukhrul,3,Manipur,24.656115858000177,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ukhrul,4,Manipur,28.3345933780897,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ukhrul,5,Manipur,27.349623639507683,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ukhrul,6,Manipur,27.184102583663893,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ukhrul,7,Manipur,26.758733852100487,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ukhrul,8,Manipur,26.27565608788525,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ukhrul,9,Manipur,27.39937697080662,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ukhrul,10,Manipur,25.57897212897975,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ukhrul,11,Manipur,23.09229096734817,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ukhrul,12,Manipur,20.614048672566373,"{""type"":""MultiPoint"",""coordinates"":[]}"

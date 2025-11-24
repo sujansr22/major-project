@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.3834251160389245,Gopalganj,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5865231543852472,Gopalganj,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5050726117167311,Gopalganj,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2706808089937251,Gopalganj,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.228043600230143,Gopalganj,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2409472617432985,Gopalganj,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Gopalganj,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Gopalganj,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.1305805399030387,Gopalganj,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5343657869315513,Gopalganj,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2523987118574635,Gopalganj,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3148432445676805,Gopalganj,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

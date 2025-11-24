@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jalor,1,Rajasthan,26.13744216910152,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jalor,2,Rajasthan,30.282919065822806,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jalor,3,Rajasthan,35.05529136198047,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jalor,4,Rajasthan,39.56212267817205,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jalor,5,Rajasthan,43.97281167880124,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jalor,6,Rajasthan,40.79380105642181,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jalor,7,Rajasthan,36.20763182801156,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jalor,8,Rajasthan,33.39344732960042,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jalor,9,Rajasthan,35.01568030286207,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jalor,10,Rajasthan,37.811063877036354,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jalor,11,Rajasthan,33.52889932268453,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jalor,12,Rajasthan,27.356359944799586,"{""type"":""MultiPoint"",""coordinates"":[]}"

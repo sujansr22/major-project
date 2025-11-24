@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jaisalmer,1,Rajasthan,22.117134372637167,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jaisalmer,2,Rajasthan,28.478263648799167,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jaisalmer,3,Rajasthan,33.964177493550054,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jaisalmer,4,Rajasthan,38.86249819632105,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jaisalmer,5,Rajasthan,44.93751118280934,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jaisalmer,6,Rajasthan,42.68252855584476,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jaisalmer,7,Rajasthan,41.31184035854248,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jaisalmer,8,Rajasthan,35.83027020553281,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jaisalmer,9,Rajasthan,38.43587430810874,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jaisalmer,10,Rajasthan,39.037581021257424,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jaisalmer,11,Rajasthan,33.854061307768234,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jaisalmer,12,Rajasthan,24.786539937780265,"{""type"":""MultiPoint"",""coordinates"":[]}"

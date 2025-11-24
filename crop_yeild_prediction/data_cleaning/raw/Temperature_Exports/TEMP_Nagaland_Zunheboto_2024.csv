@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Zunheboto,1,Nagaland,18.919006996002295,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Zunheboto,2,Nagaland,19.32401127926899,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Zunheboto,3,Nagaland,23.776227869788702,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Zunheboto,4,Nagaland,26.625920902341516,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Zunheboto,5,Nagaland,26.47458595088521,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Zunheboto,6,Nagaland,27.19990362649914,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Zunheboto,7,Nagaland,27.590105653912048,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Zunheboto,8,Nagaland,27.025053540833806,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Zunheboto,9,Nagaland,27.945395488292398,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Zunheboto,10,Nagaland,25.18663263849229,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Zunheboto,11,Nagaland,23.374643061107943,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Zunheboto,12,Nagaland,20.752334380354082,"{""type"":""MultiPoint"",""coordinates"":[]}"

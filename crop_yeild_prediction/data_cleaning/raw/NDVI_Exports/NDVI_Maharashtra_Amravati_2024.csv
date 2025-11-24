@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.508936674792296,Amravati,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.40007425230122595,Amravati,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.287515857450529,Amravati,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.25756201214985464,Amravati,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.24480409664008035,Amravati,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.25754624639501167,Amravati,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Amravati,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Amravati,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Amravati,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6013360053017969,Amravati,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5776283343761537,Amravati,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5390293431546908,Amravati,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

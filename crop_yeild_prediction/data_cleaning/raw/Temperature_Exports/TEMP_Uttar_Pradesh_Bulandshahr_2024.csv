@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bulandshahr,1,Uttar_Pradesh,18.387048202036357,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bulandshahr,2,Uttar_Pradesh,24.235171798578854,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bulandshahr,3,Uttar_Pradesh,30.802302439324507,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bulandshahr,4,Uttar_Pradesh,36.93332154172691,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bulandshahr,5,Uttar_Pradesh,40.70682580208558,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bulandshahr,6,Uttar_Pradesh,39.89247900581377,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bulandshahr,7,Uttar_Pradesh,34.465403426743364,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bulandshahr,8,Uttar_Pradesh,32.743846319480745,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bulandshahr,9,Uttar_Pradesh,32.67611123073608,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bulandshahr,10,Uttar_Pradesh,34.045988803100684,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bulandshahr,11,Uttar_Pradesh,29.22933341536189,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bulandshahr,12,Uttar_Pradesh,23.027587744932173,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Shamli,1,Uttar_Pradesh,17.199822504746955,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Shamli,2,Uttar_Pradesh,23.41197061008833,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Shamli,3,Uttar_Pradesh,29.30102782134896,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Shamli,4,Uttar_Pradesh,35.20142408982085,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Shamli,5,Uttar_Pradesh,40.01436473210599,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Shamli,6,Uttar_Pradesh,39.881235036737365,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Shamli,7,Uttar_Pradesh,34.514851812102684,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Shamli,8,Uttar_Pradesh,32.87183604391974,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Shamli,9,Uttar_Pradesh,32.51472385040864,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Shamli,10,Uttar_Pradesh,32.7240939486502,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Shamli,11,Uttar_Pradesh,27.603884256583825,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Shamli,12,Uttar_Pradesh,21.78590357467184,"{""type"":""MultiPoint"",""coordinates"":[]}"

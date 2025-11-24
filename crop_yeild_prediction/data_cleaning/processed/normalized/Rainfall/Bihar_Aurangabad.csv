@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Aurangabad,1,6.340984045211154,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Aurangabad,2,19.352301395648286,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Aurangabad,3,20.93284950540287,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Aurangabad,4,5.537476912547708,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Aurangabad,5,22.032794421402077,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Aurangabad,6,99.79468794648392,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Aurangabad,7,213.35626584771808,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Aurangabad,8,413.9292193140933,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Aurangabad,9,211.0389653025641,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Aurangabad,10,39.24394340170554,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Aurangabad,11,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Aurangabad,12,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

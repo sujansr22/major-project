@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Anantapur,1,0.4202287916854215,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Anantapur,2,0.0321234326460194,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Anantapur,3,0.0,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Anantapur,4,16.682231561958556,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Anantapur,5,97.70834325770213,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Anantapur,6,66.03429990459105,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Anantapur,7,30.94427143021776,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Anantapur,8,96.30083120177066,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Anantapur,9,68.16813429864477,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Anantapur,10,226.38066143330028,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Anantapur,11,20.57125477858819,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Anantapur,12,21.13067765092756,Andhra_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

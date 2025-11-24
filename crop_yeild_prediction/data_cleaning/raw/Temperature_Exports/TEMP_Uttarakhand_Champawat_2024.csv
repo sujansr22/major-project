@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Champawat,1,Uttarakhand,15.63437429136027,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Champawat,2,Uttarakhand,19.21688749230619,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Champawat,3,Uttarakhand,24.947105510382578,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Champawat,4,Uttarakhand,30.914325051022054,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Champawat,5,Uttarakhand,32.82487284978457,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Champawat,6,Uttarakhand,32.695513298130805,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Champawat,7,Uttarakhand,28.447701577634525,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Champawat,8,Uttarakhand,27.975169263662565,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Champawat,9,Uttarakhand,27.748825682723766,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Champawat,10,Uttarakhand,27.165463733843005,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Champawat,11,Uttarakhand,22.011733454274513,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Champawat,12,Uttarakhand,17.89424017622857,"{""type"":""MultiPoint"",""coordinates"":[]}"

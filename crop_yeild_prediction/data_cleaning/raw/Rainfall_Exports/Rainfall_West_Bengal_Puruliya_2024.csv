@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Puruliya,1,9.886480048766565,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Puruliya,2,30.921905492673492,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Puruliya,3,39.922014756875534,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Puruliya,4,10.762770144564035,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Puruliya,5,80.94435378013185,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Puruliya,6,133.37126213555422,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Puruliya,7,237.9069285499309,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Puruliya,8,433.67179059961353,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Puruliya,9,317.60639010439485,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Puruliya,10,139.11898391486756,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Puruliya,11,1.2632796348636288,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Puruliya,12,1.541125555521645,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

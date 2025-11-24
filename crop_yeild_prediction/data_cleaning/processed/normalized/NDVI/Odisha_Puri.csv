@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2071599448099431,Puri,1,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.2798545429565147,Puri,2,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3255888441360114,Puri,3,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2913557058237058,Puri,4,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.249649754265653,Puri,5,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2944068673756093,Puri,6,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Puri,7,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Puri,8,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.2291976670106881,Puri,9,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5255268876216015,Puri,10,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4029903278417427,Puri,11,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.2611104747092843,Puri,12,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

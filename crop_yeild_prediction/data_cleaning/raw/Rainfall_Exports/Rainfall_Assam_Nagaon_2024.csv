@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Nagaon,1,7.046978885469136,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nagaon,2,21.702998593648555,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nagaon,3,112.07786773238189,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nagaon,4,78.01827764643782,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nagaon,5,372.6425797409033,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nagaon,6,357.5076627215374,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nagaon,7,347.90370958007315,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nagaon,8,246.11783069107975,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nagaon,9,120.05184171371735,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nagaon,10,154.75876934414387,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nagaon,11,10.178046295235406,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nagaon,12,0.3183361940809133,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

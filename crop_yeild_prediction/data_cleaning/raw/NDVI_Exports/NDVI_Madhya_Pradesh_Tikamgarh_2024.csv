@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5840227794593654,Tikamgarh,1,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.5877967585605762,Tikamgarh,2,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.46079211406247267,Tikamgarh,3,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.20943477994194887,Tikamgarh,4,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.20945915299496204,Tikamgarh,5,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.17818627984485075,Tikamgarh,6,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.33238918123739863,Tikamgarh,7,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Tikamgarh,8,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Tikamgarh,9,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5141616472902787,Tikamgarh,10,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3284100100380946,Tikamgarh,11,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.34040469737001,Tikamgarh,12,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

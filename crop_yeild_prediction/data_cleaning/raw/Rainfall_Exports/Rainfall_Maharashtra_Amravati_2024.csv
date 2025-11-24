@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Amravati,1,10.092146135144874,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Amravati,2,10.40130838416231,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Amravati,3,5.641647785959206,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Amravati,4,19.5911068842217,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Amravati,5,10.90174011491744,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Amravati,6,181.36142499385235,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Amravati,7,315.44795897759013,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Amravati,8,253.64557593153975,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Amravati,9,197.9246241479082,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Amravati,10,54.430937003400686,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Amravati,11,6.2062550649377615,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Amravati,12,5.673338186922685,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

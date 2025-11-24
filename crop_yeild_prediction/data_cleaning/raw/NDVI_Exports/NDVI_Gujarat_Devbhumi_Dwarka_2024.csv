@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.2866250547685478,Devbhumi_Dwarka,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.22679492862706888,Devbhumi_Dwarka,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.1665471453218585,Devbhumi_Dwarka,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.15432929681983157,Devbhumi_Dwarka,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.13433655248878873,Devbhumi_Dwarka,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.08464311291128795,Devbhumi_Dwarka,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Devbhumi_Dwarka,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Devbhumi_Dwarka,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.3248692621180002,Devbhumi_Dwarka,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4903075320030437,Devbhumi_Dwarka,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.28705632873423753,Devbhumi_Dwarka,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.26209097767623224,Devbhumi_Dwarka,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

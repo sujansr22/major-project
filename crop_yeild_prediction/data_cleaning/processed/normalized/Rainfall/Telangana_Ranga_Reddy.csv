@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Ranga_Reddy,1,0.3087041357316297,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ranga_Reddy,2,1.2691874313686238,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ranga_Reddy,3,2.322843960611276,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ranga_Reddy,4,17.73184440425409,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ranga_Reddy,5,50.92169307805338,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ranga_Reddy,6,179.49925134580215,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ranga_Reddy,7,188.6432548615138,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ranga_Reddy,8,292.3620400698925,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ranga_Reddy,9,211.9276631354152,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ranga_Reddy,10,63.97463914063871,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ranga_Reddy,11,6.434856870552149,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ranga_Reddy,12,5.641970728198834,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"

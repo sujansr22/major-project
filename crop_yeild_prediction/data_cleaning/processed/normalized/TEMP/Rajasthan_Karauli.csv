@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Karauli,1,Rajasthan,21.31064323571637,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Karauli,2,Rajasthan,26.769430381796404,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Karauli,3,Rajasthan,33.14022840858798,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Karauli,4,Rajasthan,38.28711153808791,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Karauli,5,Rajasthan,42.62990144752324,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Karauli,6,Rajasthan,40.72652173443723,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Karauli,7,Rajasthan,34.8441402834598,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Karauli,8,Rajasthan,31.75233535907428,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Karauli,9,Rajasthan,32.579190639133856,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Karauli,10,Rajasthan,35.33577141870231,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Karauli,11,Rajasthan,31.29150160296197,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Karauli,12,Rajasthan,24.58546647812523,"{""type"":""MultiPoint"",""coordinates"":[]}"

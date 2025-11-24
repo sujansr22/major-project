@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Nalanda,1,Bihar,21.727423139256434,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nalanda,2,Bihar,26.15947606492346,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nalanda,3,Bihar,31.566761810309384,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nalanda,4,Bihar,38.94652524128587,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nalanda,5,Bihar,39.522969932996304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nalanda,6,Bihar,39.43630778162115,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nalanda,7,Bihar,34.42170726397523,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nalanda,8,Bihar,33.06945163397113,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nalanda,9,Bihar,33.14726058876177,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nalanda,10,Bihar,33.19815921240415,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nalanda,11,Bihar,30.12218620739701,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nalanda,12,Bihar,25.779124839747464,"{""type"":""MultiPoint"",""coordinates"":[]}"

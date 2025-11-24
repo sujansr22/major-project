@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kolhapur,1,0.6150250318188666,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kolhapur,2,0.0,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kolhapur,3,1.1528805815229106,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kolhapur,4,30.38153588408573,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kolhapur,5,101.58484771655117,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kolhapur,6,282.18521256964215,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kolhapur,7,502.9025088902941,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kolhapur,8,402.6752338371554,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kolhapur,9,178.08119060397863,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kolhapur,10,216.4152296160985,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kolhapur,11,17.074422559083,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kolhapur,12,8.033326839575855,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

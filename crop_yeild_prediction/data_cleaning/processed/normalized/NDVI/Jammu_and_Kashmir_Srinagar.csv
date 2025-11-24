@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.1467130088314551,Srinagar,1,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.1756206761345771,Srinagar,2,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2281269353582742,Srinagar,3,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2915412713280926,Srinagar,4,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.4402480418335546,Srinagar,5,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4724989250305947,Srinagar,6,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.5140256376578294,Srinagar,7,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5232621243258581,Srinagar,8,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5315680568318976,Srinagar,9,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.406601041735056,Srinagar,10,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.203996414045104,Srinagar,11,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.1179753537277352,Srinagar,12,Jammu_and_Kashmir,"{""type"":""MultiPoint"",""coordinates"":[]}"

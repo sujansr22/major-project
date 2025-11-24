@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.48395482697671605,Karimganj,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4473266449196494,Karimganj,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5334561196749206,Karimganj,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.5351681390018691,Karimganj,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6063028970579643,Karimganj,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Karimganj,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Karimganj,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Karimganj,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5607611938587899,Karimganj,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6261390025084306,Karimganj,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6700652935027585,Karimganj,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5265228497165834,Karimganj,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

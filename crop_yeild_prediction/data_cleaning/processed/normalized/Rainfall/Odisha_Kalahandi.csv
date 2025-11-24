@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kalahandi,1,10.937951464117454,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kalahandi,2,17.5236553783401,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kalahandi,3,20.826100059455268,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kalahandi,4,29.88371697698585,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kalahandi,5,56.61766486082439,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kalahandi,6,216.7360241850507,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kalahandi,7,308.41634696065506,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kalahandi,8,380.97844296894095,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kalahandi,9,227.84801522378223,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kalahandi,10,36.14153430889362,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kalahandi,11,8.334372466409036,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kalahandi,12,7.528445207247683,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

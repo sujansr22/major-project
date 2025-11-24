@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Kodarma,1,6.849853138685147,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kodarma,2,24.066837656710057,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kodarma,3,24.251435530589877,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kodarma,4,7.482803760542794,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kodarma,5,48.73076005037729,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kodarma,6,130.0547973196202,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kodarma,7,293.5901251815158,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kodarma,8,381.1974421632415,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kodarma,9,312.89055953032204,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kodarma,10,58.773011842271025,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kodarma,11,0.005722235515838743,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kodarma,12,0.0,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

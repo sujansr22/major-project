@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Bidar,1,0.0775654425145506,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bidar,2,1.292238648294115,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bidar,3,1.7240748998664723,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bidar,4,38.72348614540334,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bidar,5,33.07623726909421,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bidar,6,230.46589368066117,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bidar,7,174.9628019236405,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bidar,8,264.13358884778387,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bidar,9,229.41825351360765,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bidar,10,75.5056939147808,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bidar,11,8.440411122934457,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bidar,12,3.3884821153554228,Karnataka,"{""type"":""MultiPoint"",""coordinates"":[]}"

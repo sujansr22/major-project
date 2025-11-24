@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Patiala,1,Punjab,16.554783214969035,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Patiala,2,Punjab,23.31627914518273,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Patiala,3,Punjab,29.20202678600386,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Patiala,4,Punjab,35.106651100950174,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Patiala,5,Punjab,40.92995103285017,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Patiala,6,Punjab,41.11925122417877,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Patiala,7,Punjab,35.577869118267046,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Patiala,8,Punjab,33.51199695171388,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Patiala,9,Punjab,33.42084022440575,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Patiala,10,Punjab,33.677843175406174,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Patiala,11,Punjab,28.765051723578853,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Patiala,12,Punjab,22.15537179362455,"{""type"":""MultiPoint"",""coordinates"":[]}"

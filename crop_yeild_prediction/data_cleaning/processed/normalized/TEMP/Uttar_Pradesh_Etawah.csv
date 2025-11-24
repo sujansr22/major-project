@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Etawah,1,Uttar_Pradesh,20.434462280542512,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Etawah,2,Uttar_Pradesh,26.251635071704577,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Etawah,3,Uttar_Pradesh,32.81216514094551,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Etawah,4,Uttar_Pradesh,39.36741526412696,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Etawah,5,Uttar_Pradesh,42.75231451466506,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Etawah,6,Uttar_Pradesh,41.75064184020123,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Etawah,7,Uttar_Pradesh,35.29914939965249,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Etawah,8,Uttar_Pradesh,32.717102772230994,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Etawah,9,Uttar_Pradesh,33.13161225071964,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Etawah,10,Uttar_Pradesh,35.32967506029407,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Etawah,11,Uttar_Pradesh,31.056328933378275,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Etawah,12,Uttar_Pradesh,24.990044345323,"{""type"":""MultiPoint"",""coordinates"":[]}"

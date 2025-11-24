@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Balaghat,1,Madhya_Pradesh,27.3866406019937,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Balaghat,2,Madhya_Pradesh,30.675795567752463,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Balaghat,3,Madhya_Pradesh,33.95421013389472,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Balaghat,4,Madhya_Pradesh,36.361027674918375,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Balaghat,5,Madhya_Pradesh,39.21867759377954,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Balaghat,6,Madhya_Pradesh,36.60660576555578,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Balaghat,7,Madhya_Pradesh,29.76115674517397,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Balaghat,8,Madhya_Pradesh,29.259058413689,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Balaghat,9,Madhya_Pradesh,30.228525779590637,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Balaghat,10,Madhya_Pradesh,31.243408331923597,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Balaghat,11,Madhya_Pradesh,27.91548467134076,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Balaghat,12,Madhya_Pradesh,28.034978665814577,"{""type"":""MultiPoint"",""coordinates"":[]}"

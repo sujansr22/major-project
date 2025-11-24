@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,,Bulandshahr,1,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.638463736804616,Bulandshahr,2,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5861454126218841,Bulandshahr,3,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2955678744072866,Bulandshahr,4,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3105917640780579,Bulandshahr,5,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3975754840762645,Bulandshahr,6,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.5672591263853074,Bulandshahr,7,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5892129563264532,Bulandshahr,8,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5940480219971116,Bulandshahr,9,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4400814224940398,Bulandshahr,10,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.3031385862160727,Bulandshahr,11,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4304257764111552,Bulandshahr,12,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

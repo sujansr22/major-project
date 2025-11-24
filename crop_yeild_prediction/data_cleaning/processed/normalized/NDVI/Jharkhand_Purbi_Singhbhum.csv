@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.433539884359155,Purbi_Singhbhum,1,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3386807491568476,Purbi_Singhbhum,2,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4454846270325942,Purbi_Singhbhum,3,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4159059212405703,Purbi_Singhbhum,4,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3704510667016838,Purbi_Singhbhum,5,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.493085286633519,Purbi_Singhbhum,6,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Purbi_Singhbhum,7,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Purbi_Singhbhum,8,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5039212273361995,Purbi_Singhbhum,9,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5227012435351821,Purbi_Singhbhum,10,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5303723266487914,Purbi_Singhbhum,11,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4658652546059106,Purbi_Singhbhum,12,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

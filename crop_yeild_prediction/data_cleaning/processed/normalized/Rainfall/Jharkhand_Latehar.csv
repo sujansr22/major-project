@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Latehar,1,11.662579279385064,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Latehar,2,33.61701336081081,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Latehar,3,44.53360625354357,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Latehar,4,8.642849700100687,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Latehar,5,19.87908183950169,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Latehar,6,105.19607184109404,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Latehar,7,270.7817342706347,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Latehar,8,462.6397566837224,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Latehar,9,283.15285068804207,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Latehar,10,45.836262379386646,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Latehar,11,3.177255254028573e-05,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Latehar,12,0.4917999358081338,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

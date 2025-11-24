@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.6815278631510732,Thrissur,1,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.63163959782097,Thrissur,2,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5565758372864456,Thrissur,3,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4893931104784674,Thrissur,4,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.6134946893324428,Thrissur,5,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Thrissur,6,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Thrissur,7,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Thrissur,8,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6150600194196367,Thrissur,9,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6409610471433034,Thrissur,10,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.1615675808767869,Thrissur,11,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.6696480882867181,Thrissur,12,Kerala,"{""type"":""MultiPoint"",""coordinates"":[]}"

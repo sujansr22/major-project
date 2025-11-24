@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Ahmadabad,1,Gujarat,29.594895883777205,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Ahmadabad,2,Gujarat,32.80723486682808,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Ahmadabad,3,Gujarat,36.21708325572732,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Ahmadabad,4,Gujarat,40.20785472154964,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Ahmadabad,5,Gujarat,42.78431663252,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Ahmadabad,6,Gujarat,39.43802644812813,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Ahmadabad,7,Gujarat,33.518344570683546,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Ahmadabad,8,Gujarat,32.238997951201306,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Ahmadabad,9,Gujarat,32.9761385732911,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Ahmadabad,10,Gujarat,35.72408865710559,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Ahmadabad,11,Gujarat,33.749025144347186,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Ahmadabad,12,Gujarat,29.38086273048983,"{""type"":""MultiPoint"",""coordinates"":[]}"

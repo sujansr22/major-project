@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Lakhisarai,1,Bihar,22.276530914946814,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Lakhisarai,2,Bihar,26.89538500656864,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Lakhisarai,3,Bihar,32.23130906471162,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Lakhisarai,4,Bihar,39.639818621011145,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Lakhisarai,5,Bihar,38.88204856549562,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Lakhisarai,6,Bihar,38.641971437047104,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Lakhisarai,7,Bihar,34.15037928550241,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Lakhisarai,8,Bihar,32.9764885366784,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Lakhisarai,9,Bihar,33.15287536551257,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Lakhisarai,10,Bihar,33.17823452133745,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Lakhisarai,11,Bihar,30.54512014239099,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Lakhisarai,12,Bihar,26.30734839174472,"{""type"":""MultiPoint"",""coordinates"":[]}"

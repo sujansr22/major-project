@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4942813696485828,Hingoli,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3959150277912515,Hingoli,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.2816835674554441,Hingoli,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.2579576056136667,Hingoli,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2342634001446074,Hingoli,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.123490458646869,Hingoli,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Hingoli,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Hingoli,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6359171367596623,Hingoli,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5429841307702025,Hingoli,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4859418101743252,Hingoli,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.502054895734255,Hingoli,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

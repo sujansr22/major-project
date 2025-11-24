@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Lohardaga,1,Jharkhand,22.73234956800979,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Lohardaga,2,Jharkhand,25.89623059866962,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Lohardaga,3,Jharkhand,31.004155516476793,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Lohardaga,4,Jharkhand,37.25706858322502,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Lohardaga,5,Jharkhand,38.42210413640187,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Lohardaga,6,Jharkhand,35.97559446440861,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Lohardaga,7,Jharkhand,30.31276473736525,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Lohardaga,8,Jharkhand,29.423965899533624,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Lohardaga,9,Jharkhand,30.04977827050999,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Lohardaga,10,Jharkhand,30.431340316537966,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Lohardaga,11,Jharkhand,26.521496291765423,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Lohardaga,12,Jharkhand,24.955631164462122,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Mumbai_Suburban,1,0.0,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Mumbai_Suburban,2,0.4327822730243476,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Mumbai_Suburban,3,0.0,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Mumbai_Suburban,4,0.2102388844110572,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Mumbai_Suburban,5,0.0,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Mumbai_Suburban,6,517.5005195531332,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Mumbai_Suburban,7,1571.573289093698,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Mumbai_Suburban,8,898.5082404205643,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Mumbai_Suburban,9,631.8816325487713,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Mumbai_Suburban,10,127.38859801240488,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Mumbai_Suburban,11,0.0,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Mumbai_Suburban,12,2.7695391482662566,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

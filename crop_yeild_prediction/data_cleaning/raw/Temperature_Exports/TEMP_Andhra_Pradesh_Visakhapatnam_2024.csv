@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Visakhapatnam,1,Andhra_Pradesh,26.940408950496288,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Visakhapatnam,2,Andhra_Pradesh,29.03275680930804,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Visakhapatnam,3,Andhra_Pradesh,31.626846784689462,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Visakhapatnam,4,Andhra_Pradesh,34.91509102598279,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Visakhapatnam,5,Andhra_Pradesh,34.12824392768101,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Visakhapatnam,6,Andhra_Pradesh,32.042623053643396,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Visakhapatnam,7,Andhra_Pradesh,28.5744118461836,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Visakhapatnam,8,Andhra_Pradesh,29.52046163737008,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Visakhapatnam,9,Andhra_Pradesh,29.488405751650408,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Visakhapatnam,10,Andhra_Pradesh,30.08557644562226,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Visakhapatnam,11,Andhra_Pradesh,27.40215608486352,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Visakhapatnam,12,Andhra_Pradesh,26.857221185559176,"{""type"":""MultiPoint"",""coordinates"":[]}"

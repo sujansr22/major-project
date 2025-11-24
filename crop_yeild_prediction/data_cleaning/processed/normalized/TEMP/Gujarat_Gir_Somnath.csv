@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Gir_Somnath,1,Gujarat,29.201788478073933,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Gir_Somnath,2,Gujarat,30.05841444539983,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Gir_Somnath,3,Gujarat,32.0812622527945,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Gir_Somnath,4,Gujarat,33.64400343938091,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Gir_Somnath,5,Gujarat,34.10494582975063,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Gir_Somnath,6,Gujarat,33.11986242476355,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Gir_Somnath,7,Gujarat,30.634080825451413,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Gir_Somnath,8,Gujarat,30.098060189165928,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Gir_Somnath,9,Gujarat,30.606772141014613,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Gir_Somnath,10,Gujarat,33.22809974204644,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Gir_Somnath,11,Gujarat,31.915769561478932,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Gir_Somnath,12,Gujarat,28.45481685296645,"{""type"":""MultiPoint"",""coordinates"":[]}"

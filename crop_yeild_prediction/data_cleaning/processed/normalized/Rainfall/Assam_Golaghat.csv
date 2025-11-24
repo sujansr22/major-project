@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Golaghat,1,12.89162221366247,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Golaghat,2,34.88461404868618,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Golaghat,3,115.38204898031616,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Golaghat,4,130.10356429378064,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Golaghat,5,390.1157876784754,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Golaghat,6,399.3700713721607,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Golaghat,7,424.9503933230188,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Golaghat,8,368.8553832123289,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Golaghat,9,196.52942630496725,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Golaghat,10,197.09502138673056,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Golaghat,11,14.269504850780724,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Golaghat,12,4.446689376295588,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

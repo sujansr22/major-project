@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Monocot Yield — Combined NDVI & Yield</title>
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-left">
+        <span class="brand">🌾 Monocot Yield Dashboard</span>
+      </div>
+      <div class="nav-right">
+        <a href="http://127.0.0.1:5000/frontend/index.html">Home</a>
+        <a href="http://127.0.0.1:3002/index.html" target="_blank" id="cropLink">Crop Prediction</a>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Monocot Yield — NDVI Dashboard</h1>
+    <p class="subtitle">Combined NDVI (bars) by TEMP_mean (x) + Predicted Yield (line)</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="row">
+        <label for="districtSelect">District</label>
+        <select id="districtSelect"><option>Loading...</option></select>
+      </div>
+
+      <div class="row">
+        <label for="startDate">Start</label>
+        <input id="startDate" type="date" />
+        <label for="endDate">End</label>
+        <input id="endDate" type="date" />
+      </div>
+
+      <div class="row">
+        <button id="fetchBtn">Fetch NDVI</button>
+        <a id="downloadCsv" style="display:none;">Download CSV</a>
+      </div>
+
+      <hr />
+
+      <div class="row predict-row">
+        <label for="cropSelect">Crop</label>
+        <select id="cropSelect"><option>Loading...</option></select>
+
+        <label for="seasonSelect">Season</label>
+        <select id="seasonSelect"></select>
+
+        <label for="areaInput">Area (ha)</label>
+        <input id="areaInput" type="number" step="0.01" placeholder="hectares" />
+
+        <button id="predictBtn">Predict Yield</button>
+        <a id="downloadReport" style="display:none;">Download Report</a>
+      </div>
+
+      <div class="row" style="margin-top:8px;">
+        <label></label>
+        <pre id="reportBox">Prediction report will appear here.</pre>
+      </div>
+    </section>
+
+    <section class="chart-card">
+      <h3>NDVI (bars) by TEMP_mean (x) — Predicted Yield (line)</h3>
+      <canvas id="combinedChart"></canvas>
+    </section>
+
+    <section class="logs">
+      <pre id="log">Status: UI initialized...</pre>
+    </section>
+  </main>
+
+  <footer>© 2025 — Monocot Yield Dashboard</footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

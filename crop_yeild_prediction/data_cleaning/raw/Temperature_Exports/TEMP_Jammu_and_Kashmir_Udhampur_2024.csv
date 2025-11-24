@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Udhampur,1,Jammu_and_Kashmir,12.37835093419984,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Udhampur,2,Jammu_and_Kashmir,13.59209671212964,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Udhampur,3,Jammu_and_Kashmir,19.420289452306648,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Udhampur,4,Jammu_and_Kashmir,23.371063320364275,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Udhampur,5,Jammu_and_Kashmir,30.125678737868235,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Udhampur,6,Jammu_and_Kashmir,32.32960152208304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Udhampur,7,Jammu_and_Kashmir,29.300070545983157,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Udhampur,8,Jammu_and_Kashmir,27.238819530548557,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Udhampur,9,Jammu_and_Kashmir,27.739366796357267,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Udhampur,10,Jammu_and_Kashmir,25.93217324383259,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Udhampur,11,Jammu_and_Kashmir,20.88537560391638,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Udhampur,12,Jammu_and_Kashmir,14.120667835307197,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Nagappattinam,1,Tamil_Nadu,30.3945737224417,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nagappattinam,2,Tamil_Nadu,31.77498152160061,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nagappattinam,3,Tamil_Nadu,33.33691856760545,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nagappattinam,4,Tamil_Nadu,35.13631706384605,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nagappattinam,5,Tamil_Nadu,35.856780935389324,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nagappattinam,6,Tamil_Nadu,35.86883904676946,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nagappattinam,7,Tamil_Nadu,35.45108194214349,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nagappattinam,8,Tamil_Nadu,34.35371734420798,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nagappattinam,9,Tamil_Nadu,35.22583407671721,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nagappattinam,10,Tamil_Nadu,32.55145915636548,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nagappattinam,11,Tamil_Nadu,29.93806295399515,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nagappattinam,12,Tamil_Nadu,29.46010194978974,"{""type"":""MultiPoint"",""coordinates"":[]}"

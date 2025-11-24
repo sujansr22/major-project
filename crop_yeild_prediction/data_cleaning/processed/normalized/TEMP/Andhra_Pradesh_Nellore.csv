@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Nellore,1,Andhra_Pradesh,31.36910896241536,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Nellore,2,Andhra_Pradesh,33.89278787850627,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Nellore,3,Andhra_Pradesh,36.206635504899616,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Nellore,4,Andhra_Pradesh,38.14250189340262,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Nellore,5,Andhra_Pradesh,39.91457943230448,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Nellore,6,Andhra_Pradesh,37.263076558514285,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Nellore,7,Andhra_Pradesh,35.25460340766004,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Nellore,8,Andhra_Pradesh,35.97957308998655,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Nellore,9,Andhra_Pradesh,34.94771839179261,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Nellore,10,Andhra_Pradesh,33.73297865914571,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Nellore,11,Andhra_Pradesh,30.843861890800618,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Nellore,12,Andhra_Pradesh,30.44390649611329,"{""type"":""MultiPoint"",""coordinates"":[]}"

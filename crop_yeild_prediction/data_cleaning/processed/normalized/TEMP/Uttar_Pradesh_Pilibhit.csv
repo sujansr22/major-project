@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Pilibhit,1,Uttar_Pradesh,19.41587609942639,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Pilibhit,2,Uttar_Pradesh,24.50135984703632,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Pilibhit,3,Uttar_Pradesh,31.0152137667304,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Pilibhit,4,Uttar_Pradesh,38.041818738049706,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Pilibhit,5,Uttar_Pradesh,39.77617131931164,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Pilibhit,6,Uttar_Pradesh,38.67821338432122,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Pilibhit,7,Uttar_Pradesh,33.850936902485664,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Pilibhit,8,Uttar_Pradesh,32.87380650095603,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Pilibhit,9,Uttar_Pradesh,32.376047418738054,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Pilibhit,10,Uttar_Pradesh,32.853933460803056,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Pilibhit,11,Uttar_Pradesh,28.299056214149168,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Pilibhit,12,Uttar_Pradesh,22.726432122370927,"{""type"":""MultiPoint"",""coordinates"":[]}"

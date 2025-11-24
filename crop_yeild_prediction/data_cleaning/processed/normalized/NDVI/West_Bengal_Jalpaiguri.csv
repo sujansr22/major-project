@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4387432398910247,Jalpaiguri,1,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3768931543877102,Jalpaiguri,2,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4231642239524933,Jalpaiguri,3,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.4830767935515584,Jalpaiguri,4,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.500320201578816,Jalpaiguri,5,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Jalpaiguri,6,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Jalpaiguri,7,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6628849219697065,Jalpaiguri,8,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Jalpaiguri,9,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,,Jalpaiguri,10,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.565146911247783,Jalpaiguri,11,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.502934619947457,Jalpaiguri,12,West_Bengal,"{""type"":""MultiPoint"",""coordinates"":[]}"

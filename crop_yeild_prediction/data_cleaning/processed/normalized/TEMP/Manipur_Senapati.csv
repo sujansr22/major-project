@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Senapati,1,Manipur,18.076325059658124,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Senapati,2,Manipur,19.308881349328733,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Senapati,3,Manipur,23.4592084544082,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Senapati,4,Manipur,26.706245028489764,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Senapati,5,Manipur,26.131949156669545,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Senapati,6,Manipur,26.242322364896676,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Senapati,7,Manipur,26.50839596759791,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Senapati,8,Manipur,25.71361179201637,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Senapati,9,Manipur,26.75523449294655,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Senapati,10,Manipur,24.64353500754857,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Senapati,11,Manipur,22.414293599129863,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Senapati,12,Manipur,19.90893167318712,"{""type"":""MultiPoint"",""coordinates"":[]}"

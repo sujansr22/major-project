@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Jorhat,1,Assam,24.040870010034034,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jorhat,2,Assam,24.570932771951902,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jorhat,3,Assam,29.09322013890254,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jorhat,4,Assam,30.165715072697584,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jorhat,5,Assam,31.14276467231982,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jorhat,6,Assam,31.931721329214803,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jorhat,7,Assam,33.31618037657152,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jorhat,8,Assam,33.13189249808173,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jorhat,9,Assam,33.89240757864916,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jorhat,10,Assam,30.148850020658312,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jorhat,11,Assam,29.178623566214803,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jorhat,12,Assam,25.179601392960443,"{""type"":""MultiPoint"",""coordinates"":[]}"

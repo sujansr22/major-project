@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Uttarkashi,1,25.340755338997678,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Uttarkashi,2,30.310425635684542,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Uttarkashi,3,63.09492049914342,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Uttarkashi,4,23.43008815196717,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Uttarkashi,5,24.871378108248347,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Uttarkashi,6,84.72045176788492,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Uttarkashi,7,337.1455136228681,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Uttarkashi,8,286.4529805990162,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Uttarkashi,9,309.281682479926,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Uttarkashi,10,20.392781817815262,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Uttarkashi,11,1.8801532033979287,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Uttarkashi,12,30.542211698407193,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

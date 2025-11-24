@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Lalitpur,1,13.638704382486251,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Lalitpur,2,11.786401591194736,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Lalitpur,3,10.269635777536656,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Lalitpur,4,1.511751968165554,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Lalitpur,5,4.252303165058797,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Lalitpur,6,146.57837735890735,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Lalitpur,7,399.51234111785294,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Lalitpur,8,377.287916595372,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Lalitpur,9,340.29065985180034,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Lalitpur,10,11.99776570567519,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Lalitpur,11,0.0,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Lalitpur,12,11.586239039013426,Uttar_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

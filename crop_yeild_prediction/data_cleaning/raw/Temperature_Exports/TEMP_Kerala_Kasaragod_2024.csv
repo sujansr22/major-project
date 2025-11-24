@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kasaragod,1,Kerala,31.59255649230576,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kasaragod,2,Kerala,32.628796188924056,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kasaragod,3,Kerala,33.56643056382612,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kasaragod,4,Kerala,34.09484752562135,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kasaragod,5,Kerala,32.87099382580627,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kasaragod,6,Kerala,29.549644278684916,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kasaragod,7,Kerala,27.98643244429124,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kasaragod,8,Kerala,28.932039991224496,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kasaragod,9,Kerala,29.584526906321504,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kasaragod,10,Kerala,30.33271069044411,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kasaragod,11,Kerala,31.621518788980477,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kasaragod,12,Kerala,31.42005829441815,"{""type"":""MultiPoint"",""coordinates"":[]}"

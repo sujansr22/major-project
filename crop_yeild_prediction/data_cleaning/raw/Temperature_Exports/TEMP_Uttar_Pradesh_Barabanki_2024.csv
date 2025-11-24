@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Barabanki,1,Uttar_Pradesh,20.82150664771513,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Barabanki,2,Uttar_Pradesh,25.707870341253567,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Barabanki,3,Uttar_Pradesh,31.932875058175362,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Barabanki,4,Uttar_Pradesh,39.37624683966239,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Barabanki,5,Uttar_Pradesh,40.49236864945096,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Barabanki,6,Uttar_Pradesh,39.289800128300264,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Barabanki,7,Uttar_Pradesh,34.084258059647055,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Barabanki,8,Uttar_Pradesh,32.699330826027335,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Barabanki,9,Uttar_Pradesh,32.857185444208234,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Barabanki,10,Uttar_Pradesh,34.354336423441204,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Barabanki,11,Uttar_Pradesh,30.114092904491763,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Barabanki,12,Uttar_Pradesh,24.602700594961075,"{""type"":""MultiPoint"",""coordinates"":[]}"

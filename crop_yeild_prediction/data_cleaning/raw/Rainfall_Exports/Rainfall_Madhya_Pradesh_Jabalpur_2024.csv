@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Jabalpur,1,17.35866848820177,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Jabalpur,2,19.31526012640605,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Jabalpur,3,14.560696577044524,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Jabalpur,4,12.319723447075122,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Jabalpur,5,8.542019451377676,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Jabalpur,6,156.06779237558206,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Jabalpur,7,526.6849915037242,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Jabalpur,8,475.4668594621713,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Jabalpur,9,280.3871890078491,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Jabalpur,10,16.267835412146713,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Jabalpur,11,2.112252319644295,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Jabalpur,12,20.162541638860084,Madhya_Pradesh,"{""type"":""MultiPoint"",""coordinates"":[]}"

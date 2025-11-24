@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4416888599137507,Narmada,1,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.36257156858869133,Narmada,2,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.29289267077115394,Narmada,3,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.25989780499120907,Narmada,4,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.26570670873555735,Narmada,5,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2002436892392586,Narmada,6,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Narmada,7,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Narmada,8,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Narmada,9,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6096027965065713,Narmada,10,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5419268452247227,Narmada,11,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4708112904782958,Narmada,12,Gujarat,"{""type"":""MultiPoint"",""coordinates"":[]}"

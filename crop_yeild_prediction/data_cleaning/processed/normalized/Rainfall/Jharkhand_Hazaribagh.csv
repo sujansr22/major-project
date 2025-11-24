@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Hazaribagh,1,9.848566899057444,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Hazaribagh,2,26.15694064435274,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Hazaribagh,3,29.43315419138264,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Hazaribagh,4,6.897280332310266,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Hazaribagh,5,44.773736562521485,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Hazaribagh,6,126.25183609877683,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Hazaribagh,7,283.7689593357818,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Hazaribagh,8,431.1585129806105,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Hazaribagh,9,260.97642354829986,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Hazaribagh,10,42.22770794199237,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Hazaribagh,11,0.0,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Hazaribagh,12,0.2317582147224594,Jharkhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

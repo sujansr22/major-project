@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Medak,1,Telangana,30.471293054633783,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Medak,2,Telangana,33.0672057184956,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Medak,3,Telangana,36.300672800004854,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Medak,4,Telangana,38.5411497878092,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Medak,5,Telangana,38.54835087890207,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Medak,6,Telangana,33.87335894641343,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Medak,7,Telangana,29.556717953713775,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Medak,8,Telangana,30.28977952861377,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Medak,9,Telangana,29.943057982574146,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Medak,10,Telangana,31.4746728852465,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Medak,11,Telangana,28.96235120769122,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Medak,12,Telangana,29.74903707402018,"{""type"":""MultiPoint"",""coordinates"":[]}"

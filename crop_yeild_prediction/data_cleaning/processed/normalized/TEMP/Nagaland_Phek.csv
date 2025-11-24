@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Phek,1,Nagaland,18.00729145150344,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Phek,2,Nagaland,18.645551653929004,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Phek,3,Nagaland,22.892026911387177,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Phek,4,Nagaland,25.96219717312404,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Phek,5,Nagaland,25.727138599545583,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Phek,6,Nagaland,26.34841098881644,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Phek,7,Nagaland,26.49081412847829,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Phek,8,Nagaland,25.92752515565525,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Phek,9,Nagaland,26.95933193661662,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Phek,10,Nagaland,24.537180205966543,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Phek,11,Nagaland,22.313387824957967,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Phek,12,Nagaland,19.89911180619081,"{""type"":""MultiPoint"",""coordinates"":[]}"

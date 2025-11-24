@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4126240353880236,Warangal,1,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4515816014039172,Warangal,2,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4192411000251219,Warangal,3,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3265487186747637,Warangal,4,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2876819398389411,Warangal,5,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4235497821227831,Warangal,6,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Warangal,7,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Warangal,8,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.5764550861106156,Warangal,9,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.597462219418158,Warangal,10,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.525680425152162,Warangal,11,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.4572192439887017,Warangal,12,Telangana,"{""type"":""MultiPoint"",""coordinates"":[]}"

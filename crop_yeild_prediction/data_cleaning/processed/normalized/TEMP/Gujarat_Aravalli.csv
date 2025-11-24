@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Aravalli,1,Gujarat,27.70957767323855,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Aravalli,2,Gujarat,31.707507444015715,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Aravalli,3,Gujarat,35.39188293954931,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Aravalli,4,Gujarat,39.02866959141606,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Aravalli,5,Gujarat,41.67318040065543,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Aravalli,6,Gujarat,38.389955424000576,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Aravalli,7,Gujarat,32.81378332188101,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Aravalli,8,Gujarat,31.295147735081155,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Aravalli,9,Gujarat,32.461421498669765,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Aravalli,10,Gujarat,35.43353595151259,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Aravalli,11,Gujarat,33.65002378561234,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Aravalli,12,Gujarat,29.17577919904153,"{""type"":""MultiPoint"",""coordinates"":[]}"

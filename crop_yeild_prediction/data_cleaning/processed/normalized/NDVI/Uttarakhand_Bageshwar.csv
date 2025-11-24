@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4458655542179325,Bageshwar,1,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4648980033742293,Bageshwar,2,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.4382278560564182,Bageshwar,3,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3441531114718456,Bageshwar,4,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.2800551967019866,Bageshwar,5,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.4256135213334753,Bageshwar,6,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.4804437167249808,Bageshwar,7,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Bageshwar,8,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,,Bageshwar,9,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5402477929270822,Bageshwar,10,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.4815490865160462,Bageshwar,11,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5480309204822355,Bageshwar,12,Uttarakhand,"{""type"":""MultiPoint"",""coordinates"":[]}"

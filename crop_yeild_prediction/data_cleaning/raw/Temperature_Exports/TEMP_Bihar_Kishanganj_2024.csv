@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Kishanganj,1,Bihar,22.87099081877951,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Kishanganj,2,Bihar,26.2746053812958,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Kishanganj,3,Bihar,30.826396732991604,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Kishanganj,4,Bihar,36.30378833956034,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Kishanganj,5,Bihar,34.951999884148634,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Kishanganj,6,Bihar,32.86209053783993,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Kishanganj,7,Bihar,33.244203087438834,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Kishanganj,8,Bihar,33.41019202363368,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Kishanganj,9,Bihar,33.75012888464102,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Kishanganj,10,Bihar,32.516494337764655,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Kishanganj,11,Bihar,30.47934370203031,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Kishanganj,12,Bihar,26.321600486575726,"{""type"":""MultiPoint"",""coordinates"":[]}"

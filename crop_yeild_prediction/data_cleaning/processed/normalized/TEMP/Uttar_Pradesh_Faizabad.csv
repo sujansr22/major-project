@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Faizabad,1,Uttar_Pradesh,21.08368020439665,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Faizabad,2,Uttar_Pradesh,25.91282003513067,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Faizabad,3,Uttar_Pradesh,31.95007984244424,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Faizabad,4,Uttar_Pradesh,39.392068983871816,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Faizabad,5,Uttar_Pradesh,40.2429525735881,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Faizabad,6,Uttar_Pradesh,39.3707084686219,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Faizabad,7,Uttar_Pradesh,34.128123170277306,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Faizabad,8,Uttar_Pradesh,32.66765316442219,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Faizabad,9,Uttar_Pradesh,32.89699260126683,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Faizabad,10,Uttar_Pradesh,34.39830201735243,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Faizabad,11,Uttar_Pradesh,30.3024298717198,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Faizabad,12,Uttar_Pradesh,24.836759461329635,"{""type"":""MultiPoint"",""coordinates"":[]}"

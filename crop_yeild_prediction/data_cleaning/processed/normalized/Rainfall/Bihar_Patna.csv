@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Patna,1,1.8906487233998084,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Patna,2,14.391706078385992,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Patna,3,22.01427487918169,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Patna,4,5.537879842326358,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Patna,5,29.20924736217952,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Patna,6,86.96749907089922,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Patna,7,179.41984969626654,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Patna,8,265.6508398187824,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Patna,9,235.5967109264843,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Patna,10,43.75443703792062,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Patna,11,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Patna,12,0.0,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

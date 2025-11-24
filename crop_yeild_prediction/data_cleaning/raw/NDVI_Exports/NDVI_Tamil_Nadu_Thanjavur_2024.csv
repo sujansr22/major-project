@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5468764454676722,Thanjavur,1,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.3631630830082823,Thanjavur,2,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.36102542812939514,Thanjavur,3,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.34560238403037574,Thanjavur,4,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.23498000851442358,Thanjavur,5,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5457763114756492,Thanjavur,6,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Thanjavur,7,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.5314112545117653,Thanjavur,8,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.42984831101418436,Thanjavur,9,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.5053535988791938,Thanjavur,10,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.5556178526461227,Thanjavur,11,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,,Thanjavur,12,Tamil_Nadu,"{""type"":""MultiPoint"",""coordinates"":[]}"

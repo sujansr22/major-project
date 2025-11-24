@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4495723593553787,Baksa,1,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.4534081517591282,Baksa,2,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3867297348411873,Baksa,3,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.47020495902253273,Baksa,4,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.560047435807375,Baksa,5,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,,Baksa,6,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Baksa,7,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Baksa,8,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6993447347866644,Baksa,9,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6841971967423699,Baksa,10,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6030054034228546,Baksa,11,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.49938027225420817,Baksa,12,Assam,"{""type"":""MultiPoint"",""coordinates"":[]}"

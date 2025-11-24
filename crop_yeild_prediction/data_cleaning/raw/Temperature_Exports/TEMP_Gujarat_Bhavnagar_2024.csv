@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Bhavnagar,1,Gujarat,29.540370777447645,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Bhavnagar,2,Gujarat,32.085780281303094,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Bhavnagar,3,Gujarat,35.0769341736935,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Bhavnagar,4,Gujarat,38.19668292431602,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Bhavnagar,5,Gujarat,40.56974789194384,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Bhavnagar,6,Gujarat,37.630042590461784,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Bhavnagar,7,Gujarat,32.4316740799258,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Bhavnagar,8,Gujarat,31.82787442683196,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Bhavnagar,9,Gujarat,32.13832969826032,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Bhavnagar,10,Gujarat,33.99907005100548,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Bhavnagar,11,Gujarat,32.06399560356523,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Bhavnagar,12,Gujarat,28.56912878462621,"{""type"":""MultiPoint"",""coordinates"":[]}"

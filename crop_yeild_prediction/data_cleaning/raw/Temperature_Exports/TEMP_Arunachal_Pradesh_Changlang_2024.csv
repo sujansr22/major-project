@@ -1,0 +1,13 @@
+system:index,district,month,state,temperature_C,.geo
+0,Changlang,1,Arunachal_Pradesh,17.69418962267271,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Changlang,2,Arunachal_Pradesh,17.533399473086625,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Changlang,3,Arunachal_Pradesh,21.881135840029987,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Changlang,4,Arunachal_Pradesh,23.680736796851768,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Changlang,5,Arunachal_Pradesh,25.849403088726472,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Changlang,6,Arunachal_Pradesh,27.00078816539347,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Changlang,7,Arunachal_Pradesh,27.536747246932766,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Changlang,8,Arunachal_Pradesh,27.708716117155546,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Changlang,9,Arunachal_Pradesh,28.300025353572096,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Changlang,10,Arunachal_Pradesh,25.17199312146564,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Changlang,11,Arunachal_Pradesh,23.095169593350757,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Changlang,12,Arunachal_Pradesh,19.598154700882958,"{""type"":""MultiPoint"",""coordinates"":[]}"

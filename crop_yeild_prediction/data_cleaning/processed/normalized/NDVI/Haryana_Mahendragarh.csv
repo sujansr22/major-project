@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.4800728000391969,Mahendragarh,1,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6189800111986745,Mahendragarh,2,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5065679519189051,Mahendragarh,3,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.1880939671755329,Mahendragarh,4,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.1603361146415569,Mahendragarh,5,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.1497557963424328,Mahendragarh,6,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Mahendragarh,7,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.6161840061065325,Mahendragarh,8,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6396812148521449,Mahendragarh,9,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.3328056872621194,Mahendragarh,10,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2467364238757328,Mahendragarh,11,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.3885528368463275,Mahendragarh,12,Haryana,"{""type"":""MultiPoint"",""coordinates"":[]}"

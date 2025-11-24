@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.5190009668110709,Sheohar,1,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.6197084515759098,Sheohar,2,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.6403339218883743,Sheohar,3,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.3573368961237025,Sheohar,4,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3619740680952408,Sheohar,5,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.3947570415117646,Sheohar,6,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Sheohar,7,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Sheohar,8,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6631694723703259,Sheohar,9,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.4840400274299646,Sheohar,10,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.2517998108359104,Sheohar,11,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.304607921801508,Sheohar,12,Bihar,"{""type"":""MultiPoint"",""coordinates"":[]}"

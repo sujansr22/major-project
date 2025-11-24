@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Baleshwar,1,11.933172543737605,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Baleshwar,2,28.206200883248034,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Baleshwar,3,68.74629305264746,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Baleshwar,4,13.105279861963997,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Baleshwar,5,165.19019544841163,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Baleshwar,6,109.90530872086806,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Baleshwar,7,226.97723469888382,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Baleshwar,8,422.3792561763372,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Baleshwar,9,352.0568778972605,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Baleshwar,10,163.0774610685396,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Baleshwar,11,9.384092491980267,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Baleshwar,12,21.338297873719227,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,NDVI,district,month,state,.geo
+0,0.46457317330683706,Raigarh,1,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.40585684655939075,Raigarh,2,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.3468961797727997,Raigarh,3,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.31001175013539867,Raigarh,4,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.3409864977746776,Raigarh,5,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.2604698227740216,Raigarh,6,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,,Raigarh,7,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,,Raigarh,8,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.6111941905101727,Raigarh,9,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.6607260443220839,Raigarh,10,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.6158889662666592,Raigarh,11,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,0.5150675349433308,Raigarh,12,Maharashtra,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+system:index,district,month,rainfall_mm,state,.geo
+0,Balangir,1,13.726023133768214,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Balangir,2,16.759966124599238,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Balangir,3,32.82132982080337,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Balangir,4,27.865909340847526,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Balangir,5,57.00043481954316,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Balangir,6,210.46764617549226,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,Balangir,7,308.5601613748803,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,Balangir,8,395.0813262316626,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,Balangir,9,228.25484272856528,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,Balangir,10,21.476583356668435,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,Balangir,11,4.259743529137819,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
+11,Balangir,12,0.39067501452536163,Odisha,"{""type"":""MultiPoint"",""coordinates"":[]}"
